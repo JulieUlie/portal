@@ -11,6 +11,16 @@ All of Julie Toussaint's web apps in one place. Pick one and open it right in yo
 - The portal is available in English (the default) and Dutch, and remembers the visitor's choice.
 - It is vanilla HTML, CSS and JavaScript, with no build step.
 
+## Details pop-up
+
+Clicking a card opens its details: category, version and date, a short summary, a "New in vN" line (`whatsNew`), the number of automated tests (`tests`), the tags, an Open button in the app's own colour, and a GitHub button when the app's source is public (`repo`).
+
+## Phones and accessibility
+
+- On phones the category chips scroll sideways and fade out at the edge, so it is clear there are more. The pop-up stacks its "New in" label above the text and keeps the Open button on one line.
+- Keyboard focus draws a clear ring around the whole card. Arrow keys and Page Up/Down change pages, and Esc closes the pop-up.
+- Category chips are toggle buttons (`aria-pressed`), and the language switch and the "new" dot have labels. After a filter, sort or page change, a polite live region tells screen readers how many apps are shown.
+
 ## Motion
 
 Every animation has a job: it shows where something came from or where it went.
@@ -22,7 +32,7 @@ Every animation has a job: it shows where something came from or where it went.
 - **Details:** the pop-up grows out of the card you clicked. The banner travels into place first and the details unfold under it. Closing (button, backdrop, Esc or Back) shrinks it back into the card.
 - **Hover:** cards tilt toward the pointer with a moving glare, and a spotlight lights up the background grid around the cursor.
 - **Small touches:** the language pill slides between EN and NL, the picked category chip pulses, the sort icon spins when it swaps, and the "new" dot pings.
-- Rainbow borders and glows rotate a pre-drawn gradient layer on one shared clock, so many cards stay cheap to draw. Visitors with `prefers-reduced-motion` get no animation at all.
+- Rainbow borders sit at 70% strength (full on hover or focus) with a soft glow behind them, so the banners stay the focus. They rotate a pre-drawn gradient layer on one shared clock, so many cards stay cheap to draw. Visitors with `prefers-reduced-motion` get no animation at all.
 
 ## Run locally
 

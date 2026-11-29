@@ -16,11 +16,11 @@
       brand: "Web apps", title: "Pick an app",
       lead: "Everything I build and host, in one place. Every app runs right in your browser, nothing to install.",
       controls: "Search and filter", searchLabel: "Search for an app", searchPh: "Search apps",
-      category: "Category", all: "All", sortLabel: "Sort", sortUpdated: "Recently updated", sortName: "Name (A–Z)",
+      category: "Category", langLabel: "Language", all: "All", sortLabel: "Sort", sortUpdated: "Recently updated", sortName: "Name (A–Z)",
       empty: "No apps found. Try another word or show", emptyAll: "Show all",
       footer: "Built and hosted on Cloudflare", close: "Close",
       pages: "Pages", prev: "Previous page", next: "Next page", pageN: (i) => `Page ${i}`,
-      open: "Open", openApp: (n) => `Open ${n}`, isNew: "new", updated: "updated",
+      open: "Open", openApp: (n) => `Open ${n}`, isNew: "new", updated: "updated", newIn: (v) => `New in ${v}`, repo: "Source code on GitHub",
       countAll: (n) => `${n} apps`, countSome: (k, n) => `${k} of ${n} apps`,
       loadError: "The list of apps could not be loaded. Please reload the page.",
       docTitle: "Web apps · Julie Toussaint", locale: "en-GB",
@@ -29,11 +29,11 @@
       brand: "Web-apps", title: "Kies een app",
       lead: "Alles wat ik bouw en host, op één plek. Elke app werkt meteen in je browser, zonder installeren.",
       controls: "Zoeken en filteren", searchLabel: "Zoek een app", searchPh: "Zoek apps",
-      category: "Categorie", all: "Alle", sortLabel: "Sorteren", sortUpdated: "Laatst bijgewerkt", sortName: "Naam (A–Z)",
+      category: "Categorie", langLabel: "Taal", all: "Alle", sortLabel: "Sorteren", sortUpdated: "Laatst bijgewerkt", sortName: "Naam (A–Z)",
       empty: "Geen apps gevonden. Probeer een ander woord of kies", emptyAll: "Toon alles",
       footer: "Gebouwd en gehost op Cloudflare", close: "Sluiten",
       pages: "Pagina's", prev: "Vorige pagina", next: "Volgende pagina", pageN: (i) => `Pagina ${i}`,
-      open: "Open", openApp: (n) => `Open ${n}`, isNew: "nieuw", updated: "bijgewerkt",
+      open: "Open", openApp: (n) => `Open ${n}`, isNew: "nieuw", updated: "bijgewerkt", newIn: (v) => `Nieuw in ${v}`, repo: "Broncode op GitHub",
       countAll: (n) => `${n} apps`, countSome: (k, n) => `${k} van ${n} apps`,
       loadError: "De lijst met apps kon niet geladen worden. Herlaad de pagina.",
       docTitle: "Web-apps · Julie Toussaint", locale: "nl-BE",
@@ -124,7 +124,7 @@
       el("div", { class: "card__ring", "aria-hidden": "true" }, el("i")),
       media(a, "card__media"),
       el("div", { class: "card__bar" },
-        el("h2", { class: "card__title" }, titleBtn, isNew(a) && el("span", { class: "dot-new", title: T().isNew })),
+        el("h2", { class: "card__title" }, titleBtn, isNew(a) && el("span", { class: "dot-new", title: T().isNew }, el("span", { class: "sr", text: T().isNew }))),
         a.version && el("span", { class: "tag", text: a.version })
       )
     );
@@ -158,7 +158,7 @@
     const keys = [...new Set([...Object.keys(categories), ...Object.keys(counts)])].filter((k) => counts[k]);
     const entries = [["all", T().all, apps.length], ...keys.map((k) => [k, catLabel(k), counts[k]])];
     cats.replaceChildren(...entries.map(([key, label, n]) => {
-      const b = el("button", { type: "button", class: "chip" + (picked === key ? " pick" : ""), role: "tab", "aria-selected": String(state.cat === key), style: `--delay:${sync()}` },
+      const b = el("button", { type: "button", class: "chip" + (picked === key ? " pick" : ""), "aria-pressed": String(state.cat === key), style: `--delay:${sync()}` },
         label, el("span", { class: "chip__n", text: n }));
       b.addEventListener("click", () => {
         if (state.cat === key) return;
@@ -166,7 +166,17 @@
       });
       return b;
     }));
+    chipEdges();
   }
+
+  // fade the chip row at an edge that has more chips behind it
+  function chipEdges() {
+    const max = cats.scrollWidth - cats.clientWidth;
+    const atStart = cats.scrollLeft <= 2, atEnd = cats.scrollLeft >= max - 2;
+    cats.dataset.more = max <= 2 ? "" : atStart ? "end" : atEnd ? "start" : "both";
+  }
+  cats.addEventListener("scroll", chipEdges, { passive: true });
+  new ResizeObserver(chipEdges).observe(cats);
 
   // ---------- Layout: rows of banner-shaped cards that fill the screen ----------
   // Every card keeps the exact banner shape (1200×630). Apps are split into rows; each row is as wide as
@@ -227,6 +237,7 @@
     const plan = shown.length ? arrange(shown.length, w, h) : { rows: [], widths: [] };
     // a re-render while the load sequence is still running (resize, font swap) keeps the sequence going
     if (!motion && performance.now() - bootStart < BOOT_MS) motion = { type: "boot", resume: true };
+    const motion0 = motion;
     const m = reduce.matches ? null : motion; motion = null;
     const before = m?.type === "flip" ? rects() : null;
     let k = 0;
@@ -243,6 +254,11 @@
     empty.hidden = list.length > 0;
     count.textContent = list.length === apps.length ? String(apps.length).padStart(2, "0") : `${String(list.length).padStart(2, "0")} / ${String(apps.length).padStart(2, "0")}`;
     renderPager(pages);
+    // tell screen readers what changed after a filter, sort or page change (not on load or resize)
+    if (motion0 && motion0.type !== "boot") {
+      const n = list.length === apps.length ? T().countAll(apps.length) : T().countSome(list.length, apps.length);
+      $("#status").textContent = pages > 1 ? `${n} · ${T().pageN(state.page + 1)} / ${pages}` : n;
+    }
     if (m) play(m, before);
   }
 
@@ -397,6 +413,16 @@
     $("#dlg-meta").textContent = metaLine(a).textContent;
     $("#dlg-title").textContent = a.name;
     $("#dlg-summary").textContent = tx(a.summary);
+    const news = tx(a.whatsNew);
+    $("#dlg-new").hidden = !news;
+    $("#dlg-new-label").textContent = a.version ? T().newIn(a.version) : T().isNew;
+    $("#dlg-new-text").textContent = news;
+    const tests = tx(a.tests);
+    $("#dlg-tests").hidden = !tests;
+    $("#dlg-tests-text").textContent = tests;
+    const repo = $("#dlg-repo");
+    repo.hidden = !/^https:\/\/github\.com\//.test(a.repo || "");
+    if (!repo.hidden) { repo.href = a.repo; repo.title = T().repo; }
     $("#dlg-tags").replaceChildren(...(a.tags || []).map((t) => el("li", { text: tx(t) })));
     $("#dlg-open").href = a.url;
     $("#dlg-open").style.setProperty("--app", /^#[0-9a-f]{6}$/i.test(a.color || "") ? a.color : "#3db4ff");
