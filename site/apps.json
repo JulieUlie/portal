@@ -1,5 +1,5 @@
 {
-  "_readme": "One object per app. New app = add one object (+ optionally an image in img/). Required: slug, name, url, summary, category. Optional: color (#rrggbb, the app's own colour for its Open button), image, emoji, version, updated (YYYY-MM-DD), tags, new, featured, pinned (always first, in every sort and filter; the portfolio is the centrepiece), details. Any text (summary, details, tags, category labels) can be a plain string or { \"en\": \"...\", \"nl\": \"...\" }; English is the fallback.",
+  "_readme": "One object per app. New app = add one object (+ optionally an image in img/). Required: slug, name, url, summary, category. Optional: color (#rrggbb, the app's own colour for its Open button), image, emoji, version, updated (YYYY-MM-DD), tags, new, featured, tests (shown in the details, e.g. \"43 Playwright tests\"), whatsNew (one line: what the current version added), repo (public GitHub URL, shown as a button), pinned (always first, in every sort and filter; the portfolio is the centrepiece), details. Any text (summary, details, tags, category labels) can be a plain string or { \"en\": \"...\", \"nl\": \"...\" }; English is the fallback.",
   "categories": {
     "portfolio": {
       "en": "About me",
@@ -38,8 +38,8 @@
           "nl": "testautomatisatie"
         }
       ],
-      "version": "v14",
-      "updated": "2026-11-24",
+      "version": "v16",
+      "updated": "2026-11-29",
       "summary": {
         "en": "My portfolio: full-stack test automation (QA) and full-stack development in C# and PL/SQL.",
         "nl": "Mijn portfolio: full-stack testautomatisatie (QA) en full-stack development in C# en PL/SQL."
@@ -48,7 +48,8 @@
         "en": "Two profiles, test automation and C#/PL/SQL development, with responsibilities, key figures and highlights told as problem, approach and result.",
         "nl": "Twee profielen, testautomatisatie en C#/PL/SQL-development, met verantwoordelijkheden, kerncijfers en uitgelichte cases als probleem, aanpak en resultaat."
       },
-      "pinned": true
+      "pinned": true,
+      "repo": "https://github.com/JulieUlie/portfolio-website-2026"
     },
     {
       "slug": "goingrate",
@@ -56,7 +57,7 @@
       "emoji": "🏘️",
       "url": "https://goingrate.julietous.workers.dev/",
       "color": "#1f4fd1",
-      "image": "img/goingrate.jpg?v=20261128",
+      "image": "img/goingrate.jpg?v=20261129",
       "category": "tool",
       "tags": [
         {
@@ -73,16 +74,25 @@
           "nl": "browserextensie"
         }
       ],
-      "version": "v3",
-      "updated": "2026-11-27",
+      "version": "v4",
+      "updated": "2026-11-29",
       "new": true,
       "summary": {
-        "en": "The going rate next to real Flemish property listings: on a live map and, with a browser extension, on Immoweb. Not investment advice.",
-        "nl": "De marktprijs naast echte Vlaamse vastgoedaanbiedingen: op een live kaart en, met een browserextensie, op Immoweb. Geen beleggingsadvies."
+        "en": "The going rate next to real Flemish property listings from 7 public sources, on a live map and on Immoweb. Not investment advice.",
+        "nl": "De marktprijs naast echte Vlaamse vastgoedaanbiedingen uit 7 publieke bronnen, op een live kaart en op Immoweb. Geen beleggingsadvies."
       },
       "details": {
-        "en": "Going Rate puts the going rate next to real Flemish property listings: what similar homes recently sold for nearby, from Statbel notarial sale prices, rolled forward with the price trend and adjusted for size, EPC label, age and plot. Every price comes with risk flags (zoning, flood maps, EPC renovation duty, auctions and deadlines) and the total cost to buy. New in v3: a browser extension for Chrome and Edge that adds a Going Rate panel to every Immoweb listing you open, sending only the facts needed for the score; nothing is copied or stored. The map shows live government sales from Finimmoweb and Vastgoedtransacties, refreshed every morning, with no invented listings anywhere. Covers Antwerpen, Limburg, Oost-Vlaanderen and Vlaams-Brabant. Covered by over 80 Playwright and 67 pytest tests. Not investment advice.",
-        "nl": "Going Rate zet de marktprijs naast echte Vlaamse vastgoedaanbiedingen: wat vergelijkbare woningen in de buurt recent opbrachten, uit de notariële verkoopprijzen van Statbel, doorgetrokken met de prijstrend en aangepast voor oppervlakte, EPC-label, ouderdom en perceel. Bij elke prijs staan de risicovlaggen (bestemming, overstromingskaarten, EPC-renovatieplicht, veilingen en termijnen) en de totale aankoopkost. Nieuw in v3: een browserextensie voor Chrome en Edge die een Going Rate-paneel toevoegt aan elke Immoweb-aanbieding die je opent en alleen de gegevens voor de score doorstuurt; er wordt niets gekopieerd of bewaard. De kaart toont live overheidsverkopen van Finimmoweb en Vastgoedtransacties, elke ochtend ververst, zonder verzonnen aanbiedingen. Dekt Antwerpen, Limburg, Oost-Vlaanderen en Vlaams-Brabant. Gedekt door meer dan 80 Playwright- en 67 pytest-tests. Geen beleggingsadvies."
+        "en": "Going Rate puts the going rate next to real Flemish property listings: what similar homes recently sold for nearby, from Statbel notarial sale prices, adjusted for size, EPC label, age and plot, with risk flags and the total cost to buy. The map combines 7 public-sector sources: Finimmoweb, Vastgoedtransacties, Regie der Gebouwen, AG Vespa, sogent, IGEAN and Woonhaven Antwerpen, refreshed every morning. A browser extension for Chrome and Edge adds a Going Rate panel to Immoweb listings. Social and affordable-housing sales are never scored as deals. Covers Antwerpen, Limburg, Oost-Vlaanderen and Vlaams-Brabant. Not investment advice.",
+        "nl": "Going Rate zet de marktprijs naast echte Vlaamse vastgoedaanbiedingen: wat vergelijkbare woningen in de buurt recent opbrachten, uit de notariële verkoopprijzen van Statbel, aangepast voor oppervlakte, EPC-label, ouderdom en perceel, met risicovlaggen en de totale aankoopkost. De kaart combineert 7 publieke bronnen: Finimmoweb, Vastgoedtransacties, Regie der Gebouwen, AG Vespa, sogent, IGEAN en Woonhaven Antwerpen, elke ochtend ververst. Een browserextensie voor Chrome en Edge voegt een Going Rate-paneel toe aan Immoweb-aanbiedingen. Sociale en betaalbare woningen worden nooit als koopje gescoord. Dekt Antwerpen, Limburg, Oost-Vlaanderen en Vlaams-Brabant. Geen beleggingsadvies."
+      },
+      "tests": {
+        "en": "117 Playwright · 181 pytest tests",
+        "nl": "117 Playwright- · 181 pytest-tests"
+      },
+      "repo": "https://github.com/JulieUlie/goingrate",
+      "whatsNew": {
+        "en": "7 public-sector sources (about 40 real listings, duplicates merged), a source filter, a Sources page and a page per municipality with its Statbel going rates.",
+        "nl": "7 publieke bronnen (zo'n 40 echte aanbiedingen, dubbels samengevoegd), een bronfilter, een pagina Bronnen en een pagina per gemeente met de Statbel-marktprijzen."
       }
     },
     {
@@ -121,6 +131,15 @@
       "details": {
         "en": "53 riddles and 79 sayings, from the Sphinx and the Exeter Book to Swahili, Japanese and Persian proverbs, swirl around the screen. Every few seconds lightning strikes a heavy word and lights up every riddle and saying that uses it. All 50 words have a thematic emoji symbol, tinted gold until lightning brings out their colours. A searchable word atlas ranks them by symbolic weight (uses, cultures, links), and every word opens a mind map: what it evokes, business opportunities, linked words and cultures. It closes with five languages and their typical riddles and sayings. Covered by 43 Playwright tests. New in v4: calmer reading over the storm, a solid header while scrolling, shorter language cards with \"Show more\", and an opaque word drawer on phones.",
         "nl": "53 raadsels en 79 gezegdes, van de Sfinx en het Exeter Book tot Swahili, Japanse en Perzische spreekwoorden, wervelen over het scherm. Om de paar seconden slaat de bliksem in op een zwaar woord en lichten alle raadsels en gezegdes op die het gebruiken. Alle 50 woorden hebben een thematisch emoji-symbool, goud getint tot de bliksem hun kleuren toont. Een doorzoekbare woordatlas rangschikt ze op symbolisch gewicht (gebruik, culturen, verbanden), en elk woord opent een mindmap: wat het oproept, zakelijke kansen, verwante woorden en culturen. Tot slot vijf talen met hun typische raadsels en gezegdes. Gedekt door 43 Playwright-tests. Nieuw in v4: rustiger lezen boven de storm, een vaste kopbalk tijdens het scrollen, kortere taalkaarten met \"Toon meer\", en een ondoorzichtige woordlade op telefoons."
+      },
+      "tests": {
+        "en": "43 Playwright tests",
+        "nl": "43 Playwright-tests"
+      },
+      "repo": "https://github.com/JulieUlie/riddlestorm",
+      "whatsNew": {
+        "en": "calmer reading over the storm, a solid header while scrolling, shorter language cards with \"Show more\", and an opaque word drawer on phones.",
+        "nl": "rustiger lezen boven de storm, een vaste kopbalk tijdens het scrollen, kortere taalkaarten met \"Toon meer\", en een ondoorzichtige woordlade op telefoons."
       }
     },
     {
@@ -150,6 +169,15 @@
       "details": {
         "en": "A small job application tracker with its own REST API, built to show Playwright and API testing next to my five years of Ranorex and C#. 196 Playwright tests in TypeScript (API, contract, UI in Chromium, Firefox, WebKit and mobile, mocking, accessibility) and a Postman collection run with Newman. The board explains itself: an Under the hood panel shows the REST call behind every click and the test that covers it. New in v2: a readable board on 1024px screens, no more stale search results, local dates in the date picker and a clearer error banner.",
         "nl": "Een kleine sollicitatietracker met een eigen REST API, gebouwd om Playwright en API-testen te tonen naast mijn vijf jaar Ranorex en C#. 196 Playwright-tests in TypeScript (API, contract, UI in Chromium, Firefox, WebKit en mobiel, mocking, toegankelijkheid) en een Postman-collectie die met Newman draait. Het bord legt zichzelf uit: een Under the hood-paneel toont de REST-call achter elke klik en de test die hem dekt. Nieuw in v2: een leesbaar bord op 1024px-schermen, geen verouderde zoekresultaten meer, lokale datums in de datumkiezer en een duidelijkere foutmelding."
+      },
+      "tests": {
+        "en": "196 Playwright · 69 Postman tests",
+        "nl": "196 Playwright- · 69 Postman-tests"
+      },
+      "repo": "https://github.com/JulieUlie/applytrack",
+      "whatsNew": {
+        "en": "a readable board on 1024px screens, no more stale search results, local dates in the date picker and a clearer error banner.",
+        "nl": "een leesbaar bord op 1024px-schermen, geen verouderde zoekresultaten meer, lokale datums in de datumkiezer en een duidelijkere foutmelding."
       }
     },
     {
@@ -184,7 +212,15 @@
         "en": "Free to play, together with others in the same cave: 22 rarities plus 4 seasonal ones, an all-time Rarest pets board and 33 achievements. New in v14: better keyboard use, a cave that fits wide screens, a tidier egg shop and calmer reduced motion. Covered by 44 Playwright tests.",
         "nl": "Gratis te spelen, samen met anderen in dezelfde grot: 22 zeldzaamheden plus 4 seizoensgebonden, een bord met de zeldzaamste huisdieren aller tijden en 33 prestaties. Nieuw in v14: beter bruikbaar met het toetsenbord, een grot die op brede schermen past, een overzichtelijkere eierwinkel en rustigere beweging bij beperkte animaties. Gedekt door 44 Playwright-tests."
       },
-      "featured": true
+      "featured": true,
+      "tests": {
+        "en": "44 Playwright tests",
+        "nl": "44 Playwright-tests"
+      },
+      "whatsNew": {
+        "en": "better keyboard use, a cave that fits wide screens, a tidier egg shop and calmer reduced motion.",
+        "nl": "beter bruikbaar met het toetsenbord, een grot die op brede schermen past, een overzichtelijkere eierwinkel en rustigere beweging bij beperkte animaties."
+      }
     },
     {
       "slug": "uptime-city",
@@ -217,7 +253,12 @@
       "details": {
         "en": "New: a Mayor's office menu that scrolls on short screens and works as a real dialog, full resource names in the Market, readable contrast everywhere, and live weather that no longer mixes up cities. 56 Playwright tests.",
         "nl": "Nieuw: een burgemeestersmenu dat scrolt op lage schermen en als echte dialoog werkt, volledige grondstofnamen in de Markt, overal leesbaar contrast, en live weer dat steden niet meer door elkaar haalt. 56 Playwright-tests."
-      }
+      },
+      "tests": {
+        "en": "56 Playwright tests",
+        "nl": "56 Playwright-tests"
+      },
+      "repo": "https://github.com/JulieUlie/uptime-city"
     },
     {
       "slug": "schatkaart",
@@ -247,7 +288,12 @@
       "details": {
         "en": "New: honest totals when a card only has a price in the other currency, no sideways scrolling on phones, scan buttons that stay visible after a find, and clearer messages when prices can't refresh. 87 Playwright tests.",
         "nl": "Nieuw: eerlijke totalen als een kaart enkel een prijs in de andere munt heeft, niet meer zijwaarts scrollen op telefoons, scanknoppen die zichtbaar blijven na een vondst, en duidelijkere meldingen als prijzen niet vernieuwd kunnen worden. 87 Playwright-tests."
-      }
+      },
+      "tests": {
+        "en": "87 Playwright tests",
+        "nl": "87 Playwright-tests"
+      },
+      "repo": "https://github.com/JulieUlie/schatkaart"
     },
     {
       "slug": "presence-audit",
@@ -280,6 +326,10 @@
       "details": {
         "en": "New: a report you can use fully with the keyboard (real tabs, focus that follows the report), plain-language errors when the server is busy, and the privacy note on phones too. 32 Playwright tests and 41 Postman checks.",
         "nl": "Nieuw: een rapport dat volledig met het toetsenbord werkt (echte tabbladen, focus die het rapport volgt), begrijpelijke foutmeldingen als de server druk is, en de privacymelding nu ook op telefoons. 32 Playwright-tests en 41 Postman-controles."
+      },
+      "tests": {
+        "en": "32 Playwright · 41 Postman tests",
+        "nl": "32 Playwright- · 41 Postman-tests"
       }
     },
     {
@@ -309,7 +359,12 @@
       "details": {
         "en": "New: a refused claim points to the exact field to fix, dark mode now covers checkboxes and menus, sturdier case pages, and a corrected answer about what is stored. 60 Playwright tests.",
         "nl": "Nieuw: een geweigerde claim wijst het juiste veld aan, de donkere modus geldt nu ook voor vinkjes en menu's, stevigere dossierpagina's, en een gecorrigeerd antwoord over wat bewaard wordt. 60 Playwright-tests."
-      }
+      },
+      "tests": {
+        "en": "60 Playwright tests",
+        "nl": "60 Playwright-tests"
+      },
+      "repo": "https://github.com/JulieUlie/maskountability"
     },
     {
       "slug": "liefvosje",
@@ -335,7 +390,12 @@
       "details": {
         "en": "New: every fox has its own link (?seed=), colours redraw while you drag, \"Reset sliders\" keeps your fox, and better contrast and keyboard focus. 10 Playwright tests.",
         "nl": "Nieuw: elke vos heeft een eigen link (?seed=), kleuren tekenen mee terwijl je sleept, \"Reset sliders\" houdt je vos, en beter contrast en toetsenbordfocus. 10 Playwright-tests."
-      }
+      },
+      "tests": {
+        "en": "10 Playwright tests",
+        "nl": "10 Playwright-tests"
+      },
+      "repo": "https://github.com/JulieUlie/liefvosje"
     }
   ]
 }
