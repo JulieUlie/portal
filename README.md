@@ -11,6 +11,22 @@ All of Julie Toussaint's web apps in one place. Pick one and open it right in yo
 - The portal is available in English (the default) and Dutch, and remembers the visitor's choice.
 - It is vanilla HTML, CSS and JavaScript, with no build step.
 
+## Structure
+
+```
+site/apps.json     All apps: names, texts, versions, links (the only file to edit)
+site/index.html    Page shell
+site/app.js        Rendering, search, filters, paging, pop-up and animations
+site/style.css     Styles
+scripts/og.mjs     Renders the share banner
+```
+
+## Why it is built this way
+
+- **Data-driven from one JSON file:** adding or updating an app is a one-object change, with no HTML to touch, so the portal stays in step with every release.
+- **State in the URL:** every search, filter and open app can be shared or bookmarked as a link, and Back works as expected.
+- **No framework:** the page is small, so vanilla JavaScript keeps it fast and dependency-free.
+
 ## Details pop-up
 
 Clicking a card opens its details: category, version and date, a short summary, a "New in vN" line (`whatsNew`), the number of automated tests (`tests`), the tags, an Open button in the app's own colour, and a GitHub button when the app's source is public (`repo`).
