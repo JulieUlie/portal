@@ -361,3 +361,14 @@ img { display: block; max-width: 100%; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+
+/* ---------- Touch refinements: 16px search (no iOS zoom), 44px tap targets ---------- */
+@media (pointer: coarse) {
+  .search input { font-size: 1rem; height: 44px; }
+  .iconbtn { width: 44px; height: 44px; }
+  .chip { height: 40px; }
+  .lang button { height: 38px; width: 44px; }
+  .lang::before { width: 44px; height: 38px; }
+  .lang[data-active="nl"]::before { translate: 44px 0; }
+  .pager__dot { width: 32px; height: 44px; }
+}

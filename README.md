@@ -11,6 +11,10 @@ All of Julie Toussaint's web apps in one place. Pick one and open it right in yo
 - The portal is available in English (the default) and Dutch, and remembers the visitor's choice.
 - It is vanilla HTML, CSS and JavaScript, with no build step.
 
+## Phone polish (30 Nov 2026)
+
+Search input 16px and 44px tall (no iOS zoom), and on touch screens bigger icon buttons, chips, EN/NL toggle and pager dots.
+
 ## Structure
 
 ```
