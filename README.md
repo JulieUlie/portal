@@ -52,7 +52,7 @@ Every animation has a job: it shows where something came from or where it went.
 - **Details:** the pop-up grows out of the card you clicked. The banner travels into place first and the details unfold under it. Closing (button, backdrop, Esc or Back) shrinks it back into the card.
 - **Hover:** cards tilt toward the pointer with a moving glare, and a spotlight lights up the background grid around the cursor.
 - **Small touches:** the language pill slides between EN and NL, the picked category chip pulses, the sort icon spins when it swaps, and the "new" dot pings.
-- Rainbow borders sit at 70% strength (full on hover or focus) with a soft glow behind them, so the banners stay the focus. They rotate a pre-drawn gradient layer on one shared clock, so many cards stay cheap to draw. Visitors with `prefers-reduced-motion` get no animation at all.
+- Only the app cards are rainbow: a rotating rainbow outline at 70% strength (full on hover or focus), with no glow behind it, so the banners stay the focus. The outline rotates a pre-drawn gradient layer on one shared clock, so many cards stay cheap to draw. Every other control (category chips, language switch, page dots, pop-up) has a calm, static style: the selected state is a plain light fill. Visitors with `prefers-reduced-motion` get no animation at all.
 
 ## Run locally
 

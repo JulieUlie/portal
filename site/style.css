@@ -1,5 +1,5 @@
 /* Web apps portal · rainbow, glowing, high-tech.
-   Always dark. Every card has a rotating conic rainbow border plus a soft glow of the same gradient behind it.
+   Always dark. Only the cards carry rainbow: a rotating conic rainbow outline. Every other control is static and neutral.
    The page always fits one screen: the grid takes the space left over and pages instead of scrolling. */
 
 @property --a { syntax: "<angle>"; inherits: false; initial-value: 0deg; }
@@ -121,11 +121,10 @@ img { display: block; max-width: 100%; }
 }
 .lang button:hover { color: var(--ink); }
 .lang button[aria-pressed="true"] { color: #08080d; }
-/* the rainbow pill slides to the chosen language instead of jumping */
+/* the light pill marks the chosen language (no rainbow, no motion) */
 .lang::before {
   content: ""; position: absolute; z-index: -1; top: 3px; left: 3px; width: 38px; height: 28px; border-radius: 999px;
-  background: var(--rainbow-lin); box-shadow: 0 0 12px -4px rgba(255, 210, 61, .4);
-  transition: translate .4s cubic-bezier(.3, 1.35, .5, 1);
+  background: var(--ink);
 }
 .lang[data-active="nl"]::before { translate: 38px 0; }
 
@@ -151,22 +150,10 @@ img { display: block; max-width: 100%; }
 }
 .chip:hover { color: var(--ink); border-color: rgba(255, 255, 255, .35); }
 .chip__n { color: var(--ink-3); font-size: .75rem; }
-.chip[aria-pressed="true"] {
-  border: 1.5px solid transparent; color: var(--ink); --ring-bg: #11111c;
-  background: linear-gradient(var(--ring-bg), var(--ring-bg)) padding-box, conic-gradient(from var(--a), var(--rainbow)) border-box;
-  animation: spin var(--spin) linear infinite; animation-delay: var(--delay, 0s); box-shadow: 0 0 16px -8px rgba(61, 180, 255, .6);
-}
-.chip[aria-pressed="true"] .chip__n { color: var(--ink-2); }
-/* lock-on pulse when a category is picked */
-.chip.pick::after {
-  content: ""; position: absolute; inset: -2px; border-radius: inherit; pointer-events: none;
-  box-shadow: 0 0 0 1.5px rgba(122, 92, 255, .85), 0 0 22px rgba(61, 180, 255, .7);
-  animation: pick .6s cubic-bezier(.2, .8, .2, 1) both;
-}
-@keyframes pick { from { opacity: 1; scale: 1; } to { opacity: 0; scale: 1.12 1.35; } }
-/* sort icon spins in when it swaps (display none -> block restarts the animation) */
-#sort .ic { animation: flip-in .45s cubic-bezier(.3, 1.4, .5, 1); }
-@keyframes flip-in { from { rotate: -140deg; scale: .4; opacity: 0; } }
+/* selected chip: a plain light fill, no rainbow; only the cards carry the animated rainbow */
+.chip[aria-pressed="true"] { border-color: var(--ink); background: var(--ink); color: #08080d; }
+.chip[aria-pressed="true"]:hover { border-color: var(--ink); color: #08080d; }
+.chip[aria-pressed="true"] .chip__n { color: #4a4a5c; }
 #sort .ic--az, #sort[data-sort="name"] .ic--clock { display: none; }
 #sort[data-sort="name"] .ic--az { display: block; }
 
@@ -191,7 +178,7 @@ img { display: block; max-width: 100%; }
 .card__ring, .card__glow { position: absolute; border-radius: 16px; overflow: hidden; pointer-events: none; }
 .card__ring { inset: 0; z-index: 0; opacity: .7; transition: opacity .3s; }
 .card:hover .card__ring, .card:focus-within .card__ring { opacity: 1; }
-.card__glow { inset: 8px; z-index: -1; filter: blur(20px); opacity: .16; transition: opacity .3s, inset .3s; }
+.card__glow { display: none; } /* only the outline is rainbow-animated, no glow behind the card */
 .card__ring i, .card__glow i {
   position: absolute; left: 50%; top: 50%; width: 220%; aspect-ratio: 1;
   background: conic-gradient(var(--rainbow));
@@ -261,19 +248,19 @@ img { display: block; max-width: 100%; }
 .pager[hidden] { display: none; }
 .pager__dots { display: flex; align-items: center; gap: 2px; }
 .pager__dot { width: 22px; height: 22px; display: grid; place-items: center; border: 0; background: none; padding: 0; cursor: pointer; }
-.pager__dot::before { content: ""; width: 7px; height: 7px; border-radius: 4px; background: var(--line-2); transition: width .25s; }
-.pager__dot[aria-current="page"]::before { width: 22px; background: var(--rainbow-lin); box-shadow: 0 0 10px rgba(122, 92, 255, .8); }
+.pager__dot::before { content: ""; width: 7px; height: 7px; border-radius: 4px; background: var(--line-2); }
+.pager__dot[aria-current="page"]::before { width: 22px; background: var(--ink); }
 .pager__num { min-width: 5ch; text-align: center; font: 500 .8125rem var(--font-mono); color: var(--ink-2); }
 
 /* ---------- Detail dialog ---------- */
 .dlg {
   width: min(680px, calc(100% - 32px)); max-height: calc(100dvh - 32px); padding: 0; overflow: visible;
-  border-radius: 20px; color: var(--ink); --ring-w: 1.5px; --ring-bg: var(--panel); animation-delay: var(--delay, 0s);
-  box-shadow: 0 0 60px -14px rgba(122, 92, 255, .35), 0 0 90px -34px rgba(255, 61, 110, .35);
+  border: 1px solid var(--line-2); border-radius: 20px; background: var(--panel); color: var(--ink);
+  box-shadow: 0 24px 60px -20px rgba(0, 0, 0, .8);
 }
 .dlg[open] { display: block; }
 .dlg::backdrop { background: rgba(4, 4, 8, .7); backdrop-filter: blur(6px); }
-.dlg__in { display: flex; flex-direction: column; max-height: calc(100dvh - 36px); border-radius: 18.5px; overflow: hidden; }
+.dlg__in { display: flex; flex-direction: column; max-height: calc(100dvh - 34px); border-radius: 19px; overflow: hidden; }
 .dlg__media { flex: 0 1 auto; min-height: 0; aspect-ratio: 1200 / 630; max-height: 44dvh; background: var(--panel-2); overflow: hidden; }
 .dlg__media img { width: 100%; height: 100%; object-fit: cover; }
 .dlg__body { flex: 0 1 auto; min-height: 0; overflow-y: auto; overscroll-behavior: contain; display: grid; gap: 12px; padding: 18px 22px 22px; }
@@ -298,16 +285,7 @@ img { display: block; max-width: 100%; }
   box-shadow: 0 0 26px -6px var(--app), inset 0 1px 0 rgba(255, 255, 255, .25);
   transition: box-shadow .2s, filter .2s;
 }
-.btn::after {
-  content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
-  background: linear-gradient(100deg, transparent 30%, rgba(255, 255, 255, .35) 50%, transparent 70%);
-  transform: translateX(-120%);
-}
 .btn:hover { filter: brightness(1.08); box-shadow: 0 0 36px -4px var(--app), inset 0 1px 0 rgba(255, 255, 255, .3); }
-.btn:hover::after { animation: shine .9s ease-out; }
-.btn .ic { transition: translate .25s cubic-bezier(.3, 1.4, .5, 1); }
-.btn:hover .ic { translate: 3px -3px; }
-@keyframes shine { to { transform: translateX(120%); } }
 .dlg__actions .iconbtn { width: 46px; height: 46px; border-radius: 14px; }
 @media (max-height: 560px) { .dlg__media, .dlg .tags { display: none; } }
 
