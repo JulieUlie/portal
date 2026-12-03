@@ -260,26 +260,30 @@
         {
           "en": "Belgium",
           "nl": "België"
+        },
+        {
+          "en": "Amish",
+          "nl": "Amish"
         }
       ],
-      "version": "v12",
-      "updated": "2026-11-30",
+      "version": "v13",
+      "updated": "2026-12-03",
       "summary": {
-        "en": "A cosy board-game-style city builder, set in Antwerp, Brussels, Ghent and Oasis Bay.",
-        "nl": "Een gezellige stadsbouwer op bordspelbasis, gezet in Antwerpen, Brussel, Gent en Oasis Bay."
+        "en": "A cosy board-game-style city builder, set in Antwerp, Brussels, Ghent, Oasis Bay and the Amish valley of Gnadedaal.",
+        "nl": "Een gezellige stadsbouwer op bordspelbasis, gezet in Antwerpen, Brussel, Gent, Oasis Bay en het Amish-dal Gnadedaal."
       },
       "details": {
-        "en": "New: a Mayor's office menu that scrolls on short screens and works as a real dialog, full resource names in the Market, readable contrast everywhere, and live weather that no longer mixes up cities. 56 Playwright tests.",
-        "nl": "Nieuw: een burgemeestersmenu dat scrolt op lage schermen en als echte dialoog werkt, volledige grondstofnamen in de Markt, overal leesbaar contrast, en live weer dat steden niet meer door elkaar haalt. 56 Playwright-tests."
+        "en": "New: Gnadedaal, an Amish valley with fields, bank barns, horse-drawn buggies and plain-dress townsfolk raising barns, quilting and hoeing. On that map every button and text is in Pennsylvania Dutch until you switch cities. 57 Playwright tests.",
+        "nl": "Nieuw: Gnadedaal, een Amish-dal met akkers, schuren, paard-en-buggies en inwoners in eenvoudige kleding die schuren bouwen, quilten en wieden. Op die kaart is elke knop en tekst in het Pennsylvania-Duits tot je van stad wisselt. 57 Playwright-tests."
       },
       "tests": {
-        "en": "56 Playwright tests",
-        "nl": "56 Playwright-tests"
+        "en": "57 Playwright tests",
+        "nl": "57 Playwright-tests"
       },
       "repo": "https://github.com/JulieUlie/uptime-city",
       "whatsNew": {
-        "en": "Phone polish: 16px inputs (no iOS zoom), 44px tap targets and safe-area spacing.",
-        "nl": "Mobiele afwerking: 16px-invoervelden (geen iOS-zoom), tikvlakken van 44px en ruimte voor de notch."
+        "en": "Gnadedaal: an Amish valley map, fully in Pennsylvania Dutch, with buggies and barn raisings.",
+        "nl": "Gnadedaal: een Amish-dalkaart, volledig in het Pennsylvania-Duits, met buggies en schuurbouw."
       }
     },
     {
