@@ -191,6 +191,14 @@ img { display: block; max-width: 100%; }
 .card__media { position: absolute; inset: 1.5px; z-index: 1; border-radius: 14.5px; overflow: hidden; background: var(--panel-2); }
 .card__media img { width: 100%; height: 100%; object-fit: cover; transition: filter .3s; filter: saturate(.95) brightness(.95); }
 .card:hover .card__media img { filter: saturate(1.1) brightness(1.05); }
+/* banner slideshow: every card crossfades on one shared clock (app.js), the dots are plain, never animated */
+.card__media.slides img.slide { position: absolute; inset: 0; opacity: 0; transition: opacity .9s ease, filter .3s; }
+.card__media.slides img.slide.on { opacity: 1; }
+.slide-dots { position: absolute; top: 9px; right: 10px; z-index: 2; display: flex; gap: 5px; padding: 4px 6px; border-radius: 99px;
+  background: rgba(6, 6, 11, .45); pointer-events: none; }
+.slide-dots i { width: 6px; height: 6px; border-radius: 50%; background: rgba(255, 255, 255, .4); }
+.slide-dots i.on { background: var(--ink); }
+.slide-dots i[hidden] { display: none; }
 /* glare that follows the pointer over the banner */
 .card__media::before {
   content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none; opacity: 0; transition: opacity .35s;

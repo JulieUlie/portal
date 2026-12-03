@@ -1,5 +1,5 @@
 {
-  "_readme": "One object per app. New app = add one object (+ optionally an image in img/). Required: slug, name, url, summary, category. Optional: color (#rrggbb, the app's own colour for its Open button), image, emoji, version, updated (YYYY-MM-DD), tags, new, featured, tests (shown in the details, e.g. \"43 Playwright tests\"), whatsNew (one line: what the current version added), repo (public GitHub URL, shown as a button), pinned (always first, in every sort and filter; the portfolio is the centrepiece), details. Any text (summary, details, tags, category labels) can be a plain string or { \"en\": \"...\", \"nl\": \"...\" }; English is the fallback.",
+  "_readme": "One object per app. New app = add one object (+ optionally an image in img/). Required: slug, name, url, summary, category. Optional: color (#rrggbb, the app's own colour for its Open button), image, slides (extra banners shown after image in a slideshow on the card, e.g. [\"img/<slug>-2.jpg?v=YYYYMMDD\"], 1200x630), emoji, version, updated (YYYY-MM-DD), tags, new, featured, tests (shown in the details, e.g. \"43 Playwright tests\"), whatsNew (one line: what the current version added), repo (public GitHub URL, shown as a button), pinned (always first, in every sort and filter; the portfolio is the centrepiece), details. Any text (summary, details, tags, category labels) can be a plain string or { \"en\": \"...\", \"nl\": \"...\" }; English is the fallback.",
   "categories": {
     "portfolio": {
       "en": "About me",
@@ -30,6 +30,9 @@
       "url": "https://jt.julietous.workers.dev/",
       "color": "#2f6fde",
       "image": "img/portfolio.jpg?v=20261116",
+      "slides": [
+        "img/portfolio-2.jpg?v=20261203"
+      ],
       "category": "portfolio",
       "tags": [
         "portfolio",
@@ -58,6 +61,9 @@
       "url": "https://goingrate.julietous.workers.dev/",
       "color": "#1f4fd1",
       "image": "img/goingrate.jpg?v=20261202",
+      "slides": [
+        "img/goingrate-2.jpg?v=20261203"
+      ],
       "category": "tool",
       "tags": [
         {
@@ -102,6 +108,9 @@
       "url": "https://riddlestorm.julietous.workers.dev/",
       "color": "#7aa2ff",
       "image": "img/riddlestorm.jpg?v=20261117c",
+      "slides": [
+        "img/riddlestorm-2.jpg?v=20261203"
+      ],
       "category": "research",
       "tags": [
         {
@@ -149,6 +158,9 @@
       "url": "https://applytrack.julietous.workers.dev/",
       "color": "#0c5afe",
       "image": "img/applytrack.png?v=20261123",
+      "slides": [
+        "img/applytrack-2.jpg?v=20261203"
+      ],
       "category": "tool",
       "tags": [
         {
@@ -187,6 +199,9 @@
       "url": "https://webcave.julietous.workers.dev/",
       "color": "#7b5cd6",
       "image": "img/webcave.jpg?v=20261117",
+      "slides": [
+        "img/webcave-2.jpg?v=20261203"
+      ],
       "category": "game",
       "tags": [
         {
@@ -229,6 +244,9 @@
       "url": "https://uptimecity.julietous.workers.dev/",
       "color": "#3fa34d",
       "image": "img/uptime-city.jpg?v=20261116",
+      "slides": [
+        "img/uptime-city-2.jpg?v=20261203"
+      ],
       "category": "game",
       "tags": [
         {
@@ -271,6 +289,9 @@
       "url": "https://schatkaart.julietous.workers.dev/",
       "color": "#e0a526",
       "image": "img/schatkaart.png?v=20261116",
+      "slides": [
+        "img/schatkaart-2.jpg?v=20261203"
+      ],
       "category": "tool",
       "tags": [
         {
@@ -310,6 +331,9 @@
       "url": "https://presence-audit.julietous.workers.dev/",
       "color": "#2a9d8f",
       "image": "img/presence-audit.png?v=20261117",
+      "slides": [
+        "img/presence-audit-2.jpg?v=20261203"
+      ],
       "category": "tool",
       "tags": [
         {
@@ -351,6 +375,9 @@
       "url": "https://maskountability.julietous.workers.dev/",
       "color": "#5b6b7f",
       "image": "img/maskountability.png?v=20261117",
+      "slides": [
+        "img/maskountability-2.jpg?v=20261203"
+      ],
       "category": "research",
       "tags": [
         {
@@ -389,6 +416,9 @@
       "url": "https://liefvosje.julietous.workers.dev/",
       "color": "#d2642a",
       "image": "img/liefvosje.jpg?v=20261116b",
+      "slides": [
+        "img/liefvosje-2.jpg?v=20261203"
+      ],
       "category": "art",
       "tags": [
         {

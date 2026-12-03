@@ -95,9 +95,46 @@
   }));
 
   // ---------- Cards ----------
+  // ---------- Banner slideshow ----------
+  // An app with `slides` in apps.json shows its banner and those extra banners in turn. Every card switches on one
+  // shared clock (no per-card offsets, like the rainbow borders). The clock pauses while the pointer is over the
+  // grid or a dialog is open, when the tab is hidden, and never runs with reduced motion (WCAG 2.2.2).
+  const SLIDE_MS = 6000;
+  let slideN = 0, slidePaused = false;
+  function paintSlide(m) {
+    const imgs = m.querySelectorAll("img.slide");
+    if (!imgs.length) return;
+    const k = slideN % imgs.length;
+    imgs.forEach((im, i) => im.classList.toggle("on", i === k));
+    m.querySelectorAll(".slide-dots i").forEach((d, i) => { d.classList.toggle("on", i === k); d.hidden = i >= imgs.length; });
+  }
+  const paintSlides = () => grid.querySelectorAll(".card__media.slides").forEach(paintSlide);
+  setInterval(() => {
+    if (slidePaused || dlg.open || document.hidden || reduce.matches) return;
+    slideN++; paintSlides();
+  }, SLIDE_MS);
+  // only a mouse pauses it: a tap on a phone fires pointerenter too, and must not freeze the slideshow
+  grid.addEventListener("pointerenter", (e) => { if (e.pointerType === "mouse") slidePaused = true; });
+  grid.addEventListener("pointerleave", () => { slidePaused = false; });
+  // the banner the card shows right now (the dialog opens with the same one, so the morph matches)
+  function shownImage(a) {
+    const list = [a.image, ...(a.slides || [])].filter(Boolean);
+    return list[slideN % list.length];
+  }
+
   function media(a, cls) {
     const wrap = el("div", { class: cls });
-    if (a.image) {
+    const list = [a.image, ...(a.slides || [])].filter(Boolean);
+    if (list.length > 1) {
+      wrap.classList.add("slides");
+      list.forEach((src, i) => {
+        const img = el("img", { src, alt: "", width: 1200, height: 630, class: "slide", loading: i ? "lazy" : "eager" });
+        img.addEventListener("error", () => { img.remove(); paintSlide(wrap); }, { once: true });
+        wrap.append(img);
+      });
+      wrap.append(el("div", { class: "slide-dots", "aria-hidden": "true" }, ...list.map(() => el("i"))));
+      paintSlide(wrap);   // start on the slide every other card shows now
+    } else if (a.image) {
       const img = el("img", { src: a.image, alt: "", width: 1200, height: 630 });
       img.addEventListener("error", () => img.replaceWith(el("div", { class: "card__ph", text: a.emoji || "▦" })), { once: true });
       wrap.append(img);
@@ -409,7 +446,7 @@
     const a = apps.find((x) => x.slug === slug);
     if (!a) return;
     const img = $("#dlg-img");
-    img.hidden = !a.image; if (a.image) img.src = a.image;
+    img.hidden = !a.image; if (a.image) img.src = shownImage(a);
     $("#dlg-meta").textContent = metaLine(a).textContent;
     $("#dlg-title").textContent = a.name;
     $("#dlg-summary").textContent = tx(a.summary);
