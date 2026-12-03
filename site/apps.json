@@ -80,25 +80,25 @@
           "nl": "browserextensie"
         }
       ],
-      "version": "v5",
-      "updated": "2026-11-30",
+      "version": "v7",
+      "updated": "2026-12-02",
       "new": true,
       "summary": {
         "en": "The going rate next to real Flemish property listings from 7 public sources, on a live map and on Immoweb. Not investment advice.",
         "nl": "De marktprijs naast echte Vlaamse vastgoedaanbiedingen uit 7 publieke bronnen, op een live kaart en op Immoweb. Geen beleggingsadvies."
       },
       "details": {
-        "en": "Going Rate puts the going rate next to real Flemish property listings: what similar homes recently sold for nearby, from Statbel notarial sale prices, adjusted for size, EPC label, age and plot, with risk flags and the total cost to buy. The map combines 7 public-sector sources: Finimmoweb, Vastgoedtransacties, Regie der Gebouwen, AG Vespa, sogent, IGEAN and Woonhaven Antwerpen, refreshed every morning. A browser extension for Chrome and Edge adds a Going Rate panel to Immoweb listings. Social and affordable-housing sales are never scored as deals. Covers Antwerpen, Limburg, Oost-Vlaanderen and Vlaams-Brabant. Not investment advice.",
-        "nl": "Going Rate zet de marktprijs naast echte Vlaamse vastgoedaanbiedingen: wat vergelijkbare woningen in de buurt recent opbrachten, uit de notariële verkoopprijzen van Statbel, aangepast voor oppervlakte, EPC-label, ouderdom en perceel, met risicovlaggen en de totale aankoopkost. De kaart combineert 7 publieke bronnen: Finimmoweb, Vastgoedtransacties, Regie der Gebouwen, AG Vespa, sogent, IGEAN en Woonhaven Antwerpen, elke ochtend ververst. Een browserextensie voor Chrome en Edge voegt een Going Rate-paneel toe aan Immoweb-aanbiedingen. Sociale en betaalbare woningen worden nooit als koopje gescoord. Dekt Antwerpen, Limburg, Oost-Vlaanderen en Vlaams-Brabant. Geen beleggingsadvies."
+        "en": "Going Rate puts the going rate next to real Flemish property listings: what similar homes recently sold for nearby, from Statbel notarial sale prices, adjusted for size, EPC label, age and plot, with risk flags and the total cost to buy. The map combines 7 public-sector sources: Finimmoweb, Vastgoedtransacties, Regie der Gebouwen, AG Vespa, sogent, IGEAN and Woonhaven Antwerpen, refreshed every morning. A browser extension for Chrome and Edge adds a Going Rate panel to Immoweb listings and a badge to every search result, with an on/off switch in the toolbar. Social and affordable-housing sales are never scored as deals. Covers Antwerpen, Limburg, Oost-Vlaanderen and Vlaams-Brabant. Not investment advice.",
+        "nl": "Going Rate zet de marktprijs naast echte Vlaamse vastgoedaanbiedingen: wat vergelijkbare woningen in de buurt recent opbrachten, uit de notariële verkoopprijzen van Statbel, aangepast voor oppervlakte, EPC-label, ouderdom en perceel, met risicovlaggen en de totale aankoopkost. De kaart combineert 7 publieke bronnen: Finimmoweb, Vastgoedtransacties, Regie der Gebouwen, AG Vespa, sogent, IGEAN en Woonhaven Antwerpen, elke ochtend ververst. Een browserextensie voor Chrome en Edge voegt een Going Rate-paneel toe aan Immoweb-aanbiedingen en een badge aan elk zoekresultaat, met een aan/uit-schakelaar in de werkbalk. Sociale en betaalbare woningen worden nooit als koopje gescoord. Dekt Antwerpen, Limburg, Oost-Vlaanderen en Vlaams-Brabant. Geen beleggingsadvies."
       },
       "tests": {
-        "en": "117 Playwright · 181 pytest tests",
-        "nl": "117 Playwright- · 181 pytest-tests"
+        "en": "143 Playwright · 181 pytest tests",
+        "nl": "143 Playwright- · 181 pytest-tests"
       },
       "repo": "https://github.com/JulieUlie/goingrate",
       "whatsNew": {
-        "en": "Phone polish: 16px inputs (no iOS zoom), 44px tap targets and safe-area spacing.",
-        "nl": "Mobiele afwerking: 16px-invoervelden (geen iOS-zoom), tikvlakken van 44px en ruimte voor de notch."
+        "en": "Immoweb extension 1.2: a toolbar switch, Going Rate badges on Immoweb search results and an automatic retry.",
+        "nl": "Immoweb-extensie 1.2: een schakelaar in de werkbalk, Going Rate-badges in de zoekresultaten van Immoweb en automatisch opnieuw proberen."
       }
     },
     {
