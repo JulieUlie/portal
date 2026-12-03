@@ -31,7 +31,7 @@
       "color": "#2f6fde",
       "image": "img/portfolio.jpg?v=20261116",
       "slides": [
-        "img/portfolio-2.jpg?v=20261203"
+        "img/portfolio-2.jpg?v=20261203b"
       ],
       "category": "portfolio",
       "tags": [
@@ -62,7 +62,7 @@
       "color": "#1f4fd1",
       "image": "img/goingrate.jpg?v=20261202",
       "slides": [
-        "img/goingrate-2.jpg?v=20261203"
+        "img/goingrate-2.jpg?v=20261203b"
       ],
       "category": "tool",
       "tags": [
@@ -109,7 +109,7 @@
       "color": "#7aa2ff",
       "image": "img/riddlestorm.jpg?v=20261117c",
       "slides": [
-        "img/riddlestorm-2.jpg?v=20261203"
+        "img/riddlestorm-2.jpg?v=20261203b"
       ],
       "category": "research",
       "tags": [
@@ -159,7 +159,7 @@
       "color": "#0c5afe",
       "image": "img/applytrack.png?v=20261123",
       "slides": [
-        "img/applytrack-2.jpg?v=20261203"
+        "img/applytrack-2.jpg?v=20261203b"
       ],
       "category": "tool",
       "tags": [
@@ -200,7 +200,7 @@
       "color": "#7b5cd6",
       "image": "img/webcave.jpg?v=20261117",
       "slides": [
-        "img/webcave-2.jpg?v=20261203"
+        "img/webcave-2.jpg?v=20261203b"
       ],
       "category": "game",
       "tags": [
@@ -245,7 +245,7 @@
       "color": "#3fa34d",
       "image": "img/uptime-city.jpg?v=20261116",
       "slides": [
-        "img/uptime-city-2.jpg?v=20261203"
+        "img/uptime-city-2.jpg?v=20261203b"
       ],
       "category": "game",
       "tags": [
@@ -290,7 +290,7 @@
       "color": "#e0a526",
       "image": "img/schatkaart.png?v=20261116",
       "slides": [
-        "img/schatkaart-2.jpg?v=20261203"
+        "img/schatkaart-2.jpg?v=20261203b"
       ],
       "category": "tool",
       "tags": [
@@ -332,7 +332,7 @@
       "color": "#2a9d8f",
       "image": "img/presence-audit.png?v=20261117",
       "slides": [
-        "img/presence-audit-2.jpg?v=20261203"
+        "img/presence-audit-2.jpg?v=20261203b"
       ],
       "category": "tool",
       "tags": [
@@ -376,7 +376,7 @@
       "color": "#5b6b7f",
       "image": "img/maskountability.png?v=20261117",
       "slides": [
-        "img/maskountability-2.jpg?v=20261203"
+        "img/maskountability-2.jpg?v=20261203b"
       ],
       "category": "research",
       "tags": [
@@ -417,7 +417,7 @@
       "color": "#d2642a",
       "image": "img/liefvosje.jpg?v=20261116b",
       "slides": [
-        "img/liefvosje-2.jpg?v=20261203"
+        "img/liefvosje-2.jpg?v=20261203b"
       ],
       "category": "art",
       "tags": [
