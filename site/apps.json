@@ -243,7 +243,7 @@
       "emoji": "🏙️",
       "url": "https://uptimecity.julietous.workers.dev/",
       "color": "#3fa34d",
-      "image": "img/uptime-city.jpg?v=20261203",
+      "image": "img/uptime-city.jpg?v=20261204",
       "slides": [
         "img/uptime-city-2.jpg?v=20261203c"
       ],
@@ -266,15 +266,15 @@
           "nl": "Amish"
         }
       ],
-      "version": "v13",
-      "updated": "2026-12-03",
+      "version": "v14",
+      "updated": "2026-12-04",
       "summary": {
-        "en": "A cosy board-game-style city builder, set in Antwerp, Brussels, Ghent, Oasis Bay and the Amish valley of Gnadedaal.",
-        "nl": "Een gezellige stadsbouwer op bordspelbasis, gezet in Antwerpen, Brussel, Gent, Oasis Bay en het Amish-dal Gnadedaal."
+        "en": "A cosy board-game-style city builder, set in Antwerp, Brussels, Ghent, Nahr al-Tamr and the Amish valley of Friedensdaal.",
+        "nl": "Een gezellige stadsbouwer op bordspelbasis, gezet in Antwerpen, Brussel, Gent, Nahr al-Tamr en het Amish-dal Friedensdaal."
       },
       "details": {
-        "en": "New: Gnadedaal, an Amish valley with fields, bank barns, horse-drawn buggies and plain-dress townsfolk raising barns, quilting and hoeing. On that map every button and text is in Pennsylvania Dutch until you switch cities. 57 Playwright tests.",
-        "nl": "Nieuw: Gnadedaal, een Amish-dal met akkers, schuren, paard-en-buggies en inwoners in eenvoudige kleding die schuren bouwen, quilten en wieden. Op die kaart is elke knop en tekst in het Pennsylvania-Duits tot je van stad wisselt. 57 Playwright-tests."
+        "en": "New: Friedensdaal, an Amish valley with fields, bank barns, horse-drawn buggies and plain-dress townsfolk raising barns, quilting and hoeing. On that map every button and text is in Pennsylvania Dutch until you switch cities. 57 Playwright tests.",
+        "nl": "Nieuw: Friedensdaal, een Amish-dal met akkers, schuren, paard-en-buggies en inwoners in eenvoudige kleding die schuren bouwen, quilten en wieden. Op die kaart is elke knop en tekst in het Pennsylvania-Duits tot je van stad wisselt. 57 Playwright-tests."
       },
       "tests": {
         "en": "57 Playwright tests",
@@ -282,8 +282,8 @@
       },
       "repo": "https://github.com/JulieUlie/uptime-city",
       "whatsNew": {
-        "en": "Gnadedaal: an Amish valley map, fully in Pennsylvania Dutch, with buggies and barn raisings.",
-        "nl": "Gnadedaal: een Amish-dalkaart, volledig in het Pennsylvania-Duits, met buggies en schuurbouw."
+        "en": "Trains in Antwerpen, Brussel and Gent with historic stations and level crossings, curved rivers and canals, Kufi and Fraktur lettering, and more detailed trees and mountains.",
+        "nl": "Treinen in Antwerpen, Brussel en Gent met historische stations en overwegen, bochtige rivieren en kanalen, Kufi- en Fraktur-letters, en meer detail op bomen en bergen."
       }
     },
     {
