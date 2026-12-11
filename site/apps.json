@@ -78,7 +78,8 @@
         {
           "en": "browser extension",
           "nl": "browserextensie"
-        }
+        },
+        "Postman"
       ],
       "version": "v15",
       "updated": "2026-12-11",
@@ -92,13 +93,13 @@
         "nl": "Going Rate zet de marktprijs naast echte Vlaamse vastgoedaanbiedingen: wat vergelijkbare woningen in de buurt recent opbrachten, uit de notariële verkoopprijzen van Statbel, aangepast voor oppervlakte, EPC-label, ouderdom en perceel, met risicovlaggen en de totale aankoopkost. De kaart combineert 7 publieke bronnen: Finimmoweb, Vastgoedtransacties, Regie der Gebouwen, AG Vespa, sogent, IGEAN en Woonhaven Antwerpen, elke ochtend ververst. Een browserextensie voor Chrome en Edge voegt een Going Rate-paneel toe aan Immoweb-aanbiedingen en een badge aan elk zoekresultaat, met een aan/uit-schakelaar in de werkbalk en een eigen volglijst die prijswijzigingen bijhoudt. Op Spaanse aanbiedingen (Idealista, Fotocasa, Zimmo International, in elke taal van de site) toont ze de prijs per m², de volglijst en de prijstrend van de regio uit de woningprijsindex van INE, live geladen. Op Italiaanse aanbiedingen (Idealista.it, Immobiliare.it) doet ze hetzelfde met de woningprijstrend van ISTAT per landsdeel en voor Rome, Milaan en Turijn. Sociale en betaalbare woningen worden nooit als koopje gescoord. Dekt Antwerpen, Limburg, Oost-Vlaanderen en Vlaams-Brabant. Geen beleggingsadvies."
       },
       "tests": {
-        "en": "185 Playwright · 181 pytest tests",
-        "nl": "185 Playwright- · 181 pytest-tests"
+        "en": "185 Playwright · 164 Postman · 181 pytest tests",
+        "nl": "185 Playwright- · 164 Postman- · 181 pytest-tests"
       },
       "repo": "https://github.com/JulieUlie/goingrate",
       "whatsNew": {
-        "en": "Extension 1.8: Italian listings on Idealista.it and Immobiliare.it, with the live ISTAT house price trend per area and for Rome, Milan and Turin. Guide, map and extension now also in Italian.",
-        "nl": "Extensie 1.8: Italiaanse aanbiedingen op Idealista.it en Immobiliare.it, met de live woningprijstrend van ISTAT per landsdeel en voor Rome, Milaan en Turijn. Gids, kaart en extensie nu ook in het Italiaans."
+        "en": "Extension 1.8: Italian listings on Idealista.it and Immobiliare.it, with the live ISTAT house price trend per area and for Rome, Milan and Turin. Guide, map and extension now also in Italian. New: Postman REST API tests (31 requests, 164 assertions), run with Newman on every push.",
+        "nl": "Extensie 1.8: Italiaanse aanbiedingen op Idealista.it en Immobiliare.it, met de live woningprijstrend van ISTAT per landsdeel en voor Rome, Milaan en Turijn. Gids, kaart en extensie nu ook in het Italiaans. Nieuw: Postman-REST-API-tests (31 requests, 164 assertions), met Newman bij elke push."
       }
     },
     {
