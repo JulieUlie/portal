@@ -31,7 +31,8 @@
       "color": "#2f6fde",
       "image": "img/portfolio.jpg?v=20261116",
       "slides": [
-        "img/portfolio-2.jpg?v=20261203b"
+        "img/portfolio-2.jpg?v=20261203b",
+        "img/portfolio-3.jpg?v=20261214"
       ],
       "category": "portfolio",
       "tags": [
@@ -62,7 +63,8 @@
       "color": "#1f4fd1",
       "image": "img/goingrate-mechanics.jpg?v=20261207",
       "slides": [
-        "img/goingrate-2.jpg?v=20261203c"
+        "img/goingrate-2.jpg?v=20261203c",
+        "img/goingrate-3.jpg?v=20261214"
       ],
       "category": "tool",
       "tags": [
@@ -110,7 +112,8 @@
       "color": "#7aa2ff",
       "image": "img/riddlestorm.jpg?v=20261117c",
       "slides": [
-        "img/riddlestorm-2.jpg?v=20261203b"
+        "img/riddlestorm-2.jpg?v=20261203b",
+        "img/riddlestorm-3.jpg?v=20261214"
       ],
       "category": "research",
       "tags": [
@@ -160,7 +163,8 @@
       "color": "#0c5afe",
       "image": "img/applytrack-mechanics.jpg?v=20261209",
       "slides": [
-        "img/applytrack-2.jpg?v=20261203b"
+        "img/applytrack-2.jpg?v=20261203b",
+        "img/applytrack-3.jpg?v=20261214"
       ],
       "category": "tool",
       "tags": [
@@ -201,7 +205,8 @@
       "color": "#7b5cd6",
       "image": "img/webcave.jpg?v=20261117",
       "slides": [
-        "img/webcave-2.jpg?v=20261203b"
+        "img/webcave-2.jpg?v=20261203b",
+        "img/webcave-3.jpg?v=20261214"
       ],
       "category": "game",
       "tags": [
@@ -246,7 +251,8 @@
       "color": "#3fa34d",
       "image": "img/uptime-city.jpg?v=20261204",
       "slides": [
-        "img/uptime-city-2.jpg?v=20261203c"
+        "img/uptime-city-2.jpg?v=20261203c",
+        "img/uptime-city-3.jpg?v=20261214"
       ],
       "category": "game",
       "tags": [
@@ -295,7 +301,8 @@
       "color": "#e0a526",
       "image": "img/schatkaart.png?v=20261116",
       "slides": [
-        "img/schatkaart-2.jpg?v=20261203b"
+        "img/schatkaart-2.jpg?v=20261203b",
+        "img/schatkaart-3.jpg?v=20261214"
       ],
       "category": "tool",
       "tags": [
@@ -337,7 +344,8 @@
       "color": "#2a9d8f",
       "image": "img/presence-audit.png?v=20261117",
       "slides": [
-        "img/presence-audit-2.jpg?v=20261203b"
+        "img/presence-audit-2.jpg?v=20261203b",
+        "img/presence-audit-3.jpg?v=20261214"
       ],
       "category": "tool",
       "tags": [
@@ -381,7 +389,8 @@
       "color": "#5b6b7f",
       "image": "img/maskountability.png?v=20261117",
       "slides": [
-        "img/maskountability-2.jpg?v=20261203b"
+        "img/maskountability-2.jpg?v=20261203b",
+        "img/maskountability-3.jpg?v=20261214"
       ],
       "category": "research",
       "tags": [
@@ -422,7 +431,8 @@
       "color": "#d2642a",
       "image": "img/liefvosje.jpg?v=20261116b",
       "slides": [
-        "img/liefvosje-2.jpg?v=20261203b"
+        "img/liefvosje-2.jpg?v=20261203b",
+        "img/liefvosje-3.jpg?v=20261214"
       ],
       "category": "art",
       "tags": [
