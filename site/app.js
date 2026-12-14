@@ -100,7 +100,7 @@
   // shared clock (no per-card offsets, like the rainbow borders). The clock pauses while the pointer is over the
   // grid or a dialog is open, when the tab is hidden, and never runs with reduced motion (WCAG 2.2.2).
   // How long each slide stays: the first banner (meet the app) longest, the third (built and tested) shortest.
-  const SLIDE_MS = [6000, 4000, 2000];
+  const SLIDE_MS = [8000, 6000, 4000];
   let slideN = 0, slidePaused = false;
   function paintSlide(m) {
     const imgs = m.querySelectorAll("img.slide");
