@@ -99,7 +99,8 @@
   // An app with `slides` in apps.json shows its banner and those extra banners in turn. Every card switches on one
   // shared clock (no per-card offsets, like the rainbow borders). The clock pauses while the pointer is over the
   // grid or a dialog is open, when the tab is hidden, and never runs with reduced motion (WCAG 2.2.2).
-  const SLIDE_MS = 6000;
+  // How long each slide stays: the first banner (meet the app) longest, the third (built and tested) shortest.
+  const SLIDE_MS = [6000, 4000, 2000];
   let slideN = 0, slidePaused = false;
   function paintSlide(m) {
     const imgs = m.querySelectorAll("img.slide");
@@ -109,10 +110,12 @@
     m.querySelectorAll(".slide-dots i").forEach((d, i) => { d.classList.toggle("on", i === k); d.hidden = i >= imgs.length; });
   }
   const paintSlides = () => grid.querySelectorAll(".card__media.slides").forEach(paintSlide);
-  setInterval(() => {
-    if (slidePaused || dlg.open || document.hidden || reduce.matches) return;
-    slideN++; paintSlides();
-  }, SLIDE_MS);
+  (function nextSlide() {
+    setTimeout(() => {
+      if (!(slidePaused || dlg.open || document.hidden || reduce.matches)) { slideN++; paintSlides(); }
+      nextSlide();
+    }, SLIDE_MS[slideN % SLIDE_MS.length]);
+  })();
   // only a mouse pauses it: a tap on a phone fires pointerenter too, and must not freeze the slideshow
   grid.addEventListener("pointerenter", (e) => { if (e.pointerType === "mouse") slidePaused = true; });
   grid.addEventListener("pointerleave", () => { slidePaused = false; });
