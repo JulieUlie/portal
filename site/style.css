@@ -31,7 +31,13 @@ body {
   background: var(--bg); color: var(--ink);
   font: 400 1rem/1.5 var(--font-sans);
 }
-h1, h2 { margin: 0; letter-spacing: -.02em; line-height: 1.1; font-weight: 600; }
+h1, h2 { margin: 0; letter-spacing: -.02em; line-height: 1.1; font-weight: 600; text-wrap: balance; }
+/* light text on a near-black page: thinner, crisper strokes on macOS (no effect elsewhere) */
+body { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+/* summaries never end on one orphaned word */
+.card__sum, .dlg__summary, .card__new, .dlg__new { text-wrap: pretty; }
+/* counters and versions keep their width while paging, so nothing next to them jitters */
+.chip__n, .count, .pager__num, .tag, .meta, .card__tests, .dlg__tests { font-variant-numeric: tabular-nums; }
 a { color: inherit; }
 img { display: block; max-width: 100%; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }

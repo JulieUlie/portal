@@ -40,6 +40,7 @@ Clicking a card opens its details: category, version and date, a short summary, 
 - On phones the category chips scroll sideways and fade out at the edge, so it is clear there are more. The pop-up stacks its "New in" label above the text and keeps the Open button on one line.
 - Keyboard focus draws a clear ring around the whole card. Arrow keys and Page Up/Down change pages, and Esc closes the pop-up.
 - Category chips are toggle buttons (`aria-pressed`), and the language switch and the "new" dot have labels. After a filter, sort or page change, a polite live region tells screen readers how many apps are shown.
+- Typography (14 Dec 2026): titles break into balanced lines, summaries never end on a single orphaned word, counters and version numbers use equal-width digits so nothing next to them shifts while paging, and light text on the dark page is drawn crisper on macOS.
 
 ## Motion
 
