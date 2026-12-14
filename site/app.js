@@ -166,7 +166,15 @@
       el("div", { class: "card__bar" },
         el("h2", { class: "card__title" }, titleBtn, isNew(a) && el("span", { class: "dot-new", title: T().isNew }, el("span", { class: "sr", text: T().isNew }))),
         a.version && el("span", { class: "tag", text: a.version })
-      )
+      ),
+      // shown only when the card's cell is too far off the banner shape: fills the rest of the cell
+      el("div", { class: "card__info" },
+        el("p", { class: "card__name", "aria-hidden": "true" }, el("span", { text: a.name }), a.version && el("span", { class: "tag", text: a.version })),
+        el("p", { class: "card__sum", text: tx(a.summary) }),
+        // more detail only when the panel has room for it (container queries in style.css)
+        tx(a.whatsNew) && el("p", { class: "card__new" }, el("b", { text: a.version ? T().newIn(a.version) : T().isNew }), " ", tx(a.whatsNew)),
+        tx(a.tests) && el("p", { class: "card__tests", text: "✓ " + tx(a.tests) }),
+        a.tags?.length && el("p", { class: "card__tags" }, ...a.tags.slice(0, 5).map((t) => el("span", { text: tx(t) }))))
     );
     // the whole card (banner included) opens the details; the title button stays for keyboard users
     art.addEventListener("click", (e) => { if (!e.target.closest("button")) openApp(a.slug); });
@@ -228,20 +236,41 @@
   const GAP = 16, RATIO = 1200 / 630;
   let layout = { per: 1 };
 
-  function arrange(count, w, h) {
-    let best = null;
-    for (let R = 1; R <= count; R++) {
-      const base = Math.floor(count / R), extra = count % R;
-      const rows = Array.from({ length: R }, (_, i) => (i < R - extra ? base : base + 1));
-      const natural = rows.map((c) => (w - GAP * (c - 1)) / c);           // card width per row at full width
-      const sumH = natural.reduce((t, cw) => t + cw / RATIO, 0);
-      const s = Math.min(1, (h - GAP * (R - 1)) / sumH);
-      if (s <= 0) continue;
-      const widths = natural.map((cw) => cw * s);
-      const area = rows.reduce((t, c, i) => t + c * widths[i] * widths[i], 0);
-      if (!best || area > best.area) best = { rows, widths, area, minW: Math.min(...widths) };
+  // The cards always tile the whole stage: every row is full width and the rows share the full height. A card
+  // cell that is a little off the banner shape crops the banner slightly (at most CROP_W of its width or CROP_H of
+  // its height, which stays inside the banners' margins); a cell that is further off shows the banner whole and
+  // fills the rest with an info panel (below it, or beside it). Of all splits into rows (fewer cards on top), the
+  // one that shows the most banner wins.
+  const CROP_W = 0.08, CROP_H = 0.13;
+  function partitions(n, min = 1) {
+    if (!n) return [[]];
+    const out = [];
+    for (let k = min; k <= n; k++) for (const p of partitions(n - k, k)) out.push([k, ...p]);
+    return out;
+  }
+  function fitCell(cw, ch) {
+    const r = cw / ch;
+    if (r >= RATIO * (1 - CROP_W) && r <= RATIO / (1 - CROP_H)) return { mode: "fill", bw: cw, bh: ch, shown: cw * ch };
+    if (r < RATIO) { const bh = cw / RATIO; return { mode: "below", bw: cw, bh, shown: cw * bh }; }
+    const bw = ch * RATIO; return { mode: "beside", bw, bh: ch, shown: bw * ch };
+  }
+  function arrange(count, w, h, minW = 0) {
+    let best = null, any = null;
+    for (const rows of partitions(count)) {
+      const R = rows.length, H = h - GAP * (R - 1);
+      if (H <= 0) continue;
+      const cellW = rows.map((c) => (w - GAP * (c - 1)) / c);
+      const natural = cellW.map((cw) => cw / RATIO);
+      const f = H / natural.reduce((t, x) => t + x, 0);              // stretch (or squeeze) every row by the same factor
+      const cells = rows.map((c, i) => ({ cw: cellW[i], ch: natural[i] * f, ...fitCell(cellW[i], natural[i] * f) }));
+      if (cells.some((x) => x.ch < 40)) continue;
+      const shown = rows.reduce((t, c, i) => t + c * cells[i].shown, 0);
+      const plan = { rows, cells, shown, minW: Math.min(...cells.map((x) => x.bw)) };
+      if (!any || shown > any.shown + 1) any = plan;
+      // cards smaller than minW only when no split can avoid it (perPage then moves apps to a next page)
+      if (plan.minW >= minW && (!best || shown > best.shown + 1)) best = plan;
     }
-    return best;
+    return best || any;
   }
 
   function stageSize(paged) {
@@ -249,13 +278,14 @@
     return { w: stage.clientWidth, h: paged ? hFull - BAR : hFull };
   }
 
+  const minCard = () => (stage.clientWidth < 560 ? 140 : 200);
   function perPage(n) {
-    const MIN_W = stage.clientWidth < 560 ? 140 : 200;
+    const MIN_W = minCard();
     let { w, h } = stageSize(false);
-    if (arrange(n, w, h).minW >= MIN_W) return { per: n, paged: false };
+    if (arrange(n, w, h, MIN_W).minW >= MIN_W) return { per: n, paged: false };
     ({ w, h } = stageSize(true));
     let per = n - 1;
-    while (per > 1 && arrange(per, w, h).minW < MIN_W) per--;
+    while (per > 1 && arrange(per, w, h, MIN_W).minW < MIN_W) per--;
     return { per: Math.max(1, per), paged: true };
   }
 
@@ -274,7 +304,7 @@
     const start = state.page * per;
     const shown = list.slice(start, start + per);
     const { w, h } = stageSize(paged);
-    const plan = shown.length ? arrange(shown.length, w, h) : { rows: [], widths: [] };
+    const plan = shown.length ? arrange(shown.length, w, h, minCard()) : { rows: [], cells: [] };
     // a re-render while the load sequence is still running (resize, font swap) keeps the sequence going
     if (!motion && performance.now() - bootStart < BOOT_MS) motion = { type: "boot", resume: true };
     const motion0 = motion;
@@ -282,12 +312,16 @@
     const before = m?.type === "flip" ? rects() : null;
     let k = 0;
     grid.replaceChildren(...plan.rows.map((c, r) => {
-      const width = Math.floor(plan.widths[r]);
+      const cell = plan.cells[r], width = Math.floor(cell.cw), bw = Math.floor(cell.bw);
       return el("div", { class: "row", role: "presentation" }, shown.slice(k, (k += c)).map((a, i) => {
         const item = card(a, start + k - c + i);
         item.style.setProperty("--cw", width + "px");
-        if (width < 250) item.classList.add("small");
-        if (width >= 520) item.classList.add("large");
+        item.style.setProperty("--ch", Math.floor(cell.ch) + "px");
+        item.style.setProperty("--bw", bw + "px");
+        item.style.setProperty("--bh", Math.floor(cell.bh) + "px");
+        item.firstChild.classList.add("card--" + cell.mode);
+        if (bw < 250) item.classList.add("small");
+        if (bw >= 520) item.classList.add("large");
         return item;
       }));
     }));
