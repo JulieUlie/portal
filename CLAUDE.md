@@ -3,7 +3,7 @@
 Static portal listing all of Julie's web apps: https://apps.julietous.workers.dev
 Vanilla HTML/CSS/JS, no framework, no build step, no package.json, no tests.
 
-**Current version: v3** (latest zip `Versions/portal/portal-v3.zip`; assets cache-busted `?v=20261214-3`, style.css `?v=20261214-4`). The version lives only in the zip name, not in the code; bump this line and the `portal` entry in `site/apps.json` (version, updated) on each new zip.
+**Current version: v4** (latest zip `Versions/portal/portal-v4.zip`; assets cache-busted `?v=20261214-3`, style.css `?v=20261214-4`). The version lives only in the zip name, not in the code; bump this line and the `portal` entry in `site/apps.json` (version, updated) on each new zip.
 
 ## Files
 - `site/apps.json` — **the only file to edit for content.** `categories` + `apps[]`. The `_readme` field at the top documents every field (required: slug, name, url, summary, category; optional: color, image, slides, emoji, version, updated, tags, new, featured, tests, whatsNew, repo, pinned, details). Texts may be a string or `{ "en", "nl" }` (EN is fallback).

@@ -83,8 +83,8 @@
         },
         "Postman"
       ],
-      "version": "v15",
-      "updated": "2026-12-11",
+      "version": "v16",
+      "updated": "2026-12-14",
       "new": true,
       "summary": {
         "en": "The going rate next to real Flemish property listings from 7 public sources, on a live map and on Immoweb. Not investment advice.",
@@ -95,13 +95,13 @@
         "nl": "Going Rate zet de marktprijs naast echte Vlaamse vastgoedaanbiedingen: wat vergelijkbare woningen in de buurt recent opbrachten, uit de notariële verkoopprijzen van Statbel, aangepast voor oppervlakte, EPC-label, ouderdom en perceel, met risicovlaggen en de totale aankoopkost. De kaart combineert 7 publieke bronnen: Finimmoweb, Vastgoedtransacties, Regie der Gebouwen, AG Vespa, sogent, IGEAN en Woonhaven Antwerpen, elke ochtend ververst. Een browserextensie voor Chrome en Edge voegt een Going Rate-paneel toe aan Immoweb-aanbiedingen en een badge aan elk zoekresultaat, met een aan/uit-schakelaar in de werkbalk en een eigen volglijst die prijswijzigingen bijhoudt. Op Spaanse aanbiedingen (Idealista, Fotocasa, Zimmo International, in elke taal van de site) toont ze de prijs per m², de volglijst en de prijstrend van de regio uit de woningprijsindex van INE, live geladen. Op Italiaanse aanbiedingen (Idealista.it, Immobiliare.it) doet ze hetzelfde met de woningprijstrend van ISTAT per landsdeel en voor Rome, Milaan en Turijn. Sociale en betaalbare woningen worden nooit als koopje gescoord. Dekt Antwerpen, Limburg, Oost-Vlaanderen en Vlaams-Brabant. Geen beleggingsadvies."
       },
       "tests": {
-        "en": "185 Playwright · 164 Postman · 181 pytest tests",
-        "nl": "185 Playwright- · 164 Postman- · 181 pytest-tests"
+        "en": "184 Playwright · 164 Postman · 181 pytest tests",
+        "nl": "184 Playwright- · 164 Postman- · 181 pytest-tests"
       },
       "repo": "https://github.com/JulieUlie/goingrate",
       "whatsNew": {
-        "en": "Extension 1.8: Italian listings on Idealista.it and Immobiliare.it, with the live ISTAT house price trend per area and for Rome, Milan and Turin. Guide, map and extension now also in Italian. New: Postman REST API tests (31 requests, 164 assertions), run with Newman on every push.",
-        "nl": "Extensie 1.8: Italiaanse aanbiedingen op Idealista.it en Immobiliare.it, met de live woningprijstrend van ISTAT per landsdeel en voor Rome, Milaan en Turijn. Gids, kaart en extensie nu ook in het Italiaans. Nieuw: Postman-REST-API-tests (31 requests, 164 assertions), met Newman bij elke push."
+        "en": "Calmer buttons and panels: on a phone the active filters sit in one swipeable row so more of the map stays visible, a listing has one clear button to the original with quieter links to other sites, and the guide's download button is easier to read. The extension (1.8.1) is unchanged.",
+        "nl": "Rustigere knoppen en panelen: op de gsm staan de actieve filters in één rij die je opzij swipet, zodat je meer kaart ziet, een aanbieding heeft één duidelijke knop naar het origineel met rustigere links naar andere sites, en de downloadknop van de gids leest beter. De extensie (1.8.1) is ongewijzigd."
       }
     },
     {
@@ -273,8 +273,8 @@
           "nl": "Amish"
         }
       ],
-      "version": "v14",
-      "updated": "2026-12-04",
+      "version": "v15",
+      "updated": "2026-12-14",
       "summary": {
         "en": "A cosy board-game-style city builder, set in Antwerp, Brussels, Ghent, Nahr al-Tamr and the Amish valley of Friedensdaal.",
         "nl": "Een gezellige stadsbouwer op bordspelbasis, gezet in Antwerpen, Brussel, Gent, Nahr al-Tamr en het Amish-dal Friedensdaal."
@@ -289,8 +289,8 @@
       },
       "repo": "https://github.com/JulieUlie/uptime-city",
       "whatsNew": {
-        "en": "Trains in Antwerpen, Brussel and Gent with historic stations and level crossings, curved rivers and canals, Kufi and Fraktur lettering, and more detailed trees and mountains.",
-        "nl": "Treinen in Antwerpen, Brussel en Gent met historische stations en overwegen, bochtige rivieren en kanalen, Kufi- en Fraktur-letters, en meer detail op bomen en bergen."
+        "en": "Buttons and build cards feel like game pieces: only what you can click casts a shadow, lifts under the mouse and presses flat when clicked; unavailable buttons show as a dashed tile, and the panel tabs no longer collide on a phone.",
+        "nl": "Knoppen en bouwkaarten voelen als spelstukken: alleen wat je kunt aanklikken heeft een schaduw, komt omhoog onder de muis en drukt plat bij een klik; onbeschikbare knoppen zijn een gestippelde tegel en de paneeltabs botsen niet meer op de gsm."
       }
     },
     {
