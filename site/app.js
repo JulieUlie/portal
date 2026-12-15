@@ -158,8 +158,9 @@
   function card(a, i) {
     const titleBtn = el("button", { type: "button", "aria-haspopup": "dialog", text: a.name });
     titleBtn.addEventListener("click", () => openApp(a.slug));
-    // ring + glow are rotating gradient layers (GPU transform), not repainted gradients; all on one shared clock
-    const art = el("article", { class: "card", "data-slug": a.slug, style: `--delay:${sync()}` },
+    // each card's border is the app's own colour from apps.json (fallback: a neutral blue)
+    const appColor = /^#[0-9a-f]{6}$/i.test(a.color || "") ? a.color : "#3db4ff";
+    const art = el("article", { class: "card", "data-slug": a.slug, style: `--app:${appColor}` },
       el("div", { class: "card__glow", "aria-hidden": "true" }, el("i")),
       el("div", { class: "card__ring", "aria-hidden": "true" }, el("i")),
       media(a, "card__media"),
