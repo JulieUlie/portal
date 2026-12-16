@@ -43,7 +43,15 @@
         }
       ],
       "version": "v16",
-      "updated": "2026-11-29",
+      "updated": "2026-12-16",
+      "tests": {
+        "en": "159 Playwright tests",
+        "nl": "159 Playwright-tests"
+      },
+      "whatsNew": {
+        "en": "A Playwright suite of its own (159 tests: pages, Lab demos, accessibility, 13 screen formats), which found and fixed two accessibility issues",
+        "nl": "Een eigen Playwright-suite (159 tests: pagina’s, Lab-demo’s, toegankelijkheid, 13 schermformaten), die twee toegankelijkheidsproblemen vond en oploste"
+      },
       "summary": {
         "en": "My portfolio: full-stack test automation (QA) and full-stack development in C# and PL/SQL.",
         "nl": "Mijn portfolio: full-stack testautomatisatie (QA) en full-stack development in C# en PL/SQL."
