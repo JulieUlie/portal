@@ -281,15 +281,15 @@
           "nl": "Amish"
         }
       ],
-      "version": "v15",
-      "updated": "2026-12-14",
+      "version": "v16",
+      "updated": "2026-12-16",
       "summary": {
         "en": "A cosy board-game-style city builder, set in Antwerp, Brussels, Ghent, Nahr al-Tamr and the Amish valley of Friedensdaal.",
         "nl": "Een gezellige stadsbouwer op bordspelbasis, gezet in Antwerpen, Brussel, Gent, Nahr al-Tamr en het Amish-dal Friedensdaal."
       },
       "details": {
-        "en": "New: Friedensdaal, an Amish valley with fields, bank barns, horse-drawn buggies and plain-dress townsfolk raising barns, quilting and hoeing. On that map every button and text is in Pennsylvania Dutch until you switch cities. 70 Playwright tests.",
-        "nl": "Nieuw: Friedensdaal, een Amish-dal met akkers, schuren, paard-en-buggies en inwoners in eenvoudige kleding die schuren bouwen, quilten en wieden. Op die kaart is elke knop en tekst in het Pennsylvania-Duits tot je van stad wisselt. 70 Playwright-tests."
+        "en": "New in v16: a far more detailed city. Rebuilt bikes and scooters, a modelled tram under overhead wires, buildings with their own floors, reflecting windows and brick or tiled roofs, and a tidal Scheldt that lifts the boats. 70 Playwright tests.",
+        "nl": "Nieuw in v16: een veel gedetailleerdere stad. Vernieuwde fietsen en scooters, een gemodelleerde tram onder de bovenleiding, gebouwen met eigen verdiepingen, spiegelende ramen en baksteen of pannendaken, en een Schelde met getij die de boten optilt. 70 Playwright-tests."
       },
       "tests": {
         "en": "70 Playwright tests",
