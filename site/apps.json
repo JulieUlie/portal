@@ -112,8 +112,8 @@
       "color": "#7aa2ff",
       "image": "img/riddlestorm.jpg?v=20261117c",
       "slides": [
-        "img/riddlestorm-2.jpg?v=20261203b",
-        "img/riddlestorm-3.jpg?v=20261214"
+        "img/riddlestorm-2.jpg?v=20261216",
+        "img/riddlestorm-3.jpg?v=20261216"
       ],
       "category": "research",
       "tags": [
@@ -142,12 +142,12 @@
         "nl": "Een storm van raadsels en gezegdes uit 25 culturen. Bliksem toont welke van 50 symbolische woorden mensen het meest betekenen."
       },
       "details": {
-        "en": "53 riddles and 79 sayings, from the Sphinx and the Exeter Book to Swahili, Japanese and Persian proverbs, swirl around the screen. Every few seconds lightning strikes a heavy word and lights up every riddle and saying that uses it. All 50 words have a thematic emoji symbol, tinted gold until lightning brings out their colours. A searchable word atlas ranks them by symbolic weight (uses, cultures, links), and every word opens a mind map: what it evokes, business opportunities, linked words and cultures. It closes with five languages and their typical riddles and sayings. Covered by 43 Playwright tests. New in v4: calmer reading over the storm, a solid header while scrolling, shorter language cards with \"Show more\", and an opaque word drawer on phones.",
-        "nl": "53 raadsels en 79 gezegdes, van de Sfinx en het Exeter Book tot Swahili, Japanse en Perzische spreekwoorden, wervelen over het scherm. Om de paar seconden slaat de bliksem in op een zwaar woord en lichten alle raadsels en gezegdes op die het gebruiken. Alle 50 woorden hebben een thematisch emoji-symbool, goud getint tot de bliksem hun kleuren toont. Een doorzoekbare woordatlas rangschikt ze op symbolisch gewicht (gebruik, culturen, verbanden), en elk woord opent een mindmap: wat het oproept, zakelijke kansen, verwante woorden en culturen. Tot slot vijf talen met hun typische raadsels en gezegdes. Gedekt door 43 Playwright-tests. Nieuw in v4: rustiger lezen boven de storm, een vaste kopbalk tijdens het scrollen, kortere taalkaarten met \"Toon meer\", en een ondoorzichtige woordlade op telefoons."
+        "en": "53 riddles and 79 sayings, from the Sphinx and the Exeter Book to Swahili, Japanese and Persian proverbs, swirl around the screen. Every few seconds lightning strikes a heavy word and lights up every riddle and saying that uses it. All 50 words have a thematic emoji symbol, tinted gold until lightning brings out their colours. A searchable word atlas ranks them by symbolic weight (uses, cultures, links), and every word opens a mind map: what it evokes, business opportunities, linked words and cultures. It closes with five languages and their typical riddles and sayings. Covered by 56 Playwright tests. New in v4: calmer reading over the storm, a solid header while scrolling, shorter language cards with \"Show more\", and an opaque word drawer on phones.",
+        "nl": "53 raadsels en 79 gezegdes, van de Sfinx en het Exeter Book tot Swahili, Japanse en Perzische spreekwoorden, wervelen over het scherm. Om de paar seconden slaat de bliksem in op een zwaar woord en lichten alle raadsels en gezegdes op die het gebruiken. Alle 50 woorden hebben een thematisch emoji-symbool, goud getint tot de bliksem hun kleuren toont. Een doorzoekbare woordatlas rangschikt ze op symbolisch gewicht (gebruik, culturen, verbanden), en elk woord opent een mindmap: wat het oproept, zakelijke kansen, verwante woorden en culturen. Tot slot vijf talen met hun typische raadsels en gezegdes. Gedekt door 56 Playwright-tests. Nieuw in v4: rustiger lezen boven de storm, een vaste kopbalk tijdens het scrollen, kortere taalkaarten met \"Toon meer\", en een ondoorzichtige woordlade op telefoons."
       },
       "tests": {
-        "en": "43 Playwright tests",
-        "nl": "43 Playwright-tests"
+        "en": "56 Playwright tests",
+        "nl": "56 Playwright-tests"
       },
       "repo": "https://github.com/JulieUlie/riddlestorm",
       "whatsNew": {
@@ -163,8 +163,8 @@
       "color": "#0c5afe",
       "image": "img/applytrack-mechanics.jpg?v=20261209",
       "slides": [
-        "img/applytrack-2.jpg?v=20261203b",
-        "img/applytrack-3.jpg?v=20261214"
+        "img/applytrack-2.jpg?v=20261216",
+        "img/applytrack-3.jpg?v=20261216"
       ],
       "category": "tool",
       "tags": [
@@ -184,12 +184,12 @@
         "nl": "Playwright en REST API-testen: mijn showcase van de vaardigheden die QA-automatiseringsrollen vragen."
       },
       "details": {
-        "en": "A small job application tracker with its own REST API, built to show Playwright and API testing next to my five years of Ranorex and C#. 196 Playwright tests in TypeScript (API, contract, UI in Chromium, Firefox, WebKit and mobile, mocking, accessibility) and a Postman collection run with Newman. The board explains itself: an Under the hood panel shows the REST call behind every click and the test that covers it. New in v2: a readable board on 1024px screens, no more stale search results, local dates in the date picker and a clearer error banner.",
-        "nl": "Een kleine sollicitatietracker met een eigen REST API, gebouwd om Playwright en API-testen te tonen naast mijn vijf jaar Ranorex en C#. 196 Playwright-tests in TypeScript (API, contract, UI in Chromium, Firefox, WebKit en mobiel, mocking, toegankelijkheid) en een Postman-collectie die met Newman draait. Het bord legt zichzelf uit: een Under the hood-paneel toont de REST-call achter elke klik en de test die hem dekt. Nieuw in v2: een leesbaar bord op 1024px-schermen, geen verouderde zoekresultaten meer, lokale datums in de datumkiezer en een duidelijkere foutmelding."
+        "en": "A small job application tracker with its own REST API, built to show Playwright and API testing next to my five years of Ranorex and C#. 209 Playwright tests in TypeScript (API, contract, UI in Chromium, Firefox, WebKit and mobile, mocking, accessibility) and a Postman collection run with Newman. The board explains itself: an Under the hood panel shows the REST call behind every click and the test that covers it. New in v2: a readable board on 1024px screens, no more stale search results, local dates in the date picker and a clearer error banner.",
+        "nl": "Een kleine sollicitatietracker met een eigen REST API, gebouwd om Playwright en API-testen te tonen naast mijn vijf jaar Ranorex en C#. 209 Playwright-tests in TypeScript (API, contract, UI in Chromium, Firefox, WebKit en mobiel, mocking, toegankelijkheid) en een Postman-collectie die met Newman draait. Het bord legt zichzelf uit: een Under the hood-paneel toont de REST-call achter elke klik en de test die hem dekt. Nieuw in v2: een leesbaar bord op 1024px-schermen, geen verouderde zoekresultaten meer, lokale datums in de datumkiezer en een duidelijkere foutmelding."
       },
       "tests": {
-        "en": "196 Playwright · 69 Postman tests",
-        "nl": "196 Playwright- · 69 Postman-tests"
+        "en": "209 Playwright · 69 Postman tests",
+        "nl": "209 Playwright- · 69 Postman-tests"
       },
       "repo": "https://github.com/JulieUlie/applytrack",
       "whatsNew": {
@@ -205,8 +205,8 @@
       "color": "#7b5cd6",
       "image": "img/webcave.jpg?v=20261117",
       "slides": [
-        "img/webcave-2.jpg?v=20261203b",
-        "img/webcave-3.jpg?v=20261214"
+        "img/webcave-2.jpg?v=20261216",
+        "img/webcave-3.jpg?v=20261216"
       ],
       "category": "game",
       "tags": [
@@ -230,13 +230,13 @@
         "nl": "Een gedeelde donkere grot waar je huisdieren rondhuppelen, zweven en groeien."
       },
       "details": {
-        "en": "Free to play, together with others in the same cave: 22 rarities plus 4 seasonal ones, an all-time Rarest pets board and 33 achievements. New in v14: better keyboard use, a cave that fits wide screens, a tidier egg shop and calmer reduced motion. Covered by 44 Playwright tests.",
-        "nl": "Gratis te spelen, samen met anderen in dezelfde grot: 22 zeldzaamheden plus 4 seizoensgebonden, een bord met de zeldzaamste huisdieren aller tijden en 33 prestaties. Nieuw in v14: beter bruikbaar met het toetsenbord, een grot die op brede schermen past, een overzichtelijkere eierwinkel en rustigere beweging bij beperkte animaties. Gedekt door 44 Playwright-tests."
+        "en": "Free to play, together with others in the same cave: 22 rarities plus 4 seasonal ones, an all-time Rarest pets board and 33 achievements. New in v14: better keyboard use, a cave that fits wide screens, a tidier egg shop and calmer reduced motion. Covered by 57 Playwright tests.",
+        "nl": "Gratis te spelen, samen met anderen in dezelfde grot: 22 zeldzaamheden plus 4 seizoensgebonden, een bord met de zeldzaamste huisdieren aller tijden en 33 prestaties. Nieuw in v14: beter bruikbaar met het toetsenbord, een grot die op brede schermen past, een overzichtelijkere eierwinkel en rustigere beweging bij beperkte animaties. Gedekt door 57 Playwright-tests."
       },
       "featured": true,
       "tests": {
-        "en": "44 Playwright tests",
-        "nl": "44 Playwright-tests"
+        "en": "57 Playwright tests",
+        "nl": "57 Playwright-tests"
       },
       "whatsNew": {
         "en": "Phone polish: 16px inputs (no iOS zoom), 44px tap targets and safe-area spacing.",
@@ -251,8 +251,8 @@
       "color": "#3fa34d",
       "image": "img/uptime-city.jpg?v=20261204",
       "slides": [
-        "img/uptime-city-2.jpg?v=20261203c",
-        "img/uptime-city-3.jpg?v=20261214"
+        "img/uptime-city-2.jpg?v=20261216",
+        "img/uptime-city-3.jpg?v=20261216"
       ],
       "category": "game",
       "tags": [
@@ -280,12 +280,12 @@
         "nl": "Een gezellige stadsbouwer op bordspelbasis, gezet in Antwerpen, Brussel, Gent, Nahr al-Tamr en het Amish-dal Friedensdaal."
       },
       "details": {
-        "en": "New: Friedensdaal, an Amish valley with fields, bank barns, horse-drawn buggies and plain-dress townsfolk raising barns, quilting and hoeing. On that map every button and text is in Pennsylvania Dutch until you switch cities. 57 Playwright tests.",
-        "nl": "Nieuw: Friedensdaal, een Amish-dal met akkers, schuren, paard-en-buggies en inwoners in eenvoudige kleding die schuren bouwen, quilten en wieden. Op die kaart is elke knop en tekst in het Pennsylvania-Duits tot je van stad wisselt. 57 Playwright-tests."
+        "en": "New: Friedensdaal, an Amish valley with fields, bank barns, horse-drawn buggies and plain-dress townsfolk raising barns, quilting and hoeing. On that map every button and text is in Pennsylvania Dutch until you switch cities. 70 Playwright tests.",
+        "nl": "Nieuw: Friedensdaal, een Amish-dal met akkers, schuren, paard-en-buggies en inwoners in eenvoudige kleding die schuren bouwen, quilten en wieden. Op die kaart is elke knop en tekst in het Pennsylvania-Duits tot je van stad wisselt. 70 Playwright-tests."
       },
       "tests": {
-        "en": "57 Playwright tests",
-        "nl": "57 Playwright-tests"
+        "en": "70 Playwright tests",
+        "nl": "70 Playwright-tests"
       },
       "repo": "https://github.com/JulieUlie/uptime-city",
       "whatsNew": {
@@ -301,8 +301,8 @@
       "color": "#e0a526",
       "image": "img/schatkaart.png?v=20261116",
       "slides": [
-        "img/schatkaart-2.jpg?v=20261203b",
-        "img/schatkaart-3.jpg?v=20261214"
+        "img/schatkaart-2.jpg?v=20261216",
+        "img/schatkaart-3.jpg?v=20261216"
       ],
       "category": "tool",
       "tags": [
@@ -323,12 +323,12 @@
         "nl": "Scan Pokémonkaarten met je camera, zie meteen wat ze waard zijn en houd je verzameling bij."
       },
       "details": {
-        "en": "New: honest totals when a card only has a price in the other currency, no sideways scrolling on phones, scan buttons that stay visible after a find, and clearer messages when prices can't refresh. 87 Playwright tests.",
-        "nl": "Nieuw: eerlijke totalen als een kaart enkel een prijs in de andere munt heeft, niet meer zijwaarts scrollen op telefoons, scanknoppen die zichtbaar blijven na een vondst, en duidelijkere meldingen als prijzen niet vernieuwd kunnen worden. 87 Playwright-tests."
+        "en": "New: honest totals when a card only has a price in the other currency, no sideways scrolling on phones, scan buttons that stay visible after a find, and clearer messages when prices can't refresh. 100 Playwright tests.",
+        "nl": "Nieuw: eerlijke totalen als een kaart enkel een prijs in de andere munt heeft, niet meer zijwaarts scrollen op telefoons, scanknoppen die zichtbaar blijven na een vondst, en duidelijkere meldingen als prijzen niet vernieuwd kunnen worden. 100 Playwright-tests."
       },
       "tests": {
-        "en": "87 Playwright tests",
-        "nl": "87 Playwright-tests"
+        "en": "100 Playwright tests",
+        "nl": "100 Playwright-tests"
       },
       "repo": "https://github.com/JulieUlie/schatkaart",
       "whatsNew": {
@@ -344,8 +344,8 @@
       "color": "#2a9d8f",
       "image": "img/presence-audit.png?v=20261117",
       "slides": [
-        "img/presence-audit-2.jpg?v=20261203b",
-        "img/presence-audit-3.jpg?v=20261214"
+        "img/presence-audit-2.jpg?v=20261216",
+        "img/presence-audit-3.jpg?v=20261216"
       ],
       "category": "tool",
       "tags": [
@@ -369,12 +369,12 @@
         "nl": "Vind jezelf online, duid je profielen aan en krijg een rapport over je zichtbaarheid voor recruiters."
       },
       "details": {
-        "en": "New: a report you can use fully with the keyboard (real tabs, focus that follows the report), plain-language errors when the server is busy, and the privacy note on phones too. 32 Playwright tests and 41 Postman checks.",
-        "nl": "Nieuw: een rapport dat volledig met het toetsenbord werkt (echte tabbladen, focus die het rapport volgt), begrijpelijke foutmeldingen als de server druk is, en de privacymelding nu ook op telefoons. 32 Playwright-tests en 41 Postman-controles."
+        "en": "New: a report you can use fully with the keyboard (real tabs, focus that follows the report), plain-language errors when the server is busy, and the privacy note on phones too. 45 Playwright tests and 41 Postman checks.",
+        "nl": "Nieuw: een rapport dat volledig met het toetsenbord werkt (echte tabbladen, focus die het rapport volgt), begrijpelijke foutmeldingen als de server druk is, en de privacymelding nu ook op telefoons. 45 Playwright-tests en 41 Postman-controles."
       },
       "tests": {
-        "en": "32 Playwright · 41 Postman tests",
-        "nl": "32 Playwright- · 41 Postman-tests"
+        "en": "45 Playwright · 41 Postman tests",
+        "nl": "45 Playwright- · 41 Postman-tests"
       },
       "whatsNew": {
         "en": "Phone polish: 16px inputs (no iOS zoom), 44px tap targets and safe-area spacing.",
@@ -389,8 +389,8 @@
       "color": "#5b6b7f",
       "image": "img/maskountability.png?v=20261117",
       "slides": [
-        "img/maskountability-2.jpg?v=20261203b",
-        "img/maskountability-3.jpg?v=20261214"
+        "img/maskountability-2.jpg?v=20261216",
+        "img/maskountability-3.jpg?v=20261216"
       ],
       "category": "research",
       "tags": [
@@ -410,12 +410,12 @@
         "nl": "Bedrijfsclaims, getoetst aan het bewijs. Per claim het bewijs en het oordeel."
       },
       "details": {
-        "en": "New: a refused claim points to the exact field to fix, dark mode now covers checkboxes and menus, sturdier case pages, and a corrected answer about what is stored. 60 Playwright tests.",
-        "nl": "Nieuw: een geweigerde claim wijst het juiste veld aan, de donkere modus geldt nu ook voor vinkjes en menu's, stevigere dossierpagina's, en een gecorrigeerd antwoord over wat bewaard wordt. 60 Playwright-tests."
+        "en": "New: a refused claim points to the exact field to fix, dark mode now covers checkboxes and menus, sturdier case pages, and a corrected answer about what is stored. 73 Playwright tests.",
+        "nl": "Nieuw: een geweigerde claim wijst het juiste veld aan, de donkere modus geldt nu ook voor vinkjes en menu's, stevigere dossierpagina's, en een gecorrigeerd antwoord over wat bewaard wordt. 73 Playwright-tests."
       },
       "tests": {
-        "en": "60 Playwright tests",
-        "nl": "60 Playwright-tests"
+        "en": "73 Playwright tests",
+        "nl": "73 Playwright-tests"
       },
       "repo": "https://github.com/JulieUlie/maskountability",
       "whatsNew": {
@@ -431,8 +431,8 @@
       "color": "#d2642a",
       "image": "img/liefvosje.jpg?v=20261116b",
       "slides": [
-        "img/liefvosje-2.jpg?v=20261203b",
-        "img/liefvosje-3.jpg?v=20261214"
+        "img/liefvosje-2.jpg?v=20261216",
+        "img/liefvosje-3.jpg?v=20261216"
       ],
       "category": "art",
       "tags": [
@@ -449,12 +449,12 @@
         "nl": "Een rode vos die slaapt in vallende sneeuw, gegroeid uit een spiraal-flowfield. Elke seed is een andere vos."
       },
       "details": {
-        "en": "New: every fox has its own link (?seed=), colours redraw while you drag, \"Reset sliders\" keeps your fox, and better contrast and keyboard focus. 10 Playwright tests.",
-        "nl": "Nieuw: elke vos heeft een eigen link (?seed=), kleuren tekenen mee terwijl je sleept, \"Reset sliders\" houdt je vos, en beter contrast en toetsenbordfocus. 10 Playwright-tests."
+        "en": "New: every fox has its own link (?seed=), colours redraw while you drag, \"Reset sliders\" keeps your fox, and better contrast and keyboard focus. 23 Playwright tests.",
+        "nl": "Nieuw: elke vos heeft een eigen link (?seed=), kleuren tekenen mee terwijl je sleept, \"Reset sliders\" houdt je vos, en beter contrast en toetsenbordfocus. 23 Playwright-tests."
       },
       "tests": {
-        "en": "10 Playwright tests",
-        "nl": "10 Playwright-tests"
+        "en": "23 Playwright tests",
+        "nl": "23 Playwright-tests"
       },
       "repo": "https://github.com/JulieUlie/liefvosje",
       "whatsNew": {
