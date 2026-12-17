@@ -91,25 +91,25 @@
         },
         "Postman"
       ],
-      "version": "v19",
-      "updated": "2026-12-16",
+      "version": "v20",
+      "updated": "2026-12-17",
       "new": true,
       "summary": {
         "en": "The going rate next to real Flemish property listings from 7 public sources, on a live map and on Immoweb. Not investment advice.",
         "nl": "De marktprijs naast echte Vlaamse vastgoedaanbiedingen uit 7 publieke bronnen, op een live kaart en op Immoweb. Geen beleggingsadvies."
       },
       "details": {
-        "en": "Going Rate puts the going rate next to real Flemish property listings: what similar homes recently sold for nearby, from Statbel notarial sale prices, adjusted for size, EPC label, age and plot, with risk flags and the total cost to buy, now including mortgage duty, property tax, the EPC renovation the law requires and the yearly energy bill, scaled to the home. The map combines 7 public-sector sources: Finimmoweb, Vastgoedtransacties, Regie der Gebouwen, AG Vespa, sogent, IGEAN and Woonhaven Antwerpen, refreshed every morning. A browser extension for Chrome and Edge adds a Going Rate panel to Immoweb listings and a badge to every search result, with an on/off switch in the toolbar and a private watchlist that tracks price changes. On Spanish listings (Idealista, Fotocasa, Zimmo International, in any site language) it shows the price per m², the watchlist and the price trend of the region from INE’s house price index, loaded live. On Italian listings (Idealista.it, Immobiliare.it) it does the same with ISTAT’s house price trend per area and for Rome, Milan and Turin. Social and affordable-housing sales are never scored as deals. Covers Antwerpen, Limburg, Oost-Vlaanderen and Vlaams-Brabant. Not investment advice.",
+        "en": "Going Rate puts the going rate next to real Flemish property listings: what similar homes recently sold for nearby, from Statbel notarial sale prices, adjusted for size, EPC label, age and plot, with risk flags and the total cost to buy, now including the full mortgage deed, the own money you need at signing, the monthly repayment at the live Belgian mortgage rate, property tax, the EPC renovation the law requires and the yearly energy bill, scaled to the home. The map combines 7 public-sector sources: Finimmoweb, Vastgoedtransacties, Regie der Gebouwen, AG Vespa, sogent, IGEAN and Woonhaven Antwerpen, refreshed every morning. A browser extension for Chrome and Edge adds a Going Rate panel to Immoweb listings and a badge to every search result, with an on/off switch in the toolbar and a private watchlist that tracks price changes. On Spanish listings (Idealista, Fotocasa, Zimmo International, in any site language) it shows the price per m², the watchlist and the price trend of the region from INE’s house price index, loaded live. On Italian listings (Idealista.it, Immobiliare.it) it does the same with ISTAT’s house price trend per area and for Rome, Milan and Turin. Social and affordable-housing sales are never scored as deals. Covers Antwerpen, Limburg, Oost-Vlaanderen and Vlaams-Brabant. Not investment advice.",
         "nl": "Going Rate zet de marktprijs naast echte Vlaamse vastgoedaanbiedingen: wat vergelijkbare woningen in de buurt recent opbrachten, uit de notariële verkoopprijzen van Statbel, aangepast voor oppervlakte, EPC-label, ouderdom en perceel, met risicovlaggen en de totale aankoopkost. De kaart combineert 7 publieke bronnen: Finimmoweb, Vastgoedtransacties, Regie der Gebouwen, AG Vespa, sogent, IGEAN en Woonhaven Antwerpen, elke ochtend ververst. Een browserextensie voor Chrome en Edge voegt een Going Rate-paneel toe aan Immoweb-aanbiedingen en een badge aan elk zoekresultaat, met een aan/uit-schakelaar in de werkbalk en een eigen volglijst die prijswijzigingen bijhoudt. Op Spaanse aanbiedingen (Idealista, Fotocasa, Zimmo International, in elke taal van de site) toont ze de prijs per m², de volglijst en de prijstrend van de regio uit de woningprijsindex van INE, live geladen. Op Italiaanse aanbiedingen (Idealista.it, Immobiliare.it) doet ze hetzelfde met de woningprijstrend van ISTAT per landsdeel en voor Rome, Milaan en Turijn. Sociale en betaalbare woningen worden nooit als koopje gescoord. Dekt Antwerpen, Limburg, Oost-Vlaanderen en Vlaams-Brabant. Geen beleggingsadvies."
       },
       "tests": {
-        "en": "198 Playwright · 164 Postman · 187 pytest tests",
-        "nl": "198 Playwright- · 164 Postman- · 181 pytest-tests"
+        "en": "200 Playwright · 164 Postman · 188 pytest tests",
+        "nl": "200 Playwright- · 164 Postman- · 188 pytest-tests"
       },
       "repo": "https://github.com/JulieUlie/goingrate",
       "whatsNew": {
-        "en": "Calmer buttons and panels: on a phone the active filters sit in one swipeable row so more of the map stays visible, a listing has one clear button to the original with quieter links to other sites, and the guide's download button is easier to read. The extension (1.8.1) is unchanged.",
-        "nl": "Rustigere knoppen en panelen: op de gsm staan de actieve filters in één rij die je opzij swipet, zodat je meer kaart ziet, een aanbieding heeft één duidelijke knop naar het origineel met rustigere links naar andere sites, en de downloadknop van de gids leest beter. De extensie (1.8.1) is ongewijzigd."
+        "en": "A fuller cost estimate for buying with a loan: the mortgage deed (notary scale, 0.3 % mortgage fee, VAT), the own money you need at signing, and the monthly repayment at the average Belgian mortgage rate, loaded live from the National Bank of Belgium via the ECB. The full estimate is saved with the listing in your watchlist and can be downloaded as a text file. Extension 1.12.0.",
+        "nl": "Een vollediger kostenraming voor een aankoop met lening: de hypotheekakte (notarisbarema, 0,3 % hypotheekrecht, btw), de eigen inbreng bij de akte, en de maandelijkse aflossing aan de gemiddelde Belgische hypotheekrente, live geladen van de Nationale Bank via de ECB. De volledige raming wordt met het pand in je volglijst bewaard en kan als tekstbestand gedownload worden. Extensie 1.12.0."
       }
     },
     {
@@ -281,24 +281,24 @@
           "nl": "Amish"
         }
       ],
-      "version": "v16",
+      "version": "v17",
       "updated": "2026-12-16",
       "summary": {
         "en": "A cosy board-game-style city builder, set in Antwerp, Brussels, Ghent, Nahr al-Tamr and the Amish valley of Friedensdaal.",
         "nl": "Een gezellige stadsbouwer op bordspelbasis, gezet in Antwerpen, Brussel, Gent, Nahr al-Tamr en het Amish-dal Friedensdaal."
       },
       "details": {
-        "en": "New in v16: a far more detailed city. Rebuilt bikes and scooters, a modelled tram under overhead wires, buildings with their own floors, reflecting windows and brick or tiled roofs, and a tidal Scheldt that lifts the boats. 70 Playwright tests.",
-        "nl": "Nieuw in v16: een veel gedetailleerdere stad. Vernieuwde fietsen en scooters, een gemodelleerde tram onder de bovenleiding, gebouwen met eigen verdiepingen, spiegelende ramen en baksteen of pannendaken, en een Schelde met getij die de boten optilt. 70 Playwright-tests."
+        "en": "New in v17: runs smoothly on slow phones and TV browsers (a Graphics setting that steps down by itself), ferries that sail between the real landing stages, boats that queue and never overlap, a camera that follows a citizen, and HQ models for the Atomium, the cathedrals, Het Steen, the hospital and the trees. 78 Playwright tests.",
+        "nl": "Nieuw in v17: draait vlot op trage gsm's en tv-browsers (een Graphics-instelling die zelf lichter wordt), veerboten die varen tussen de echte aanlegsteigers, boten die aanschuiven en nooit overlappen, een camera die een inwoner volgt, en HQ-modellen voor het Atomium, de kathedralen, Het Steen, het ziekenhuis en de bomen. 78 Playwright-tests."
       },
       "tests": {
-        "en": "70 Playwright tests",
-        "nl": "70 Playwright-tests"
+        "en": "78 Playwright tests",
+        "nl": "78 Playwright-tests"
       },
       "repo": "https://github.com/JulieUlie/uptime-city",
       "whatsNew": {
-        "en": "Buttons and build cards feel like game pieces: only what you can click casts a shadow, lifts under the mouse and presses flat when clicked; unavailable buttons show as a dashed tile, and the panel tabs no longer collide on a phone.",
-        "nl": "Knoppen en bouwkaarten voelen als spelstukken: alleen wat je kunt aanklikken heeft een schaduw, komt omhoog onder de muis en drukt plat bij een klik; onbeschikbare knoppen zijn een gestippelde tegel en de paneeltabs botsen niet meer op de gsm."
+        "en": "Lighter and livelier: a Graphics setting so it runs on TVs, realistic driving and pedalling, ferries between the real landing stages of Antwerp and Ghent, follow a citizen with the camera, and HQ landmarks.",
+        "nl": "Lichter en levendiger: een Graphics-instelling zodat het op tv's draait, realistisch rijden en trappen, veerboten tussen de echte aanlegsteigers van Antwerpen en Gent, een inwoner volgen met de camera, en HQ-bezienswaardigheden."
       }
     },
     {
