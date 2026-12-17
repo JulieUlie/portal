@@ -103,13 +103,13 @@
         "nl": "Going Rate zet de marktprijs naast echte Vlaamse vastgoedaanbiedingen: wat vergelijkbare woningen in de buurt recent opbrachten, uit de notariële verkoopprijzen van Statbel, aangepast voor oppervlakte, EPC-label, ouderdom en perceel, met risicovlaggen en de totale aankoopkost. De kaart combineert 7 publieke bronnen: Finimmoweb, Vastgoedtransacties, Regie der Gebouwen, AG Vespa, sogent, IGEAN en Woonhaven Antwerpen, elke ochtend ververst. Een browserextensie voor Chrome en Edge voegt een Going Rate-paneel toe aan Immoweb-aanbiedingen en een badge aan elk zoekresultaat, met een aan/uit-schakelaar in de werkbalk en een eigen volglijst die prijswijzigingen bijhoudt. Op Spaanse aanbiedingen (Idealista, Fotocasa, Zimmo International, in elke taal van de site) toont ze de prijs per m², de volglijst en de prijstrend van de regio uit de woningprijsindex van INE, live geladen. Op Italiaanse aanbiedingen (Idealista.it, Immobiliare.it) doet ze hetzelfde met de woningprijstrend van ISTAT per landsdeel en voor Rome, Milaan en Turijn. Sociale en betaalbare woningen worden nooit als koopje gescoord. Dekt Antwerpen, Limburg, Oost-Vlaanderen en Vlaams-Brabant. Geen beleggingsadvies."
       },
       "tests": {
-        "en": "200 Playwright · 164 Postman · 188 pytest tests",
-        "nl": "200 Playwright- · 164 Postman- · 188 pytest-tests"
+        "en": "201 Playwright · 164 Postman · 188 pytest tests",
+        "nl": "201 Playwright- · 164 Postman- · 188 pytest-tests"
       },
       "repo": "https://github.com/JulieUlie/goingrate",
       "whatsNew": {
-        "en": "A fuller cost estimate for buying with a loan: the mortgage deed (notary scale, 0.3 % mortgage fee, VAT), the own money you need at signing, and the monthly repayment at the average Belgian mortgage rate, loaded live from the National Bank of Belgium via the ECB. The full estimate is saved with the listing in your watchlist and can be downloaded as a text file. Extension 1.12.0.",
-        "nl": "Een vollediger kostenraming voor een aankoop met lening: de hypotheekakte (notarisbarema, 0,3 % hypotheekrecht, btw), de eigen inbreng bij de akte, en de maandelijkse aflossing aan de gemiddelde Belgische hypotheekrente, live geladen van de Nationale Bank via de ECB. De volledige raming wordt met het pand in je volglijst bewaard en kan als tekstbestand gedownload worden. Extensie 1.12.0."
+        "en": "A fuller cost estimate for buying with a loan: the mortgage deed (notary scale, 0.3 % mortgage fee, VAT), the own money you need at signing, and the monthly repayment at the average Belgian mortgage rate, loaded live from the National Bank of Belgium via the ECB. The full estimate is saved with the listing in your watchlist and can be downloaded as a text file. Extension 1.12.1.",
+        "nl": "Een vollediger kostenraming voor een aankoop met lening: de hypotheekakte (notarisbarema, 0,3 % hypotheekrecht, btw), de eigen inbreng bij de akte, en de maandelijkse aflossing aan de gemiddelde Belgische hypotheekrente, live geladen van de Nationale Bank via de ECB. De volledige raming wordt met het pand in je volglijst bewaard en kan als tekstbestand gedownload worden. Extensie 1.12.1."
       }
     },
     {
