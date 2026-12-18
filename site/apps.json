@@ -71,8 +71,8 @@
       "color": "#d9485f",
       "image": "img/job-scanner.jpg?v=20261218",
       "slides": [
-        "img/job-scanner-2.jpg?v=20261218",
-        "img/job-scanner-3.jpg?v=20261218"
+        "img/job-scanner-2.jpg?v=20261218b",
+        "img/job-scanner-3.jpg?v=20261218b"
       ],
       "category": "tool",
       "tags": [
@@ -101,12 +101,12 @@
         "nl": "Plak een vacature of freelance-opdracht en zie de alarmsignalen: oplichting, onbetaald testwerk, dumpprijzen en ontbrekende verloning. Draait in je browser, niets wordt verstuurd."
       },
       "details": {
-        "en": "16 rule checks in English and Dutch, a realistic score (an ordinary ad lands around 70 to 80, one red flag caps it at 42), what to ask the employer, and a reason for every check it skips. No AI and no server: the ad never leaves your browser. Covered by 20 Playwright tests that lock the scoring in place.",
-        "nl": "16 controles in het Engels en Nederlands, een realistische score (een gewone advertentie landt rond 70 à 80, één alarmsignaal begrenst ze op 42), wat je de werkgever moet vragen, en een reden voor elke controle die wordt overgeslagen. Geen AI en geen server: de advertentie verlaat je browser nooit. Gedekt door 20 Playwright-tests die de scoring vastleggen."
+        "en": "16 rule checks in English and Dutch, a realistic score (an ordinary ad lands around 70 to 80, one red flag caps it at 42), what to ask the employer, and a reason for every check it skips. No AI and no server: the ad never leaves your browser. Covered by 33 Playwright tests that lock the scoring in place and check 13 screen formats.",
+        "nl": "16 controles in het Engels en Nederlands, een realistische score (een gewone advertentie landt rond 70 à 80, één alarmsignaal begrenst ze op 42), wat je de werkgever moet vragen, en een reden voor elke controle die wordt overgeslagen. Geen AI en geen server: de advertentie verlaat je browser nooit. Gedekt door 33 Playwright-tests die de scoring vastleggen en 13 schermformaten controleren."
       },
       "tests": {
-        "en": "20 Playwright tests",
-        "nl": "20 Playwright-tests"
+        "en": "33 Playwright tests",
+        "nl": "33 Playwright-tests"
       },
       "repo": "https://github.com/JulieUlie/job-scanner",
       "whatsNew": {
