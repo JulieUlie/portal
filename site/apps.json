@@ -64,6 +64,46 @@
       "repo": "https://github.com/JulieUlie/portfolio-website-2026"
     },
     {
+      "slug": "pruneybird",
+      "name": "Pruneybird",
+      "emoji": "🦜",
+      "url": "https://pruneybird.julietous.workers.dev/",
+      "color": "#3f8f3a",
+      "image": "img/pruneybird.jpg?v=20261221b",
+      "category": "game",
+      "tags": [
+        {
+          "en": "virtual pet",
+          "nl": "virtueel huisdier"
+        },
+        {
+          "en": "parrot",
+          "nl": "papegaai"
+        },
+        "SVG",
+        {
+          "en": "cosy",
+          "nl": "gezellig"
+        }
+      ],
+      "version": "v1",
+      "updated": "2026-12-21",
+      "new": true,
+      "summary": {
+        "en": "Look after Piko, a green-cheeked conure, and find the comfiest spots in the living room for preening.",
+        "nl": "Zorg voor Piko, een groenwangparkiet, en zoek de gezelligste plekjes in de woonkamer om te poetsen."
+      },
+      "details": {
+        "en": "A tamagotchi-style pet game. Fly Piko between 8 perches, from the sunny play stand to your shoulder. Each spot scores light, warmth, calm, being near you and safety, and the sky, lamp, TV and ceiling fan change those scores. Preens are rated 1 to 5 feathers. Feed, play, mist, nap and give head scritches for pin feathers. The bird is painted in code as layered SVG with feather detail.",
+        "nl": "Een huisdierspel in tamagotchi-stijl. Laat Piko vliegen tussen 8 zitplekken, van het zonnige speelrek tot je schouder. Elke plek scoort licht, warmte, rust, nabijheid en veiligheid, en de lucht, lamp, tv en plafondventilator veranderen die scores. Poetsbeurten krijgen 1 tot 5 veren. Voeren, spelen, besproeien, dutten en kriebelen voor de pennenveren. De vogel is in code geschilderd als gelaagde SVG met veerdetail."
+      },
+      "repo": "https://github.com/JulieUlie/pruneybird",
+      "whatsNew": {
+        "en": "First release: Piko the conure, 8 preen spots, day and night, and a preen-spot journal.",
+        "nl": "Eerste versie: Piko de parkiet, 8 poetsplekken, dag en nacht, en een dagboek van poetsplekken."
+      }
+    },
+    {
       "slug": "job-scanner",
       "name": "Job scanner",
       "emoji": "🔍",
