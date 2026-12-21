@@ -182,8 +182,8 @@
         },
         "Postman"
       ],
-      "version": "v21",
-      "updated": "2026-12-17",
+      "version": "v22",
+      "updated": "2026-12-21",
       "new": true,
       "summary": {
         "en": "The going rate next to real Flemish property listings from 7 public sources, on a live map and on Immoweb. Not investment advice.",
@@ -194,13 +194,13 @@
         "nl": "Going Rate zet de marktprijs naast echte Vlaamse vastgoedaanbiedingen: wat vergelijkbare woningen in de buurt recent opbrachten, uit de notariële verkoopprijzen van Statbel, aangepast voor oppervlakte, EPC-label, ouderdom en perceel, met risicovlaggen en de totale aankoopkost. De kaart combineert 7 publieke bronnen: Finimmoweb, Vastgoedtransacties, Regie der Gebouwen, AG Vespa, sogent, IGEAN en Woonhaven Antwerpen, elke ochtend ververst. Een browserextensie voor Chrome en Edge voegt een Going Rate-paneel toe aan Immoweb-aanbiedingen en een badge aan elk zoekresultaat, met een aan/uit-schakelaar in de werkbalk en een eigen volglijst die prijswijzigingen bijhoudt. Op Spaanse aanbiedingen (Idealista, Fotocasa, Zimmo International, in elke taal van de site) toont ze de prijs per m², de volglijst en de prijstrend van de regio uit de woningprijsindex van INE, live geladen. Op Italiaanse aanbiedingen (Idealista.it, Immobiliare.it) doet ze hetzelfde met de woningprijstrend van ISTAT per landsdeel en voor Rome, Milaan en Turijn. Sociale en betaalbare woningen worden nooit als koopje gescoord. Dekt Antwerpen, Limburg, Oost-Vlaanderen en Vlaams-Brabant. Geen beleggingsadvies."
       },
       "tests": {
-        "en": "203 Playwright · 164 Postman · 188 pytest tests",
-        "nl": "203 Playwright- · 164 Postman- · 188 pytest-tests"
+        "en": "212 Playwright · 164 Postman · 188 pytest tests",
+        "nl": "212 Playwright- · 164 Postman- · 188 pytest-tests"
       },
       "repo": "https://github.com/JulieUlie/goingrate",
       "whatsNew": {
-        "en": "Home insurance and debt balance insurance in the estimate, calculated per country from live Eurostat data. Spanish and Italian listings now also show the monthly repayment at that country's live mortgage rate and both insurances, computed in your browser. Saved to your watchlist too, marked indicative. Extension 1.13.1.",
-        "nl": "Brandverzekering en schuldsaldoverzekering in de raming, per land berekend uit live gegevens van Eurostat. Spaanse en Italiaanse aanbiedingen tonen nu ook de maandelijkse aflossing aan de live hypotheekrente van dat land en beide verzekeringen, berekend in je browser. Ook bewaard in je volglijst, gemarkeerd als indicatief. Extensie 1.13.1."
+        "en": "The Immoweb panel now answers the money question first: own money at signing, the monthly cost and the all-in price, right under the score, with the loan and duty rate they assume. The cost breakdown is grouped into one-off, every month and every year, with subtotals. Extension 1.14.0.",
+        "nl": "Het Immoweb-paneel beantwoordt nu eerst de geldvraag: eigen inbreng bij de akte, de kost per maand en de prijs alles samen, meteen onder de score, met de lening en het tarief waarop ze steunen. De kostenlijst is gegroepeerd in eenmalig, elke maand en elk jaar, met subtotalen. Extensie 1.14.0."
       }
     },
     {
