@@ -29,10 +29,10 @@
       "emoji": "👤",
       "url": "https://jt.julietous.workers.dev/",
       "color": "#2a6f7c",
-      "image": "img/portfolio.jpg?v=20261216b",
+      "image": "img/portfolio.webp?v=20261216b",
       "slides": [
-        "img/portfolio-2.jpg?v=20261216",
-        "img/portfolio-3.jpg?v=20261216"
+        "img/portfolio-2.webp?v=20261216",
+        "img/portfolio-3.webp?v=20261216"
       ],
       "category": "portfolio",
       "tags": [
@@ -69,7 +69,7 @@
       "emoji": "🦜",
       "url": "https://pruneybird.julietous.workers.dev/",
       "color": "#3f8f3a",
-      "image": "img/pruneybird.jpg?v=20261222",
+      "image": "img/pruneybird.webp?v=20261222",
       "category": "game",
       "tags": [
         {
@@ -109,10 +109,10 @@
       "emoji": "🔍",
       "url": "https://job-scanner.julietous.workers.dev/",
       "color": "#d9485f",
-      "image": "img/job-scanner.jpg?v=20261218",
+      "image": "img/job-scanner.webp?v=20261218",
       "slides": [
-        "img/job-scanner-2.jpg?v=20261218b",
-        "img/job-scanner-3.jpg?v=20261218b"
+        "img/job-scanner-2.webp?v=20261218b",
+        "img/job-scanner-3.webp?v=20261218b"
       ],
       "category": "tool",
       "tags": [
@@ -160,10 +160,10 @@
       "emoji": "🏘️",
       "url": "https://goingrate.julietous.workers.dev/",
       "color": "#1f4fd1",
-      "image": "img/goingrate-mechanics.jpg?v=20261216",
+      "image": "img/goingrate-mechanics.webp?v=20261216",
       "slides": [
-        "img/goingrate-2.jpg?v=20261203c",
-        "img/goingrate-3.jpg?v=20261216b"
+        "img/goingrate-2.webp?v=20261203c",
+        "img/goingrate-3.webp?v=20261216b"
       ],
       "category": "tool",
       "tags": [
@@ -209,10 +209,10 @@
       "emoji": "⛈️",
       "url": "https://riddlestorm.julietous.workers.dev/",
       "color": "#7aa2ff",
-      "image": "img/riddlestorm.jpg?v=20261117c",
+      "image": "img/riddlestorm.webp?v=20261117c",
       "slides": [
-        "img/riddlestorm-2.jpg?v=20261216",
-        "img/riddlestorm-3.jpg?v=20261216"
+        "img/riddlestorm-2.webp?v=20261216",
+        "img/riddlestorm-3.webp?v=20261216"
       ],
       "category": "research",
       "tags": [
@@ -241,12 +241,12 @@
         "nl": "Een storm van raadsels en gezegdes uit 25 culturen. Bliksem toont welke van 50 symbolische woorden mensen het meest betekenen."
       },
       "details": {
-        "en": "53 riddles and 79 sayings, from the Sphinx and the Exeter Book to Swahili, Japanese and Persian proverbs, swirl around the screen. Every few seconds lightning strikes a heavy word and lights up every riddle and saying that uses it. All 50 words have a thematic emoji symbol, tinted gold until lightning brings out their colours. A searchable word atlas ranks them by symbolic weight (uses, cultures, links), and every word opens a mind map: what it evokes, business opportunities, linked words and cultures. It closes with five languages and their typical riddles and sayings. Covered by 56 Playwright tests. New in v4: calmer reading over the storm, a solid header while scrolling, shorter language cards with \"Show more\", and an opaque word drawer on phones.",
-        "nl": "53 raadsels en 79 gezegdes, van de Sfinx en het Exeter Book tot Swahili, Japanse en Perzische spreekwoorden, wervelen over het scherm. Om de paar seconden slaat de bliksem in op een zwaar woord en lichten alle raadsels en gezegdes op die het gebruiken. Alle 50 woorden hebben een thematisch emoji-symbool, goud getint tot de bliksem hun kleuren toont. Een doorzoekbare woordatlas rangschikt ze op symbolisch gewicht (gebruik, culturen, verbanden), en elk woord opent een mindmap: wat het oproept, zakelijke kansen, verwante woorden en culturen. Tot slot vijf talen met hun typische raadsels en gezegdes. Gedekt door 56 Playwright-tests. Nieuw in v4: rustiger lezen boven de storm, een vaste kopbalk tijdens het scrollen, kortere taalkaarten met \"Toon meer\", en een ondoorzichtige woordlade op telefoons."
+        "en": "53 riddles and 79 sayings, from the Sphinx and the Exeter Book to Swahili, Japanese and Persian proverbs, swirl around the screen. Every few seconds lightning strikes a heavy word and lights up every riddle and saying that uses it. All 50 words have a thematic emoji symbol, tinted gold until lightning brings out their colours. A searchable word atlas ranks them by symbolic weight (uses, cultures, links), and every word opens a mind map: what it evokes, business opportunities, linked words and cultures. It closes with five languages and their typical riddles and sayings. Covered by 57 Playwright tests. New in v4: calmer reading over the storm, a solid header while scrolling, shorter language cards with \"Show more\", and an opaque word drawer on phones.",
+        "nl": "53 raadsels en 79 gezegdes, van de Sfinx en het Exeter Book tot Swahili, Japanse en Perzische spreekwoorden, wervelen over het scherm. Om de paar seconden slaat de bliksem in op een zwaar woord en lichten alle raadsels en gezegdes op die het gebruiken. Alle 50 woorden hebben een thematisch emoji-symbool, goud getint tot de bliksem hun kleuren toont. Een doorzoekbare woordatlas rangschikt ze op symbolisch gewicht (gebruik, culturen, verbanden), en elk woord opent een mindmap: wat het oproept, zakelijke kansen, verwante woorden en culturen. Tot slot vijf talen met hun typische raadsels en gezegdes. Gedekt door 57 Playwright-tests. Nieuw in v4: rustiger lezen boven de storm, een vaste kopbalk tijdens het scrollen, kortere taalkaarten met \"Toon meer\", en een ondoorzichtige woordlade op telefoons."
       },
       "tests": {
-        "en": "56 Playwright tests",
-        "nl": "56 Playwright-tests"
+        "en": "57 Playwright tests",
+        "nl": "57 Playwright-tests"
       },
       "repo": "https://github.com/JulieUlie/riddlestorm",
       "whatsNew": {
@@ -260,10 +260,10 @@
       "emoji": "✅",
       "url": "https://applytrack.julietous.workers.dev/",
       "color": "#0c5afe",
-      "image": "img/applytrack-mechanics.jpg?v=20261209",
+      "image": "img/applytrack-mechanics.webp?v=20261209",
       "slides": [
-        "img/applytrack-2.jpg?v=20261216",
-        "img/applytrack-3.jpg?v=20261216"
+        "img/applytrack-2.webp?v=20261216",
+        "img/applytrack-3.webp?v=20261216"
       ],
       "category": "tool",
       "tags": [
@@ -302,10 +302,10 @@
       "emoji": "🐾",
       "url": "https://webcave.julietous.workers.dev/",
       "color": "#7b5cd6",
-      "image": "img/webcave.jpg?v=20261117",
+      "image": "img/webcave.webp?v=20261117",
       "slides": [
-        "img/webcave-2.jpg?v=20261216",
-        "img/webcave-3.jpg?v=20261216"
+        "img/webcave-2.webp?v=20261216",
+        "img/webcave-3.webp?v=20261216"
       ],
       "category": "game",
       "tags": [
@@ -398,10 +398,10 @@
       "emoji": "🃏",
       "url": "https://schatkaart.julietous.workers.dev/",
       "color": "#e0a526",
-      "image": "img/schatkaart.png?v=20261116",
+      "image": "img/schatkaart.webp?v=20261116",
       "slides": [
-        "img/schatkaart-2.jpg?v=20261216",
-        "img/schatkaart-3.jpg?v=20261216"
+        "img/schatkaart-2.webp?v=20261216",
+        "img/schatkaart-3.webp?v=20261216"
       ],
       "category": "tool",
       "tags": [
@@ -441,10 +441,10 @@
       "emoji": "🔍",
       "url": "https://presence-audit.julietous.workers.dev/",
       "color": "#2a9d8f",
-      "image": "img/presence-audit.png?v=20261117",
+      "image": "img/presence-audit.webp?v=20261117",
       "slides": [
-        "img/presence-audit-2.jpg?v=20261216",
-        "img/presence-audit-3.jpg?v=20261216"
+        "img/presence-audit-2.webp?v=20261216",
+        "img/presence-audit-3.webp?v=20261216"
       ],
       "category": "tool",
       "tags": [
@@ -486,10 +486,10 @@
       "emoji": "⚖️",
       "url": "https://maskountability.julietous.workers.dev/",
       "color": "#5b6b7f",
-      "image": "img/maskountability.png?v=20261117",
+      "image": "img/maskountability.webp?v=20261117",
       "slides": [
-        "img/maskountability-2.jpg?v=20261216",
-        "img/maskountability-3.jpg?v=20261216"
+        "img/maskountability-2.webp?v=20261216",
+        "img/maskountability-3.webp?v=20261216"
       ],
       "category": "research",
       "tags": [
@@ -528,10 +528,10 @@
       "emoji": "🦊",
       "url": "https://liefvosje.julietous.workers.dev/",
       "color": "#d2642a",
-      "image": "img/liefvosje.jpg?v=20261116b",
+      "image": "img/liefvosje.webp?v=20261116b",
       "slides": [
-        "img/liefvosje-2.jpg?v=20261216",
-        "img/liefvosje-3.jpg?v=20261216"
+        "img/liefvosje-2.webp?v=20261216",
+        "img/liefvosje-3.webp?v=20261216"
       ],
       "category": "art",
       "tags": [

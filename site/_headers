@@ -1,0 +1,3 @@
+# Banners carry ?v=YYYYMMDD in apps.json, so browsers may keep them; bump ?v when an image changes.
+/img/*
+  Cache-Control: public, max-age=2592000

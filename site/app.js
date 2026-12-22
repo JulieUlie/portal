@@ -102,10 +102,16 @@
   // How long each slide stays: the first banner (meet the app) longest, the third (built and tested) shortest.
   const SLIDE_MS = [8000, 6000, 4000];
   let slideN = 0, slidePaused = false;
+  function loadSlide(img) {
+    if (img.dataset.src) { img.src = img.dataset.src; delete img.dataset.src; }
+  }
   function paintSlide(m) {
     const imgs = m.querySelectorAll("img.slide");
     if (!imgs.length) return;
     const k = slideN % imgs.length;
+    loadSlide(imgs[k]);
+    // the next banner is fetched a few seconds before its turn, so a visit only downloads what it gets to show
+    if (imgs.length > 1 && !reduce.matches) setTimeout(() => loadSlide(imgs[(k + 1) % imgs.length]), 3000);
     imgs.forEach((im, i) => im.classList.toggle("on", i === k));
     m.querySelectorAll(".slide-dots i").forEach((d, i) => { d.classList.toggle("on", i === k); d.hidden = i >= imgs.length; });
   }
@@ -130,8 +136,8 @@
     const list = [a.image, ...(a.slides || [])].filter(Boolean);
     if (list.length > 1) {
       wrap.classList.add("slides");
-      list.forEach((src, i) => {
-        const img = el("img", { src, alt: "", width: 1200, height: 630, class: "slide", loading: i ? "lazy" : "eager" });
+      list.forEach((src) => {
+        const img = el("img", { "data-src": src, alt: "", width: 1200, height: 630, class: "slide" });
         img.addEventListener("error", () => { img.remove(); paintSlide(wrap); }, { once: true });
         wrap.append(img);
       });

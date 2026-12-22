@@ -15,6 +15,10 @@ All of Julie Toussaint's web apps in one place. Pick one and open it right in yo
 
 Search input 16px and 44px tall (no iOS zoom), and on touch screens bigger icon buttons, chips, EN/NL toggle and pager dots.
 
+## Performance (22 Dec 2026)
+
+Opening the page downloads about 1.7 MB instead of 4.2 MB: card banners are WebP, and each slide of a card is fetched a few seconds before its turn instead of all at once. Browsers keep `/img/*` for 30 days (`site/_headers`), so bump `?v=` in `apps.json` when an image changes.
+
 ## Structure
 
 ```

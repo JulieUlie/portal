@@ -3,7 +3,7 @@
 Static portal listing all of Julie's web apps: https://apps.julietous.workers.dev
 Vanilla HTML/CSS/JS, no framework, no build step, no package.json, no tests.
 
-**Current version: v4** (latest zip `Versions/portal/portal-v4.zip`; assets cache-busted `?v=20261222-1`). The version lives only in the zip name, not in the code; bump this line and the `portal` entry in `site/apps.json` (version, updated) on each new zip.
+**Current version: v4** (latest zip `Versions/portal/portal-v4.zip`; assets cache-busted `?v=20261222-2`). The version lives only in the zip name, not in the code; bump this line and the `portal` entry in `site/apps.json` (version, updated) on each new zip.
 
 ## Files
 - `site/apps.json` — **the only file to edit for content.** `categories` + `apps[]`. The `_readme` field at the top documents every field (required: slug, name, url, summary, category; optional: color, image, slides, emoji, version, updated, tags, new, featured, tests, whatsNew, repo, pinned, details). Texts may be a string or `{ "en", "nl" }` (EN is fallback).
@@ -30,3 +30,4 @@ From the project root (borrows Playwright from `apps/applytrack`, so no node_mod
 - Keep both `en` and `nl` texts; UI default is English.
 - Layout: cards always tile the whole stage (partitions of rows, fewer cards on top); a cell near the banner shape crops it slightly (max 8% width / 13% height), one further off shows the whole banner plus an info panel (summary, tests, tags, what's new by panel size).
 - Design: calm, non-"AI" look; phone polish (16px/44px inputs, larger touch targets) must not regress.
+- Card banners are WebP (quality 84) made from the JPG/PNG next to them; browsers keep `/img/*` for 30 days (`site/_headers`), so always bump `?v=` when an image changes. Slides load a few seconds before their turn (`loadSlide` in app.js).
