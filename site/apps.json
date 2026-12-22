@@ -350,8 +350,8 @@
       "color": "#3fa34d",
       "image": "img/uptime-city.jpg?v=20261204",
       "slides": [
-        "img/uptime-city-2.jpg?v=20261216",
-        "img/uptime-city-3.jpg?v=20261216"
+        "img/uptime-city-2.jpg?v=20261222",
+        "img/uptime-city-3.jpg?v=20261222"
       ],
       "category": "game",
       "tags": [
@@ -372,24 +372,24 @@
           "nl": "Amish"
         }
       ],
-      "version": "v17",
-      "updated": "2026-12-16",
+      "version": "v18",
+      "updated": "2026-12-22",
       "summary": {
         "en": "A cosy board-game-style city builder, set in Antwerp, Brussels, Ghent, Nahr al-Tamr and the Amish valley of Friedensdaal.",
         "nl": "Een gezellige stadsbouwer op bordspelbasis, gezet in Antwerpen, Brussel, Gent, Nahr al-Tamr en het Amish-dal Friedensdaal."
       },
       "details": {
-        "en": "New in v17: runs smoothly on slow phones and TV browsers (a Graphics setting that steps down by itself), ferries that sail between the real landing stages, boats that queue and never overlap, a camera that follows a citizen, and HQ models for the Atomium, the cathedrals, Het Steen, the hospital and the trees. 78 Playwright tests.",
-        "nl": "Nieuw in v17: draait vlot op trage gsm's en tv-browsers (een Graphics-instelling die zelf lichter wordt), veerboten die varen tussen de echte aanlegsteigers, boten die aanschuiven en nooit overlappen, een camera die een inwoner volgt, en HQ-modellen voor het Atomium, de kathedralen, Het Steen, het ziekenhuis en de bomen. 78 Playwright-tests."
+        "en": "New in v18: on a laptop the zoom buttons no longer cover the tabs, the side panel or the menu, all six numbers stay in view as the city grows, and the zoom and fit icons are redrawn. Since v17: a Graphics setting for slow phones and TV browsers, ferries between the real landing stages, a camera that follows a citizen, and HQ landmarks. 85 Playwright tests.",
+        "nl": "Nieuw in v18: op een laptop bedekken de zoomknoppen de tabbladen, het zijpaneel en het menu niet meer, blijven alle zes de cijfers in beeld als de stad groeit, en zijn de zoom- en pasiconen opnieuw getekend. Sinds v17: een Graphics-instelling voor trage gsm's en tv-browsers, veerboten tussen de echte aanlegsteigers, een camera die een inwoner volgt, en HQ-bezienswaardigheden. 85 Playwright-tests."
       },
       "tests": {
-        "en": "78 Playwright tests",
-        "nl": "78 Playwright-tests"
+        "en": "85 Playwright tests",
+        "nl": "85 Playwright-tests"
       },
       "repo": "https://github.com/JulieUlie/uptime-city",
       "whatsNew": {
-        "en": "Lighter and livelier: a Graphics setting so it runs on TVs, realistic driving and pedalling, ferries between the real landing stages of Antwerp and Ghent, follow a citizen with the camera, and HQ landmarks.",
-        "nl": "Lichter en levendiger: een Graphics-instelling zodat het op tv's draait, realistisch rijden en trappen, veerboten tussen de echte aanlegsteigers van Antwerpen en Gent, een inwoner volgen met de camera, en HQ-bezienswaardigheden."
+        "en": "Easier on a laptop: the zoom buttons stay clear of the tabs, side panel and menu, all six numbers stay in view as your city grows, and the zoom icons are clearer.",
+        "nl": "Handiger op een laptop: de zoomknoppen blijven weg van de tabbladen, het zijpaneel en het menu, alle zes de cijfers blijven in beeld als je stad groeit, en de zoomiconen zijn duidelijker."
       }
     },
     {
