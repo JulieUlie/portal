@@ -69,7 +69,7 @@
       "emoji": "🦜",
       "url": "https://pruneybird.julietous.workers.dev/",
       "color": "#3f8f3a",
-      "image": "img/pruneybird.jpg?v=20261221c",
+      "image": "img/pruneybird.jpg?v=20261222",
       "category": "game",
       "tags": [
         {
@@ -87,7 +87,7 @@
         }
       ],
       "version": "v1",
-      "updated": "2026-12-21",
+      "updated": "2026-12-22",
       "new": true,
       "summary": {
         "en": "Look after Piko, a green-cheeked conure, and find the comfiest spots in the living room for preening.",
@@ -99,8 +99,8 @@
       },
       "repo": "https://github.com/JulieUlie/pruneybird",
       "whatsNew": {
-        "en": "First release: Piko the conure, 8 preen spots, day and night, and a preen-spot journal.",
-        "nl": "Eerste versie: Piko de parkiet, 8 poetsplekken, dag en nacht, en een dagboek van poetsplekken."
+        "en": "The living room is repainted in calmer colours, so Piko stands out. Also new: a details popup, droppings to clean up, and a song when fun reaches 100%.",
+        "nl": "De woonkamer is opnieuw geschilderd in rustigere kleuren, zodat Piko eruit springt. Ook nieuw: een pop-up met details, uitwerpselen om op te ruimen en een liedje als het plezier 100% is."
       }
     },
     {
