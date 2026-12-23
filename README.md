@@ -68,6 +68,17 @@ Every animation has a job: it shows where something came from or where it went.
 python -m http.server --directory site
 ```
 
+## Tests
+
+49 Playwright tests: `npm install`, then `npm test`. GitHub Actions runs them on every push.
+
+- **Data:** every entry in `apps.json` is complete in both languages, with pictures that exist.
+- **Page:** sorting, filtering, shared links, details with Back and Escape, Dutch, paging, a list that does not load, and axe accessibility scans.
+- **Screen formats:** the overview, an app's details and the Dutch version on 13 common phones, tablets and desktop screens.
+- **TV app:** remote control, opening apps, and working offline (only where the TV app's folder is next to this one).
+
+They found two problems, both fixed: the message for a list that could not be loaded was never visible, and a list of about 60 apps froze the page for half a minute.
+
 ## Deployment
 
 Static assets on Cloudflare Workers: `npx wrangler deploy`.

@@ -248,10 +248,12 @@
   // fills the rest with an info panel (below it, or beside it). Of all splits into rows (fewer cards on top), the
   // one that shows the most banner wins.
   const CROP_W = 0.08, CROP_H = 0.13;
-  function partitions(n, min = 1) {
+  // max = most cards in a row, rows = most rows: without those limits 60 apps have about a million splits
+  function partitions(n, min = 1, max = n, rows = n) {
     if (!n) return [[]];
+    if (max * rows < n) return [];
     const out = [];
-    for (let k = min; k <= n; k++) for (const p of partitions(n - k, k)) out.push([k, ...p]);
+    for (let k = min; k <= Math.min(n, max); k++) for (const p of partitions(n - k, k, max, rows - 1)) out.push([k, ...p]);
     return out;
   }
   function fitCell(cw, ch) {
@@ -262,7 +264,10 @@
   }
   function arrange(count, w, h, minW = 0) {
     let best = null, any = null;
-    for (const rows of partitions(count)) {
+    // no more cards per row, and no more rows, than cards of at least minW can have
+    const maxCols = minW ? Math.max(1, Math.floor((w + GAP) / (minW + GAP))) : count;
+    const maxRows = minW ? Math.max(1, Math.floor((h + GAP) / ((minW * (1 - CROP_H)) / RATIO + GAP))) : count;
+    for (const rows of partitions(count, 1, maxCols, maxRows)) {
       const R = rows.length, H = h - GAP * (R - 1);
       if (H <= 0) continue;
       const cellW = rows.map((c) => (w - GAP * (c - 1)) / c);
@@ -288,10 +293,11 @@
   function perPage(n) {
     const MIN_W = minCard();
     let { w, h } = stageSize(false);
-    if (arrange(n, w, h, MIN_W).minW >= MIN_W) return { per: n, paged: false };
+    const fits = (k) => (arrange(k, w, h, MIN_W)?.minW ?? 0) >= MIN_W;
+    if (fits(n)) return { per: n, paged: false };
     ({ w, h } = stageSize(true));
     let per = n - 1;
-    while (per > 1 && arrange(per, w, h, MIN_W).minW < MIN_W) per--;
+    while (per > 1 && !fits(per)) per--;
     return { per: Math.max(1, per), paged: true };
   }
 
@@ -310,7 +316,7 @@
     const start = state.page * per;
     const shown = list.slice(start, start + per);
     const { w, h } = stageSize(paged);
-    const plan = shown.length ? arrange(shown.length, w, h, minCard()) : { rows: [], cells: [] };
+    const plan = shown.length ? (arrange(shown.length, w, h, minCard()) || arrange(shown.length, w, h)) : { rows: [], cells: [] };
     // a re-render while the load sequence is still running (resize, font swap) keeps the sequence going
     if (!motion && performance.now() - bootStart < BOOT_MS) motion = { type: "boot", resume: true };
     const motion0 = motion;
@@ -607,5 +613,9 @@
       update();
       if (location.hash.length > 1) openApp(location.hash.slice(1), false);
     })
-    .catch((e) => { console.error(e); count.textContent = T().loadError; });
+    .catch((e) => {
+      console.error(e);
+      main.classList.add("main--paged"); pager.hidden = true;   // the bar with this message only shows on a paged page
+      count.textContent = T().loadError;
+    });
 })();
