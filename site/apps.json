@@ -209,10 +209,10 @@
       "emoji": "⛈️",
       "url": "https://riddlestorm.julietous.workers.dev/",
       "color": "#7aa2ff",
-      "image": "img/riddlestorm.webp?v=20261117c",
+      "image": "img/riddlestorm.webp?v=20261223",
       "slides": [
-        "img/riddlestorm-2.webp?v=20261216",
-        "img/riddlestorm-3.webp?v=20261216"
+        "img/riddlestorm-2.webp?v=20261223",
+        "img/riddlestorm-3.webp?v=20261223"
       ],
       "category": "research",
       "tags": [
@@ -233,25 +233,25 @@
           "nl": "talen"
         }
       ],
-      "version": "v5",
-      "updated": "2026-11-30",
+      "version": "v6",
+      "updated": "2026-12-23",
       "new": true,
       "summary": {
-        "en": "A storm of riddles and sayings from 25 cultures. Lightning shows which of 50 symbolic words matter most to people.",
-        "nl": "Een storm van raadsels en gezegdes uit 25 culturen. Bliksem toont welke van 50 symbolische woorden mensen het meest betekenen."
+        "en": "A storm of riddles and sayings from 63 cultures. See which words matter most, solve your way to the eye, or write your own riddle.",
+        "nl": "Een storm van raadsels en gezegdes uit 63 culturen. Ontdek welke woorden het zwaarst wegen, los je een weg naar het oog of schrijf zelf een raadsel."
       },
       "details": {
-        "en": "53 riddles and 79 sayings, from the Sphinx and the Exeter Book to Swahili, Japanese and Persian proverbs, swirl around the screen. Every few seconds lightning strikes a heavy word and lights up every riddle and saying that uses it. All 50 words have a thematic emoji symbol, tinted gold until lightning brings out their colours. A searchable word atlas ranks them by symbolic weight (uses, cultures, links), and every word opens a mind map: what it evokes, business opportunities, linked words and cultures. It closes with five languages and their typical riddles and sayings. Covered by 57 Playwright tests. New in v4: calmer reading over the storm, a solid header while scrolling, shorter language cards with \"Show more\", and an opaque word drawer on phones.",
-        "nl": "53 raadsels en 79 gezegdes, van de Sfinx en het Exeter Book tot Swahili, Japanse en Perzische spreekwoorden, wervelen over het scherm. Om de paar seconden slaat de bliksem in op een zwaar woord en lichten alle raadsels en gezegdes op die het gebruiken. Alle 50 woorden hebben een thematisch emoji-symbool, goud getint tot de bliksem hun kleuren toont. Een doorzoekbare woordatlas rangschikt ze op symbolisch gewicht (gebruik, culturen, verbanden), en elk woord opent een mindmap: wat het oproept, zakelijke kansen, verwante woorden en culturen. Tot slot vijf talen met hun typische raadsels en gezegdes. Gedekt door 57 Playwright-tests. Nieuw in v4: rustiger lezen boven de storm, een vaste kopbalk tijdens het scrollen, kortere taalkaarten met \"Toon meer\", en een ondoorzichtige woordlade op telefoons."
+        "en": "124 riddles and 221 sayings, from Sumerian tablets and the Exeter Book to Swahili, Māori and Korean proverbs, swirl around the screen. Lightning strikes heavy words and lights up every text that uses them. Five lenses show weight, fronts, bridges, tensions and origins; filters and sliders change the ranking of 80 words. The observatory links any two words with a text as proof for each step and compares regions. The trial is a game of 15 riddles in five rings with a daily storm, and in the forge you write the riddle nobody has written yet. Covered by 92 Playwright tests.",
+        "nl": "124 raadsels en 221 gezegdes, van Sumerische kleitabletten en het Exeter Book tot Swahili, Maori en Koreaanse spreekwoorden, wervelen over het scherm. Bliksem slaat in op zware woorden en verlicht elke tekst die ze gebruikt. Vijf lenzen tonen gewicht, fronten, bruggen, spanningen en herkomst; filters en schuifregelaars veranderen de rangschikking van 80 woorden. Het observatorium verbindt twee woorden met een tekst als bewijs voor elke stap en vergelijkt regio's. De proef is een spel van 15 raadsels in vijf ringen met een dagelijkse storm, en in de smidse schrijf je het raadsel dat nog niemand schreef. Gedekt door 92 Playwright-tests."
       },
       "tests": {
-        "en": "57 Playwright tests",
-        "nl": "57 Playwright-tests"
+        "en": "92 Playwright tests",
+        "nl": "92 Playwright-tests"
       },
       "repo": "https://github.com/JulieUlie/riddlestorm",
       "whatsNew": {
-        "en": "Phone polish: 16px inputs (no iOS zoom), 44px tap targets and safe-area spacing.",
-        "nl": "Mobiele afwerking: 16px-invoervelden (geen iOS-zoom), tikvlakken van 44px en ruimte voor de notch."
+        "en": "Five lenses, an observatory, a riddle game and a forge for your own riddles.",
+        "nl": "Vijf lenzen, een observatorium, een raadselspel en een smidse voor je eigen raadsels."
       }
     },
     {
