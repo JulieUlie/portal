@@ -528,10 +528,10 @@
       "emoji": "🦊",
       "url": "https://liefvosje.julietous.workers.dev/",
       "color": "#d2642a",
-      "image": "img/liefvosje.webp?v=20261116b",
+      "image": "img/liefvosje.webp?v=20261223",
       "slides": [
-        "img/liefvosje-2.webp?v=20261216",
-        "img/liefvosje-3.webp?v=20261216"
+        "img/liefvosje-2.webp?v=20261223",
+        "img/liefvosje-3.webp?v=20261223"
       ],
       "category": "art",
       "tags": [
@@ -541,24 +541,24 @@
         },
         "flowfield"
       ],
-      "version": "v4",
-      "updated": "2026-11-30",
+      "version": "v5",
+      "updated": "2026-12-23",
       "summary": {
-        "en": "A red fox asleep in falling snow, grown from a spiral flow field. Every seed is a different fox.",
-        "nl": "Een rode vos die slaapt in vallende sneeuw, gegroeid uit een spiraal-flowfield. Elke seed is een andere vos."
+        "en": "One fox, three times in the snow: pouncing, walking and asleep. Press Alive and it comes loose from the art.",
+        "nl": "Eén vos, drie keer in de sneeuw: springend, wandelend en slapend. Druk op Alive en hij komt los uit het kunstwerk."
       },
       "details": {
-        "en": "New: every fox has its own link (?seed=), colours redraw while you drag, \"Reset sliders\" keeps your fox, and better contrast and keyboard focus. 23 Playwright tests.",
-        "nl": "Nieuw: elke vos heeft een eigen link (?seed=), kleuren tekenen mee terwijl je sleept, \"Reset sliders\" houdt je vos, en beter contrast en toetsenbordfocus. 23 Playwright-tests."
+        "en": "New: one scene with three poses and floating controls, an Alive button that sets the middle fox free, and hunting where you click. 27 Playwright tests.",
+        "nl": "Nieuw: één tafereel met drie houdingen en zwevende bediening, een Alive-knop die de middelste vos vrijlaat, en jagen waar je klikt. 27 Playwright-tests."
       },
       "tests": {
-        "en": "23 Playwright tests",
-        "nl": "23 Playwright-tests"
+        "en": "27 Playwright tests",
+        "nl": "27 Playwright-tests"
       },
       "repo": "https://github.com/JulieUlie/liefvosje",
       "whatsNew": {
-        "en": "Phone polish: 16px inputs (no iOS zoom), 44px tap targets and safe-area spacing.",
-        "nl": "Mobiele afwerking: 16px-invoervelden (geen iOS-zoom), tikvlakken van 44px en ruimte voor de notch."
+        "en": "Three poses in one scene, and Alive: the middle fox comes loose and hunts where you click.",
+        "nl": "Drie houdingen in één tafereel, en Alive: de middelste vos komt los en jaagt waar je klikt."
       }
     }
   ]
