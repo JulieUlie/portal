@@ -86,6 +86,10 @@
           "nl": "gezellig"
         }
       ],
+      "tests": {
+        "en": "41 Playwright tests",
+        "nl": "41 Playwright-tests"
+      },
       "version": "v2",
       "updated": "2026-12-23",
       "new": true,
@@ -133,25 +137,25 @@
           "nl": "privacy"
         }
       ],
-      "version": "v1",
-      "updated": "2026-12-18",
+      "version": "v2",
+      "updated": "2026-12-23",
       "new": true,
       "summary": {
         "en": "Paste a job ad or freelance post and see the red flags: scams, unpaid test work, lowball budgets and missing pay. Runs in your browser, nothing is sent.",
         "nl": "Plak een vacature of freelance-opdracht en zie de alarmsignalen: oplichting, onbetaald testwerk, dumpprijzen en ontbrekende verloning. Draait in je browser, niets wordt verstuurd."
       },
       "details": {
-        "en": "16 rule checks in English and Dutch, a realistic score (an ordinary ad lands around 70 to 80, one red flag caps it at 42), what to ask the employer, and a reason for every check it skips. No AI and no server: the ad never leaves your browser. Covered by 33 Playwright tests that lock the scoring in place and check 13 screen formats.",
-        "nl": "16 controles in het Engels en Nederlands, een realistische score (een gewone advertentie landt rond 70 à 80, één alarmsignaal begrenst ze op 42), wat je de werkgever moet vragen, en een reden voor elke controle die wordt overgeslagen. Geen AI en geen server: de advertentie verlaat je browser nooit. Gedekt door 33 Playwright-tests die de scoring vastleggen en 13 schermformaten controleren."
+        "en": "16 rule checks in English and Dutch, a realistic score (an ordinary ad lands around 70 to 80, one red flag caps it at 42), what to ask the employer, and a reason for every check it skips. No AI: the ad never leaves your browser. Covered by 69 Playwright tests that lock the scoring in place and check 13 screen formats.",
+        "nl": "16 controles in het Engels en Nederlands, een realistische score (een gewone advertentie landt rond 70 à 80, één alarmsignaal begrenst ze op 42), wat je de werkgever moet vragen, en een reden voor elke controle die wordt overgeslagen. Geen AI: de advertentie verlaat je browser nooit. Gedekt door 69 Playwright-tests die de scoring vastleggen en 13 schermformaten controleren."
       },
       "tests": {
-        "en": "33 Playwright tests",
-        "nl": "33 Playwright-tests"
+        "en": "69 Playwright tests",
+        "nl": "69 Playwright-tests"
       },
       "repo": "https://github.com/JulieUlie/job-scanner",
       "whatsNew": {
-        "en": "First release: score gauge, drawn check icons and a Dutch version.",
-        "nl": "Eerste versie: scoremeter, getekende controle-iconen en een Nederlandse versie."
+        "en": "Checked for accessibility in light and dark, and pasted HTML can never run.",
+        "nl": "Gecontroleerd op toegankelijkheid in licht en donker, en geplakte HTML kan nooit worden uitgevoerd."
       }
     },
     {
@@ -194,8 +198,8 @@
         "nl": "Going Rate zet de marktprijs naast echte Vlaamse vastgoedaanbiedingen: wat vergelijkbare woningen in de buurt recent opbrachten, uit de notariële verkoopprijzen van Statbel, aangepast voor oppervlakte, EPC-label, ouderdom en perceel, met risicovlaggen en de totale aankoopkost. De kaart combineert 7 publieke bronnen: Finimmoweb, Vastgoedtransacties, Regie der Gebouwen, AG Vespa, sogent, IGEAN en Woonhaven Antwerpen, elke ochtend ververst. Een browserextensie voor Chrome en Edge voegt een Going Rate-paneel toe aan Immoweb-aanbiedingen en een badge aan elk zoekresultaat, met een aan/uit-schakelaar in de werkbalk en een eigen volglijst die prijswijzigingen bijhoudt. Op Spaanse aanbiedingen (Idealista, Fotocasa, Zimmo International, in elke taal van de site) toont ze de prijs per m², de volglijst en de prijstrend van de regio uit de woningprijsindex van INE, live geladen. Op Italiaanse aanbiedingen (Idealista.it, Immobiliare.it) doet ze hetzelfde met de woningprijstrend van ISTAT per landsdeel en voor Rome, Milaan en Turijn. Sociale en betaalbare woningen worden nooit als koopje gescoord. Dekt Antwerpen, Limburg, Oost-Vlaanderen en Vlaams-Brabant. Geen beleggingsadvies."
       },
       "tests": {
-        "en": "217 Playwright · 164 Postman · 188 pytest tests",
-        "nl": "217 Playwright- · 164 Postman- · 188 pytest-tests"
+        "en": "230 Playwright · 164 Postman · 188 pytest tests",
+        "nl": "230 Playwright- · 164 Postman- · 188 pytest-tests"
       },
       "repo": "https://github.com/JulieUlie/goingrate",
       "whatsNew": {
@@ -541,24 +545,24 @@
         },
         "flowfield"
       ],
-      "version": "v6",
+      "version": "v7",
       "updated": "2026-12-23",
       "summary": {
         "en": "One fox, three times in the snow: pouncing, walking and asleep. Press Alive and it comes loose from the art.",
         "nl": "Eén vos, drie keer in de sneeuw: springend, wandelend en slapend. Druk op Alive en hij komt los uit het kunstwerk."
       },
       "details": {
-        "en": "New: the loose fox turns in 3D, has sixteen things to do at random, comes alive in a shower of glitter and makes 32 sounds, with a mute button. It still hunts where you click. 31 Playwright tests.",
-        "nl": "Nieuw: de losse vos draait in 3D, doet willekeurig zestien verschillende dingen, komt tot leven in een regen van glitter en maakt 32 geluidjes, met een dempknop. Hij jaagt nog altijd waar je klikt. 31 Playwright-tests."
+        "en": "New in v7: four times as many painted angles, so the loose fox turns more smoothly. Since v6 it turns in 3D, has sixteen things to do at random, comes alive in a shower of glitter and makes 32 sounds, with a mute button. It still hunts where you click. 32 Playwright tests.",
+        "nl": "Nieuw in v7: vier keer zoveel geschilderde hoeken, zodat de losse vos vloeiender draait. Sinds v6 draait hij in 3D, doet hij willekeurig zestien verschillende dingen, komt tot leven in een regen van glitter en maakt 32 geluidjes, met een dempknop. Hij jaagt nog altijd waar je klikt. 32 Playwright-tests."
       },
       "tests": {
-        "en": "31 Playwright tests",
-        "nl": "31 Playwright-tests"
+        "en": "32 Playwright tests",
+        "nl": "32 Playwright-tests"
       },
       "repo": "https://github.com/JulieUlie/liefvosje",
       "whatsNew": {
-        "en": "The loose fox turns in 3D, plays at random, glitters when it comes alive and makes sounds.",
-        "nl": "De losse vos draait in 3D, speelt er willekeurig op los, glittert als hij tot leven komt en maakt geluidjes."
+        "en": "Smoother turning, with four times as many angles. Since v6 the loose fox turns in 3D, plays at random, glitters and makes sounds.",
+        "nl": "Vloeiender draaien, met vier keer zoveel hoeken. Sinds v6 draait de losse vos in 3D, speelt hij er willekeurig op los, glittert hij en maakt hij geluidjes."
       }
     }
   ]
