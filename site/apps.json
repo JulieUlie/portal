@@ -534,8 +534,8 @@
       "color": "#d2642a",
       "image": "img/liefvosje.webp?v=20261223",
       "slides": [
-        "img/liefvosje-2.webp?v=20261223c",
-        "img/liefvosje-3.webp?v=20261223c"
+        "img/liefvosje-2.webp?v=20261223d",
+        "img/liefvosje-3.webp?v=20261223d"
       ],
       "category": "art",
       "tags": [
@@ -545,24 +545,24 @@
         },
         "flowfield"
       ],
-      "version": "v7",
+      "version": "v8",
       "updated": "2026-12-23",
       "summary": {
         "en": "One fox, three times in the snow: pouncing, walking and asleep. Press Alive and it comes loose from the art.",
         "nl": "Eén vos, drie keer in de sneeuw: springend, wandelend en slapend. Druk op Alive en hij komt los uit het kunstwerk."
       },
       "details": {
-        "en": "New in v7: four times as many painted angles, so the loose fox turns more smoothly. Since v6 it turns in 3D, has sixteen things to do at random, comes alive in a shower of glitter and makes 32 sounds, with a mute button. It still hunts where you click. 32 Playwright tests.",
-        "nl": "Nieuw in v7: vier keer zoveel geschilderde hoeken, zodat de losse vos vloeiender draait. Sinds v6 draait hij in 3D, doet hij willekeurig zestien verschillende dingen, komt tot leven in een regen van glitter en maakt 32 geluidjes, met een dempknop. Hij jaagt nog altijd waar je klikt. 32 Playwright-tests."
+        "en": "New in v8: a real jaw for sneezes and yawns, a tail that swings and curls in 3D, a sound for every paw that lands, and one hunt in three ends with a catch. The loose fox turns smoothly in 3D, has sixteen things to do at random, comes alive in a shower of glitter and makes 32 sounds, with a mute button. It hunts where you click. 35 Playwright tests.",
+        "nl": "Nieuw in v8: een echte kaak om te niezen en te geeuwen, een staart die in 3D zwaait en krult, een geluidje bij elke poot die neerkomt, en één op de drie jachten levert een vangst op. De losse vos draait vloeiend in 3D, doet willekeurig zestien verschillende dingen, komt tot leven in een regen van glitter en maakt 32 geluidjes, met een dempknop. Hij jaagt waar je klikt. 35 Playwright-tests."
       },
       "tests": {
-        "en": "32 Playwright tests",
-        "nl": "32 Playwright-tests"
+        "en": "35 Playwright tests",
+        "nl": "35 Playwright-tests"
       },
       "repo": "https://github.com/JulieUlie/liefvosje",
       "whatsNew": {
-        "en": "Smoother turning, with four times as many angles. Since v6 the loose fox turns in 3D, plays at random, glitters and makes sounds.",
-        "nl": "Vloeiender draaien, met vier keer zoveel hoeken. Sinds v6 draait de losse vos in 3D, speelt hij er willekeurig op los, glittert hij en maakt hij geluidjes."
+        "en": "The fox catches its prey one time in three, curls its tail in 3D, sneezes with a real jaw and is heard at every step.",
+        "nl": "De vos vangt zijn prooi één keer op de drie, krult zijn staart in 3D, niest met een echte kaak en is bij elke stap te horen."
       }
     }
   ]
