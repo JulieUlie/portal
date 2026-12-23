@@ -10,7 +10,7 @@ Vanilla HTML/CSS/JS, no framework, no build step, no package.json, no tests.
 - `site/app.js` — fetches `apps.json` (no-cache), renders cards, search, category filter, paging, details pop-up, EN/NL toggle. State lives in the URL (`?q=…&cat=…&lang=nl#slug`).
 - `site/index.html`, `site/style.css` — shell and styles.
 - `site/img/` — card banners (1200x630 JPEG) and share banner; cache-bust with `?v=YYYYMMDD` in apps.json.
-- `scripts/og.html` + `scripts/og.mjs` — renders the share banner.
+- `scripts/og.html` + `scripts/og.mjs` — renders the share banner. Its pictures come from `scripts/og-art/` (one per app, cut by `og-art.py`): as visual as possible, the name is the only added text.
 - `wrangler.jsonc` — Cloudflare Worker `apps`, serves `./site` as static assets.
 - `README.md` (also pushed to GitHub), `postman-workspace-readme.md`.
 

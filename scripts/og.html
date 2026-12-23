@@ -19,7 +19,7 @@
     background-image: linear-gradient(#fff 1px, transparent 1px), linear-gradient(90deg, #fff 1px, transparent 1px);
     background-size: 40px 40px; }
 
-  .left { position: absolute; left: 64px; top: 0; bottom: 0; width: 364px; display: flex; flex-direction: column; justify-content: center; }
+  .left { position: absolute; left: 52px; top: 0; bottom: 0; width: 360px; display: flex; flex-direction: column; justify-content: center; }
   .logo { width: 64px; height: 64px; }
   .eyebrow { font: 600 18px "IBM Plex Mono", monospace; letter-spacing: .14em; color: #c9c5d2; margin-top: 30px; }
   h1 { font-size: 78px; line-height: 1; letter-spacing: -.03em; font-weight: 700; margin-top: 14px; }
@@ -27,14 +27,15 @@
   .stats { display: flex; gap: 10px; margin-top: 28px; flex-wrap: wrap; }
   .chip { font: 500 15px "IBM Plex Mono", monospace; padding: 6px 12px; border-radius: 99px; color: #e9e7ee;
     background: #111019; border: 1.5px solid rgba(255, 255, 255, .18); } /* neutral, like the portal's controls: only the cards are rainbow */
-  .url { position: absolute; left: 64px; bottom: 44px; font: 400 21px "IBM Plex Mono", monospace; color: #9a96a6; }
+  .url { position: absolute; left: 52px; bottom: 44px; font: 400 21px "IBM Plex Mono", monospace; color: #9a96a6; }
 
-  .grid { position: absolute; right: 44px; top: 50%; transform: translateY(-50%); display: grid; grid-template-columns: repeat(4, 164px); grid-auto-rows: 86px; gap: 12px; }
-  .card.big { grid-column: span 2; grid-row: span 2; }
+  .grid { position: absolute; right: 36px; top: 50%; transform: translateY(-50%); display: grid; grid-template-columns: repeat(3, 232px); grid-auto-rows: 138px; gap: 12px; }
   .card { position: relative; border-radius: 12px; padding: 2px;
     background: conic-gradient(from calc(var(--i) * 40deg), var(--rainbow));
     box-shadow: 0 10px 30px rgba(0, 0, 0, .45); } /* rainbow outline only, no glow */
   .card img { display: block; width: 100%; height: 100%; object-fit: cover; border-radius: 10px; }
+  /* the pictures (og-art.py) show the app itself; the name is the only text */
+  .card b { position: absolute; left: 8px; bottom: 8px; font: 600 13px "IBM Plex Sans", sans-serif; color: #fff; background: rgba(7, 7, 12, .82); padding: 3px 9px; border-radius: 6px; }
   .card.new::after { content: "NEW"; position: absolute; right: 8px; top: 8px; font: 700 11px "IBM Plex Mono", monospace; letter-spacing: .08em;
     color: #07070c; background: #ffd23d; padding: 2px 6px; border-radius: 5px; }
 </style></head>
@@ -53,17 +54,17 @@
   <div class="url">apps.julietous.workers.dev</div>
 
   <div class="grid">
-    <div class="card big" style="--i:0"><img src="../site/img/portfolio.jpg" alt=""></div>
-    <div class="card big new" style="--i:10"><img src="../site/img/job-scanner.jpg" alt=""></div>
-    <div class="card big" style="--i:9"><img src="../site/img/goingrate-mechanics.jpg" alt=""></div>
-    <div class="card big new" style="--i:4"><img src="../site/img/pruneybird.jpg" alt=""></div>
-    <div class="card" style="--i:8"><img src="../site/img/riddlestorm.jpg" alt=""></div>
-    <div class="card" style="--i:1"><img src="../site/img/applytrack-mechanics.jpg" alt=""></div>
-    <div class="card" style="--i:2"><img src="../site/img/presence-audit.png" alt=""></div>
-    <div class="card" style="--i:3"><img src="../site/img/webcave.jpg" alt=""></div>
-    <div class="card" style="--i:4"><img src="../site/img/schatkaart.png" alt=""></div>
-    <div class="card" style="--i:5"><img src="../site/img/liefvosje.jpg" alt=""></div>
-    <div class="card" style="--i:6"><img src="../site/img/maskountability.png" alt=""></div>
-    <div class="card" style="--i:7"><img src="../site/img/uptime-city.jpg" alt=""></div>
+    <div class="card" style="--i:0"><img src="og-art/portfolio.jpg" alt=""><b>Portfolio</b></div>
+    <div class="card new" style="--i:1"><img src="og-art/pruneybird.jpg" alt=""><b>Pruneybird</b></div>
+    <div class="card" style="--i:2"><img src="og-art/uptime-city.jpg" alt=""><b>Uptime City</b></div>
+    <div class="card" style="--i:3"><img src="og-art/webcave.jpg" alt=""><b>Webcave</b></div>
+    <div class="card" style="--i:4"><img src="og-art/goingrate.jpg" alt=""><b>Going Rate</b></div>
+    <div class="card" style="--i:5"><img src="og-art/liefvosje.jpg" alt=""><b>Liefvosje</b></div>
+    <div class="card" style="--i:6"><img src="og-art/schatkaart.jpg" alt=""><b>Schatkaart</b></div>
+    <div class="card" style="--i:7"><img src="og-art/riddlestorm.jpg" alt=""><b>Riddlestorm</b></div>
+    <div class="card new" style="--i:8"><img src="og-art/job-scanner.jpg" alt=""><b>Job scanner</b></div>
+    <div class="card" style="--i:9"><img src="og-art/presence-audit.jpg" alt=""><b>Presence audit</b></div>
+    <div class="card" style="--i:10"><img src="og-art/applytrack.jpg" alt=""><b>ApplyTrack</b></div>
+    <div class="card" style="--i:11"><img src="og-art/maskountability.jpg" alt=""><b>Maskountability</b></div>
   </div>
 </body></html>

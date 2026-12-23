@@ -27,6 +27,7 @@ site/index.html    Page shell
 site/app.js        Rendering, search, filters, paging, pop-up and animations
 site/style.css     Styles
 scripts/og.mjs     Renders the share banner
+scripts/og-art.py  Cuts the picture of each app for the share banner (saved in scripts/og-art/): the app itself, with as little text as possible
 ```
 
 ## Why it is built this way
