@@ -350,8 +350,8 @@
       "color": "#3fa34d",
       "image": "img/uptime-city.jpg?v=20261222b",
       "slides": [
-        "img/uptime-city-2.jpg?v=20261222b",
-        "img/uptime-city-3.jpg?v=20261222b"
+        "img/uptime-city-2.jpg?v=20261223",
+        "img/uptime-city-3.jpg?v=20261223"
       ],
       "category": "game",
       "tags": [
@@ -372,24 +372,24 @@
           "nl": "Amish"
         }
       ],
-      "version": "v19",
-      "updated": "2026-12-22",
+      "version": "v20",
+      "updated": "2026-12-23",
       "summary": {
         "en": "A cosy board-game-style city builder, set in Antwerp, Brussels, Ghent, Nahr al-Tamr and the Amish valley of Friedensdaal.",
         "nl": "Een gezellige stadsbouwer op bordspelbasis, gezet in Antwerpen, Brussel, Gent, Nahr al-Tamr en het Amish-dal Friedensdaal."
       },
       "details": {
-        "en": "New in v19: 54 everyday places (burger bars, restaurants, delis, gyms, a cinema, a school, a football pitch and more) appear in new cities, every building is remodelled with brick, stone, timber and roof patterns, windows light up after dark, and ferries take turns at the pier. Since v18: zoom buttons that stay out of the way and all six numbers in view on a laptop. 93 Playwright tests.",
-        "nl": "Nieuw in v19: 54 alledaagse plekken (burgertenten, restaurants, delicatessenzaken, fitnesszaken, een cinema, een school, een voetbalveld en meer) staan in nieuwe steden, elk gebouw is opnieuw gemodelleerd met baksteen-, natuursteen-, hout- en dakpatronen, ramen lichten op als het donker is, en veerboten wachten op hun beurt aan de steiger. Sinds v18: zoomknoppen die niet in de weg zitten en alle zes de cijfers in beeld op een laptop. 93 Playwright-tests."
+        "en": "New in v20: birds, a hot-air balloon, ducks, stars and fireflies, cars that brake and indicate, new buildings that spring up, a quiet city sound with a mute button (M), and much smoother zooming. Since v19: 54 everyday places (burger bars, restaurants, delis, gyms, a cinema, a school, a football pitch and more) appear in new cities, and windows light up after dark. 102 Playwright tests.",
+        "nl": "Nieuw in v20: vogels, een luchtballon, eendjes, sterren en vuurvliegjes, auto's die remmen en richting aangeven, nieuwe gebouwen die opveren, een zacht stadsgeluid met een dempknop (M), en veel vlotter zoomen. Sinds v19: 54 alledaagse plekken (burgertenten, restaurants, delicatessenzaken, fitnesszaken, een cinema, een school, een voetbalveld en meer) staan in nieuwe steden, en ramen lichten op als het donker is. 102 Playwright-tests."
       },
       "tests": {
-        "en": "93 Playwright tests",
-        "nl": "93 Playwright-tests"
+        "en": "102 Playwright tests",
+        "nl": "102 Playwright-tests"
       },
       "repo": "https://github.com/JulieUlie/uptime-city",
       "whatsNew": {
-        "en": "A city worth zooming in on: new cities have restaurants, delis, gyms, a cinema and dozens of other places, and every building is redrawn in much finer detail.",
-        "nl": "Een stad om op in te zoomen: nieuwe steden hebben restaurants, delicatessenzaken, fitnesszaken, een cinema en tientallen andere plekken, en elk gebouw is veel fijner opnieuw getekend."
+        "en": "A city that moves and sounds: birds, a hot-air balloon, stars and fireflies, a quiet city sound that comes closer as you zoom in (M mutes it), and much smoother zooming.",
+        "nl": "Een stad die beweegt en klinkt: vogels, een luchtballon, sterren en vuurvliegjes, een zacht stadsgeluid dat dichterbij komt als je inzoomt (M dempt het), en veel vlotter zoomen."
       }
     },
     {
