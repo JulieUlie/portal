@@ -69,12 +69,12 @@
       "emoji": "🦜",
       "url": "https://pruneybird.julietous.workers.dev/",
       "color": "#3f8f3a",
-      "image": "img/pruneybird.webp?v=20261222",
+      "image": "img/pruneybird.webp?v=20261223",
       "category": "game",
       "tags": [
         {
-          "en": "virtual pet",
-          "nl": "virtueel huisdier"
+          "en": "rhythm game",
+          "nl": "ritmespel"
         },
         {
           "en": "parrot",
@@ -86,21 +86,21 @@
           "nl": "gezellig"
         }
       ],
-      "version": "v1",
-      "updated": "2026-12-22",
+      "version": "v2",
+      "updated": "2026-12-23",
       "new": true,
       "summary": {
-        "en": "Look after Piko, a green-cheeked conure, and find the comfiest spots in the living room for preening.",
-        "nl": "Zorg voor Piko, een groenwangparkiet, en zoek de gezelligste plekjes in de woonkamer om te poetsen."
+        "en": "Hatch a baby conure, name her, and preen along to her rhythm while she grows up.",
+        "nl": "Laat een parkietje uit het ei komen, geef haar een naam en poets mee op haar ritme terwijl ze opgroeit."
       },
       "details": {
-        "en": "A tamagotchi-style pet game. Fly Piko between 8 perches, from the sunny play stand to your shoulder. Each spot scores light, warmth, calm, being near you and safety, and the sky, lamp, TV and ceiling fan change those scores. Preens are rated 1 to 5 feathers. Feed, play, mist, nap and give head scritches for pin feathers. The bird is painted in code as layered SVG with feather detail.",
-        "nl": "Een huisdierspel in tamagotchi-stijl. Laat Piko vliegen tussen 8 zitplekken, van het zonnige speelrek tot je schouder. Elke plek scoort licht, warmte, rust, nabijheid en veiligheid, en de lucht, lamp, tv en plafondventilator veranderen die scores. Poetsbeurten krijgen 1 tot 5 veren. Voeren, spelen, besproeien, dutten en kriebelen voor de pennenveren. De vogel is in code geschilderd als gelaagde SVG met veerdetail."
+        "en": "A cosy rhythm game you play with one button. Tap the egg until it hatches, name the green-cheeked conure inside, and follow the golden light to the cosy spot. Preen in time with the closing rings to collect feathers. She grows from hatchling to fledgling to grown-up in 8 levels, and each level opens a new perch with its own rhythm and more notes of her song. Nothing runs down while you are away. The bird is painted in code as layered SVG, and her croaks, chirps and beak grinding are generated live.",
+        "nl": "Een gezellig ritmespel dat je met één knop speelt. Tik op het ei tot het uitkomt, geef de groenwangparkiet een naam en volg het gouden licht naar het gezelligste plekje. Poets op de maat van de ringen om veren te verzamelen. In 8 levels groeit ze van kuiken naar jonge vogel naar volwassen, en elk level opent een nieuwe zitplek met een eigen ritme en meer noten van haar liedje. Er loopt niets terug terwijl je weg bent. De vogel is in code geschilderd als gelaagde SVG, en haar gekras, getjilp en snavelknarsen worden live gemaakt."
       },
       "repo": "https://github.com/JulieUlie/pruneybird",
       "whatsNew": {
-        "en": "The living room is repainted in calmer colours, so Piko stands out. Also new: a details popup, droppings to clean up, and a song when fun reaches 100%.",
-        "nl": "De woonkamer is opnieuw geschilderd in rustigere kleuren, zodat Piko eruit springt. Ook nieuw: een pop-up met details, uitwerpselen om op te ruimen en een liedje als het plezier 100% is."
+        "en": "A completely new game: she hatches from an egg, you name her, and you preen to the beat with one button.",
+        "nl": "Een compleet nieuw spel: ze komt uit een ei, jij geeft haar een naam en je poetst op de maat met één knop."
       }
     },
     {
