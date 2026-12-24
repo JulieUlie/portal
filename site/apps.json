@@ -308,8 +308,8 @@
       "color": "#7b5cd6",
       "image": "img/webcave.webp?v=20261223",
       "slides": [
-        "img/webcave-2.webp?v=20261223",
-        "img/webcave-3.webp?v=20261223"
+        "img/webcave-2.webp?v=20261224",
+        "img/webcave-3.webp?v=20261224"
       ],
       "category": "game",
       "tags": [
@@ -326,24 +326,24 @@
           "nl": "gratis"
         }
       ],
-      "version": "v15",
-      "updated": "2026-12-23",
+      "version": "v16",
+      "updated": "2026-12-24",
       "summary": {
         "en": "A shared dark cave where your pets hop, float and grow.",
         "nl": "Een gedeelde donkere grot waar je huisdieren rondhuppelen, zweven en groeien."
       },
       "details": {
-        "en": "Free to play, together with others in the same cave: 22 rarities plus 4 seasonal ones, an all-time Rarest pets board and 33 achievements. New in v14: better keyboard use, a cave that fits wide screens, a tidier egg shop and calmer reduced motion. Covered by 68 Playwright tests.",
-        "nl": "Gratis te spelen, samen met anderen in dezelfde grot: 22 zeldzaamheden plus 4 seizoensgebonden, een bord met de zeldzaamste huisdieren aller tijden en 33 prestaties. Nieuw in v14: beter bruikbaar met het toetsenbord, een grot die op brede schermen past, een overzichtelijkere eierwinkel en rustigere beweging bij beperkte animaties. Gedekt door 68 Playwright-tests."
+        "en": "Free to play, together with others in the same cave: 22 rarities plus 4 seasonal ones, an all-time Rarest pets board and 33 achievements. Drag one pet onto another to merge them, with a finger or a mouse. Pets stay with their own owner, and the cave zooms out as more players join. Covered by 88 Playwright tests, with merging checked on 19 screens.",
+        "nl": "Gratis te spelen, samen met anderen in dezelfde grot: 22 zeldzaamheden plus 4 seizoensgebonden, een bord met de zeldzaamste huisdieren aller tijden en 33 prestaties. Sleep het ene huisdier op het andere om ze samen te voegen, met je vinger of de muis. Huisdieren blijven bij hun eigen baasje, en de grot zoomt uit als er meer spelers bijkomen. Gedekt door 88 Playwright-tests, met samenvoegen getest op 19 schermen."
       },
       "featured": true,
       "tests": {
-        "en": "68 Playwright tests",
-        "nl": "68 Playwright-tests"
+        "en": "88 Playwright tests",
+        "nl": "88 Playwright-tests"
       },
       "whatsNew": {
-        "en": "New pixel art for the animals and eggs, pets that stay with their own owner, and a cave that zooms out as more players join.",
-        "nl": "Nieuwe pixelart voor de dieren en eieren, huisdieren die bij hun eigen baasje blijven, en een grot die uitzoomt als er meer spelers bijkomen."
+        "en": "Merging by dragging works on every screen, also with a finger. The chat and other players no longer get in the way of your pets.",
+        "nl": "Samenvoegen door te slepen werkt op elk scherm, ook met je vinger. De chat en andere spelers zitten je huisdieren niet meer in de weg."
       }
     },
     {
