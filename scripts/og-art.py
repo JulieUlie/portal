@@ -17,7 +17,7 @@ CUTS = {
     'presence-audit': (IMG + 'presence-audit.png', 570, 120, 630),
     'webcave': (ART + 'webcave-art.png', 210, 165, 785),
     'schatkaart': (IMG + 'schatkaart.png', 645, 200, 535),
-    'liefvosje': (ART + 'liefvosje-art.png', 400, 150, 760),
+    'liefvosje': (ART + 'liefvosje-art.png', 300, 106, 890),
     'maskountability': (IMG + 'maskountability.png', 605, 270, 560),
     'uptime-city': (SHOTS + 'uptime-city.png', 330, 180, 720),
 }
