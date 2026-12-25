@@ -532,10 +532,10 @@
       "emoji": "🦊",
       "url": "https://liefvosje.julietous.workers.dev/",
       "color": "#d2642a",
-      "image": "img/liefvosje.webp?v=20261223",
+      "image": "img/liefvosje.webp?v=20261225",
       "slides": [
-        "img/liefvosje-2.webp?v=20261223d",
-        "img/liefvosje-3.webp?v=20261223d"
+        "img/liefvosje-2.webp?v=20261225",
+        "img/liefvosje-3.webp?v=20261225"
       ],
       "category": "art",
       "tags": [
@@ -545,24 +545,24 @@
         },
         "flowfield"
       ],
-      "version": "v8",
-      "updated": "2026-12-23",
+      "version": "v10",
+      "updated": "2026-12-25",
       "summary": {
         "en": "One fox, three times in the snow: pouncing, walking and asleep. Press Alive and it comes loose from the art.",
         "nl": "Eén vos, drie keer in de sneeuw: springend, wandelend en slapend. Druk op Alive en hij komt los uit het kunstwerk."
       },
       "details": {
-        "en": "New in v8: a real jaw for sneezes and yawns, a tail that swings and curls in 3D, a sound for every paw that lands, and one hunt in three ends with a catch. The loose fox turns smoothly in 3D, has sixteen things to do at random, comes alive in a shower of glitter and makes 32 sounds, with a mute button. It hunts where you click. 35 Playwright tests.",
-        "nl": "Nieuw in v8: een echte kaak om te niezen en te geeuwen, een staart die in 3D zwaait en krult, een geluidje bij elke poot die neerkomt, en één op de drie jachten levert een vangst op. De losse vos draait vloeiend in 3D, doet willekeurig zestien verschillende dingen, komt tot leven in een regen van glitter en maakt 32 geluidjes, met een dempknop. Hij jaagt waar je klikt. 35 Playwright-tests."
+        "en": "New in v10: a thick winter coat that falls in locks, broader ears, amber eyes with real eyelids, furry paws and a softer sleeping face. The loose fox turns smoothly in 3D, moves in layers from nose to tail, has sixteen things to do at random, comes alive in a shower of glitter and makes 32 sounds, with a mute button. It hunts where you click and catches its prey about as often as a real fox. 36 Playwright tests.",
+        "nl": "Nieuw in v10: een dikke wintervacht die in lokken valt, bredere oren, amberkleurige ogen met echte oogleden, harige poten en een zachter slapend gezicht. De losse vos draait vloeiend in 3D, beweegt in lagen van neus tot staart, doet willekeurig zestien verschillende dingen, komt tot leven in een regen van glitter en maakt 32 geluidjes, met een dempknop. Hij jaagt waar je klikt en vangt zijn prooi ongeveer even vaak als een echte vos. 36 Playwright-tests."
       },
       "tests": {
-        "en": "35 Playwright tests",
-        "nl": "35 Playwright-tests"
+        "en": "36 Playwright tests",
+        "nl": "36 Playwright-tests"
       },
       "repo": "https://github.com/JulieUlie/liefvosje",
       "whatsNew": {
-        "en": "The fox catches its prey one time in three, curls its tail in 3D, sneezes with a real jaw and is heard at every step.",
-        "nl": "De vos vangt zijn prooi één keer op de drie, krult zijn staart in 3D, niest met een echte kaak en is bij elke stap te horen."
+        "en": "A thick winter coat, broader ears, amber eyes with real eyelids, furry paws and a softer sleeping face.",
+        "nl": "Een dikke wintervacht, bredere oren, amberkleurige ogen met echte oogleden, harige poten en een zachter slapend gezicht."
       }
     }
   ]
