@@ -376,24 +376,24 @@
           "nl": "Amish"
         }
       ],
-      "version": "v20",
-      "updated": "2026-12-23",
+      "version": "v21",
+      "updated": "2026-12-25",
       "summary": {
         "en": "A cosy board-game-style city builder, set in Antwerp, Brussels, Ghent, Nahr al-Tamr and the Amish valley of Friedensdaal.",
         "nl": "Een gezellige stadsbouwer op bordspelbasis, gezet in Antwerpen, Brussel, Gent, Nahr al-Tamr en het Amish-dal Friedensdaal."
       },
       "details": {
-        "en": "New in v20: birds, a hot-air balloon, ducks, stars and fireflies, cars that brake and indicate, new buildings that spring up, a quiet city sound with a mute button (M), and much smoother zooming. Since v19: 54 everyday places (burger bars, restaurants, delis, gyms, a cinema, a school, a football pitch and more) appear in new cities, and windows light up after dark. 102 Playwright tests.",
-        "nl": "Nieuw in v20: vogels, een luchtballon, eendjes, sterren en vuurvliegjes, auto's die remmen en richting aangeven, nieuwe gebouwen die opveren, een zacht stadsgeluid met een dempknop (M), en veel vlotter zoomen. Sinds v19: 54 alledaagse plekken (burgertenten, restaurants, delicatessenzaken, fitnesszaken, een cinema, een school, een voetbalveld en meer) staan in nieuwe steden, en ramen lichten op als het donker is. 102 Playwright-tests."
+        "en": "New in v21: an uptime score for your city, a status page that shows what is down and takes you there, 30 days of history for six services, a bonus for good days and 16 city goals with rewards. Since v20: birds, a hot-air balloon, stars and fireflies, a quiet city sound with a mute button (M) and smoother zooming. Since v19: 54 everyday places, from burger bars to a football pitch. 119 Playwright tests.",
+        "nl": "Nieuw in v21: een uptimescore voor je stad, een statuspagina die toont wat er plat ligt en je ernaartoe brengt, 30 dagen geschiedenis voor zes diensten, een bonus voor goede dagen en 16 stadsdoelen met beloning. Sinds v20: vogels, een luchtballon, sterren en vuurvliegjes, een zacht stadsgeluid met een dempknop (M) en vlotter zoomen. Sinds v19: 54 alledaagse plekken, van burgertenten tot een voetbalveld. 119 Playwright-tests."
       },
       "tests": {
-        "en": "102 Playwright tests",
-        "nl": "102 Playwright-tests"
+        "en": "119 Playwright tests",
+        "nl": "119 Playwright-tests"
       },
       "repo": "https://github.com/JulieUlie/uptime-city",
       "whatsNew": {
-        "en": "A city that moves and sounds: birds, a hot-air balloon, stars and fireflies, a quiet city sound that comes closer as you zoom in (M mutes it), and much smoother zooming.",
-        "nl": "Een stad die beweegt en klinkt: vogels, een luchtballon, sterren en vuurvliegjes, een zacht stadsgeluid dat dichterbij komt als je inzoomt (M dempt het), en veel vlotter zoomen."
+        "en": "Keep your city running: an uptime score, a status page that takes you straight to the problem, and 16 city goals with rewards.",
+        "nl": "Hou je stad draaiende: een uptimescore, een statuspagina die je meteen naar het probleem brengt, en 16 stadsdoelen met beloning."
       }
     },
     {
