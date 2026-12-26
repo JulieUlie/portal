@@ -87,11 +87,11 @@
         }
       ],
       "tests": {
-        "en": "41 Playwright tests",
-        "nl": "41 Playwright-tests"
+        "en": "42 Playwright tests",
+        "nl": "42 Playwright-tests"
       },
-      "version": "v2",
-      "updated": "2026-12-23",
+      "version": "v3",
+      "updated": "2026-12-26",
       "new": true,
       "summary": {
         "en": "Hatch a baby conure, name her, and preen along to her rhythm while she grows up.",
@@ -103,8 +103,8 @@
       },
       "repo": "https://github.com/JulieUlie/pruneybird",
       "whatsNew": {
-        "en": "A completely new game: she hatches from an egg, you name her, and you preen to the beat with one button.",
-        "nl": "Een compleet nieuw spel: ze komt uit een ei, jij geeft haar een naam en je poetst op de maat met één knop."
+        "en": "Drag her portrait to see her from every side, feather by feather.",
+        "nl": "Sleep over haar portret om haar van alle kanten te zien, veer voor veer."
       }
     },
     {
@@ -237,25 +237,25 @@
           "nl": "talen"
         }
       ],
-      "version": "v6",
-      "updated": "2026-12-23",
+      "version": "v7",
+      "updated": "2026-12-26",
       "new": true,
       "summary": {
         "en": "A storm of riddles and sayings from 63 cultures. See which words matter most, solve your way to the eye, or write your own riddle.",
         "nl": "Een storm van raadsels en gezegdes uit 63 culturen. Ontdek welke woorden het zwaarst wegen, los je een weg naar het oog of schrijf zelf een raadsel."
       },
       "details": {
-        "en": "124 riddles and 221 sayings, from Sumerian tablets and the Exeter Book to Swahili, Māori and Korean proverbs, swirl around the screen. Lightning strikes heavy words and lights up every text that uses them. Five lenses show weight, fronts, bridges, tensions and origins; filters and sliders change the ranking of 80 words. The observatory links any two words with a text as proof for each step and compares regions. The trial is a game of 15 riddles in five rings with a daily storm, and in the forge you write the riddle nobody has written yet. Covered by 92 Playwright tests.",
-        "nl": "124 raadsels en 221 gezegdes, van Sumerische kleitabletten en het Exeter Book tot Swahili, Maori en Koreaanse spreekwoorden, wervelen over het scherm. Bliksem slaat in op zware woorden en verlicht elke tekst die ze gebruikt. Vijf lenzen tonen gewicht, fronten, bruggen, spanningen en herkomst; filters en schuifregelaars veranderen de rangschikking van 80 woorden. Het observatorium verbindt twee woorden met een tekst als bewijs voor elke stap en vergelijkt regio's. De proef is een spel van 15 raadsels in vijf ringen met een dagelijkse storm, en in de smidse schrijf je het raadsel dat nog niemand schreef. Gedekt door 92 Playwright-tests."
+        "en": "124 riddles and 221 sayings, from Sumerian tablets and the Exeter Book to Swahili, Māori and Korean proverbs, swirl around the screen. Lightning strikes heavy words and lights up every text that uses them. Five lenses show weight, fronts, bridges, tensions and origins; filters and sliders change the ranking of 80 words. The observatory links any two words with a text as proof for each step and compares regions. The trial is a game of 15 riddles in five rings with a daily storm, and in the forge you write the riddle nobody has written yet. Covered by 93 Playwright tests.",
+        "nl": "124 raadsels en 221 gezegdes, van Sumerische kleitabletten en het Exeter Book tot Swahili, Maori en Koreaanse spreekwoorden, wervelen over het scherm. Bliksem slaat in op zware woorden en verlicht elke tekst die ze gebruikt. Vijf lenzen tonen gewicht, fronten, bruggen, spanningen en herkomst; filters en schuifregelaars veranderen de rangschikking van 80 woorden. Het observatorium verbindt twee woorden met een tekst als bewijs voor elke stap en vergelijkt regio's. De proef is een spel van 15 raadsels in vijf ringen met een dagelijkse storm, en in de smidse schrijf je het raadsel dat nog niemand schreef. Gedekt door 93 Playwright-tests."
       },
       "tests": {
-        "en": "92 Playwright tests",
-        "nl": "92 Playwright-tests"
+        "en": "93 Playwright tests",
+        "nl": "93 Playwright-tests"
       },
       "repo": "https://github.com/JulieUlie/riddlestorm",
       "whatsNew": {
-        "en": "Five lenses, an observatory, a riddle game and a forge for your own riddles.",
-        "nl": "Vijf lenzen, een observatorium, een raadselspel en een smidse voor je eigen raadsels."
+        "en": "Drag to turn the whole storm, with lit clouds, branched lightning and rain.",
+        "nl": "Sleep om de hele storm rond te draaien, met verlichte wolken, vertakte bliksem en regen."
       }
     },
     {
@@ -326,24 +326,24 @@
           "nl": "gratis"
         }
       ],
-      "version": "v16",
-      "updated": "2026-12-24",
+      "version": "v17",
+      "updated": "2026-12-26",
       "summary": {
         "en": "A shared dark cave where your pets hop, float and grow.",
         "nl": "Een gedeelde donkere grot waar je huisdieren rondhuppelen, zweven en groeien."
       },
       "details": {
-        "en": "Free to play, together with others in the same cave: 22 rarities plus 4 seasonal ones, an all-time Rarest pets board and 33 achievements. Drag one pet onto another to merge them, with a finger or a mouse. Pets stay with their own owner, and the cave zooms out as more players join. Covered by 89 Playwright tests, with merging checked on 19 screens.",
-        "nl": "Gratis te spelen, samen met anderen in dezelfde grot: 22 zeldzaamheden plus 4 seizoensgebonden, een bord met de zeldzaamste huisdieren aller tijden en 33 prestaties. Sleep het ene huisdier op het andere om ze samen te voegen, met je vinger of de muis. Huisdieren blijven bij hun eigen baasje, en de grot zoomt uit als er meer spelers bijkomen. Gedekt door 89 Playwright-tests, met samenvoegen getest op 19 schermen."
+        "en": "Free to play, together with others in the same cave: 22 rarities plus 4 seasonal ones, an all-time Rarest pets board and 33 achievements. Drag one pet onto another to merge them, with a finger or a mouse. Pets stay with their own owner, and the cave zooms out as more players join. Covered by 91 Playwright tests, with merging checked on 19 screens.",
+        "nl": "Gratis te spelen, samen met anderen in dezelfde grot: 22 zeldzaamheden plus 4 seizoensgebonden, een bord met de zeldzaamste huisdieren aller tijden en 33 prestaties. Sleep het ene huisdier op het andere om ze samen te voegen, met je vinger of de muis. Huisdieren blijven bij hun eigen baasje, en de grot zoomt uit als er meer spelers bijkomen. Gedekt door 91 Playwright-tests, met samenvoegen getest op 19 schermen."
       },
       "featured": true,
       "tests": {
-        "en": "89 Playwright tests",
-        "nl": "89 Playwright-tests"
+        "en": "91 Playwright tests",
+        "nl": "91 Playwright-tests"
       },
       "whatsNew": {
-        "en": "Merging by dragging works on every screen, also with a finger. The chat and other players no longer get in the way of your pets.",
-        "nl": "Samenvoegen door te slepen werkt op elk scherm, ook met je vinger. De chat en andere spelers zitten je huisdieren niet meer in de weg."
+        "en": "Turn your pets, Blades and eggs all the way round, and watch eggs burst out of their shell.",
+        "nl": "Draai je huisdieren, Blades en eieren helemaal rond, en zie eieren uit hun schaal barsten."
       }
     },
     {
@@ -376,8 +376,8 @@
           "nl": "Amish"
         }
       ],
-      "version": "v21",
-      "updated": "2026-12-25",
+      "version": "v22",
+      "updated": "2026-12-26",
       "summary": {
         "en": "A cosy board-game-style city builder, set in Antwerp, Brussels, Ghent, Nahr al-Tamr and the Amish valley of Friedensdaal.",
         "nl": "Een gezellige stadsbouwer op bordspelbasis, gezet in Antwerpen, Brussel, Gent, Nahr al-Tamr en het Amish-dal Friedensdaal."
@@ -392,8 +392,8 @@
       },
       "repo": "https://github.com/JulieUlie/uptime-city",
       "whatsNew": {
-        "en": "Keep your city running: an uptime score, a status page that takes you straight to the problem, and 16 city goals with rewards.",
-        "nl": "Hou je stad draaiende: een uptimescore, een statuspagina die je meteen naar het probleem brengt, en 16 stadsdoelen met beloning."
+        "en": "Drones in 3D, new smoke, fire and storms, and more depth in every wall and window.",
+        "nl": "Drones in 3D, nieuwe rook, vuur en stormen, en meer diepte in elke muur en elk raam."
       }
     },
     {
