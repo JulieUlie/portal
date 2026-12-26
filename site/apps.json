@@ -166,8 +166,8 @@
       "color": "#1f4fd1",
       "image": "img/goingrate-mechanics.webp?v=20261216",
       "slides": [
-        "img/goingrate-2.webp?v=20261226",
-        "img/goingrate-3.webp?v=20261226"
+        "img/goingrate-2.webp?v=20261226b",
+        "img/goingrate-3.webp?v=20261226b"
       ],
       "category": "tool",
       "tags": [
@@ -186,7 +186,7 @@
         },
         "Postman"
       ],
-      "version": "v23",
+      "version": "v24",
       "updated": "2026-12-26",
       "new": true,
       "summary": {
@@ -194,17 +194,17 @@
         "nl": "De marktprijs naast echte Vlaamse vastgoedaanbiedingen uit 7 publieke bronnen, op een live kaart en op Immoweb. Geen beleggingsadvies."
       },
       "details": {
-        "en": "Going Rate puts the going rate next to real Flemish property listings: what similar homes recently sold for nearby, from Statbel notarial sale prices, adjusted for size, EPC label, age and plot, with risk flags and the total cost to buy, now including the full mortgage deed, the own money you need at signing, the monthly repayment at the live Belgian mortgage rate, home and debt balance insurance, property tax, the EPC renovation the law requires and the yearly energy bill, scaled to the home. The map combines 7 public-sector sources: Finimmoweb, Vastgoedtransacties, Regie der Gebouwen, AG Vespa, sogent, IGEAN and Woonhaven Antwerpen, refreshed every morning. A browser extension for Chrome and Edge adds a Going Rate panel to Immoweb listings and a badge to every search result, with an on/off switch in the toolbar and a private watchlist that tracks price changes. On Spanish listings (Idealista, Fotocasa, Zimmo International, in any site language) it shows the price per m², the watchlist and the price trend of the region from INE’s house price index, loaded live. On Italian listings (Idealista.it, Immobiliare.it) it does the same with ISTAT’s house price trend per area and for Rome, Milan and Turin. Social and affordable-housing sales are never scored as deals. Covers Antwerpen, Limburg, Oost-Vlaanderen and Vlaams-Brabant. Not investment advice.",
-        "nl": "Going Rate zet de marktprijs naast echte Vlaamse vastgoedaanbiedingen: wat vergelijkbare woningen in de buurt recent opbrachten, uit de notariële verkoopprijzen van Statbel, aangepast voor oppervlakte, EPC-label, ouderdom en perceel, met risicovlaggen en de totale aankoopkost. De kaart combineert 7 publieke bronnen: Finimmoweb, Vastgoedtransacties, Regie der Gebouwen, AG Vespa, sogent, IGEAN en Woonhaven Antwerpen, elke ochtend ververst. Een browserextensie voor Chrome en Edge voegt een Going Rate-paneel toe aan Immoweb-aanbiedingen en een badge aan elk zoekresultaat, met een aan/uit-schakelaar in de werkbalk en een eigen volglijst die prijswijzigingen bijhoudt. Op Spaanse aanbiedingen (Idealista, Fotocasa, Zimmo International, in elke taal van de site) toont ze de prijs per m², de volglijst en de prijstrend van de regio uit de woningprijsindex van INE, live geladen. Op Italiaanse aanbiedingen (Idealista.it, Immobiliare.it) doet ze hetzelfde met de woningprijstrend van ISTAT per landsdeel en voor Rome, Milaan en Turijn. Sociale en betaalbare woningen worden nooit als koopje gescoord. Dekt Antwerpen, Limburg, Oost-Vlaanderen en Vlaams-Brabant. Geen beleggingsadvies."
+        "en": "Going Rate puts the going rate next to real Flemish property listings: what similar homes recently sold for nearby, from Statbel notarial sale prices, adjusted for size, EPC label, age and plot, with risk flags and the total cost to buy, now including the full mortgage deed, the own money you need at signing, the monthly repayment at the live Belgian mortgage rate, home and debt balance insurance, property tax, the EPC renovation the law requires and the yearly energy bill, scaled to the home. The map combines 7 public-sector sources: Finimmoweb, Vastgoedtransacties, Regie der Gebouwen, AG Vespa, sogent, IGEAN and Woonhaven Antwerpen, refreshed every morning. A browser extension for Chrome and Edge adds a Going Rate panel to Immoweb listings and a badge to every search result, with an on/off switch in the toolbar and a private watchlist that tracks price changes. On Spanish listings (Idealista, Fotocasa, Zimmo International, in any site language) it shows the price per m², the watchlist and the price trend of the region from INE’s house price index, loaded live. On Italian listings (Idealista.it, Immobiliare.it) it does the same with ISTAT’s house price trend per area and for Rome, Milan and Turin. On listing sites in 16 more euro countries it shows the national price and rent trend, or the official local prices in France and Portugal, and the main letting rule. Social and affordable-housing sales are never scored as deals. Covers Antwerpen, Limburg, Oost-Vlaanderen and Vlaams-Brabant. Not investment advice.",
+        "nl": "Going Rate zet de marktprijs naast echte Vlaamse vastgoedaanbiedingen: wat vergelijkbare woningen in de buurt recent opbrachten, uit de notariële verkoopprijzen van Statbel, aangepast voor oppervlakte, EPC-label, ouderdom en perceel, met risicovlaggen en de totale aankoopkost. De kaart combineert 7 publieke bronnen: Finimmoweb, Vastgoedtransacties, Regie der Gebouwen, AG Vespa, sogent, IGEAN en Woonhaven Antwerpen, elke ochtend ververst. Een browserextensie voor Chrome en Edge voegt een Going Rate-paneel toe aan Immoweb-aanbiedingen en een badge aan elk zoekresultaat, met een aan/uit-schakelaar in de werkbalk en een eigen volglijst die prijswijzigingen bijhoudt. Op Spaanse aanbiedingen (Idealista, Fotocasa, Zimmo International, in elke taal van de site) toont ze de prijs per m², de volglijst en de prijstrend van de regio uit de woningprijsindex van INE, live geladen. Op Italiaanse aanbiedingen (Idealista.it, Immobiliare.it) doet ze hetzelfde met de woningprijstrend van ISTAT per landsdeel en voor Rome, Milaan en Turijn. Op vastgoedsites in 16 andere eurolanden toont ze de nationale prijs- en huurtrend, of de officiële lokale prijzen in Frankrijk en Portugal, en de belangrijkste verhuurregel. Sociale en betaalbare woningen worden nooit als koopje gescoord. Dekt Antwerpen, Limburg, Oost-Vlaanderen en Vlaams-Brabant. Geen beleggingsadvies."
       },
       "tests": {
-        "en": "250 Playwright · 184 Postman · 188 pytest tests",
-        "nl": "250 Playwright- · 184 Postman- · 188 pytest-tests"
+        "en": "261 Playwright · 184 Postman · 188 pytest tests",
+        "nl": "261 Playwright- · 184 Postman- · 188 pytest-tests"
       },
       "repo": "https://github.com/JulieUlie/goingrate",
       "whatsNew": {
-        "en": "The extension now works on ten more property sites in nine more euro countries: France, Portugal, the Netherlands, Luxembourg, Ireland, Germany, Austria, Greece and Bulgaria. A new section shows what letting the home could bring in, with official local prices and rents for France and Portugal. Extension 1.15.1 corrects the letting rules for Spain, Italy, France, Luxembourg and Belgium.",
-        "nl": "De extensie werkt nu op tien extra vastgoedsites in negen extra eurolanden: Frankrijk, Portugal, Nederland, Luxemburg, Ierland, Duitsland, Oostenrijk, Griekenland en Bulgarije. Een nieuw deel toont wat verhuren kan opbrengen, met officiële lokale prijzen en huren voor Frankrijk en Portugal. Extensie 1.15.1 verbetert de verhuurregels voor Spanje, Italië, Frankrijk, Luxemburg en België."
+        "en": "The extension now works in 18 countries besides Belgium. New are Croatia, Slovakia, Finland, Estonia, Latvia, Cyprus and Malta, and Kyero for Spain, Portugal, France and Italy. The extension, the guide and the map are now also in German.",
+        "nl": "De extensie werkt nu in 18 landen buiten België. Nieuw zijn Kroatië, Slowakije, Finland, Estland, Letland, Cyprus en Malta, en Kyero voor Spanje, Portugal, Frankrijk en Italië. De extensie, de uitleg en de kaart zijn nu ook in het Duits."
       }
     },
     {
