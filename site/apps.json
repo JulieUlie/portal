@@ -166,8 +166,8 @@
       "color": "#1f4fd1",
       "image": "img/goingrate-mechanics.webp?v=20261216",
       "slides": [
-        "img/goingrate-2.webp?v=20261223",
-        "img/goingrate-3.webp?v=20261223"
+        "img/goingrate-2.webp?v=20261226",
+        "img/goingrate-3.webp?v=20261226"
       ],
       "category": "tool",
       "tags": [
@@ -187,7 +187,7 @@
         "Postman"
       ],
       "version": "v23",
-      "updated": "2026-12-25",
+      "updated": "2026-12-26",
       "new": true,
       "summary": {
         "en": "The going rate next to real Flemish property listings from 7 public sources, on a live map and on Immoweb. Not investment advice.",
@@ -198,13 +198,13 @@
         "nl": "Going Rate zet de marktprijs naast echte Vlaamse vastgoedaanbiedingen: wat vergelijkbare woningen in de buurt recent opbrachten, uit de notariële verkoopprijzen van Statbel, aangepast voor oppervlakte, EPC-label, ouderdom en perceel, met risicovlaggen en de totale aankoopkost. De kaart combineert 7 publieke bronnen: Finimmoweb, Vastgoedtransacties, Regie der Gebouwen, AG Vespa, sogent, IGEAN en Woonhaven Antwerpen, elke ochtend ververst. Een browserextensie voor Chrome en Edge voegt een Going Rate-paneel toe aan Immoweb-aanbiedingen en een badge aan elk zoekresultaat, met een aan/uit-schakelaar in de werkbalk en een eigen volglijst die prijswijzigingen bijhoudt. Op Spaanse aanbiedingen (Idealista, Fotocasa, Zimmo International, in elke taal van de site) toont ze de prijs per m², de volglijst en de prijstrend van de regio uit de woningprijsindex van INE, live geladen. Op Italiaanse aanbiedingen (Idealista.it, Immobiliare.it) doet ze hetzelfde met de woningprijstrend van ISTAT per landsdeel en voor Rome, Milaan en Turijn. Sociale en betaalbare woningen worden nooit als koopje gescoord. Dekt Antwerpen, Limburg, Oost-Vlaanderen en Vlaams-Brabant. Geen beleggingsadvies."
       },
       "tests": {
-        "en": "249 Playwright · 184 Postman · 188 pytest tests",
-        "nl": "249 Playwright- · 184 Postman- · 188 pytest-tests"
+        "en": "250 Playwright · 184 Postman · 188 pytest tests",
+        "nl": "250 Playwright- · 184 Postman- · 188 pytest-tests"
       },
       "repo": "https://github.com/JulieUlie/goingrate",
       "whatsNew": {
-        "en": "The extension now works on ten more property sites in nine more euro countries: France, Portugal, the Netherlands, Luxembourg, Ireland, Germany, Austria, Greece and Bulgaria. A new section shows what letting the home could bring in, with official local prices and rents for France and Portugal. Extension 1.15.0.",
-        "nl": "De extensie werkt nu op tien extra vastgoedsites in negen extra eurolanden: Frankrijk, Portugal, Nederland, Luxemburg, Ierland, Duitsland, Oostenrijk, Griekenland en Bulgarije. Een nieuw deel toont wat verhuren kan opbrengen, met officiële lokale prijzen en huren voor Frankrijk en Portugal. Extensie 1.15.0."
+        "en": "The extension now works on ten more property sites in nine more euro countries: France, Portugal, the Netherlands, Luxembourg, Ireland, Germany, Austria, Greece and Bulgaria. A new section shows what letting the home could bring in, with official local prices and rents for France and Portugal. Extension 1.15.1 corrects the letting rules for Spain, Italy, France, Luxembourg and Belgium.",
+        "nl": "De extensie werkt nu op tien extra vastgoedsites in negen extra eurolanden: Frankrijk, Portugal, Nederland, Luxemburg, Ierland, Duitsland, Oostenrijk, Griekenland en Bulgarije. Een nieuw deel toont wat verhuren kan opbrengen, met officiële lokale prijzen en huren voor Frankrijk en Portugal. Extensie 1.15.1 verbetert de verhuurregels voor Spanje, Italië, Frankrijk, Luxemburg en België."
       }
     },
     {
