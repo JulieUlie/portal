@@ -4,7 +4,7 @@ Run from the project root: py apps/portal/scripts/og-art.py <folder>   -> apps/p
 node banners/render.mjs webcave-art <folder>/webcave-art.png (and the same for liefvosje-art)"""
 import os, sys
 from PIL import Image
-IMG, SHOTS, ART, OUT = 'apps/portal/site/img/', 'banners/assets/shots/', sys.argv[1].rstrip('/') + '/', 'apps/portal/scripts/og-art/'
+IMG, SHOTS, ART, OUT = 'banners/assets/og-art-src/', 'banners/assets/shots/', sys.argv[1].rstrip('/') + '/', 'apps/portal/scripts/og-art/'
 W, H = 684, 402  # three times the size on the banner
 os.makedirs(OUT, exist_ok=True)
 # app: (picture, left, top, width) of the part to show
