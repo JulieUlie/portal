@@ -64,6 +64,46 @@
       "repo": "https://github.com/JulieUlie/portfolio-website-2026"
     },
     {
+      "slug": "medievalbonk",
+      "name": "MedievalBonk",
+      "emoji": "⚔️",
+      "url": "https://medievalbonk.julietous.workers.dev/",
+      "color": "#4d7f36",
+      "image": "img/medievalbonk.webp?v=20261227",
+      "slides": [
+        "img/medievalbonk-2.webp?v=20261227",
+        "img/medievalbonk-3.webp?v=20261227"
+      ],
+      "category": "game",
+      "tags": [
+        "Roblox",
+        {
+          "en": "horde survival",
+          "nl": "hordes overleven"
+        },
+        {
+          "en": "co-op",
+          "nl": "samen spelen"
+        },
+        "16+"
+      ],
+      "version": "v4",
+      "updated": "2026-12-27",
+      "new": true,
+      "whatsNew": {
+        "en": "Five gear sets per class, each with its own weapon, plus shared rings and boots and a new Mythical rarity",
+        "nl": "Vijf sets per klasse, elk met een eigen wapen, plus gedeelde ringen en laarzen en een nieuwe zeldzaamheid: Mythical"
+      },
+      "summary": {
+        "en": "My medieval horde-survival game on Roblox. Read what is new in every version, then jump in.",
+        "nl": "Mijn middeleeuwse game op Roblox waarin je hordes overleeft. Lees wat er nieuw is in elke versie en speel mee."
+      },
+      "details": {
+        "en": "The page shows every update as a post with pictures, and links to the game on Roblox (ages 16 and up). Eight classes, seven worlds, dungeons, raids and 25 pets.",
+        "nl": "De pagina toont elke update als een bericht met beelden en linkt naar de game op Roblox (vanaf 16 jaar). Acht klassen, zeven werelden, kerkers, raids en 25 huisdieren."
+      }
+    },
+    {
       "slug": "pruneybird",
       "name": "Pruneybird",
       "emoji": "🦜",
