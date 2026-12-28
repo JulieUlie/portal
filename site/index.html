@@ -23,7 +23,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=20261228-2">
+  <link rel="stylesheet" href="style.css?v=20261229-1">
 </head>
 <body>
   <div class="bg" aria-hidden="true"><i></i><i></i><i></i></div>
@@ -33,7 +33,8 @@
   <main class="wrap main">
     <div class="controls">
       <div id="cats" class="cats" role="group" data-i18n-label="category" aria-label="Category"></div>
-      <button type="button" class="iconbtn" id="sort" data-sort="updated" data-i18n-label="sortUpdated" aria-label="Recently updated">
+      <button type="button" class="iconbtn" id="sort" data-sort="refined" data-i18n-label="sortRefined" aria-label="Most refined first">
+        <svg class="ic ic--rank" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 5h12M4 10h8M4 15h4"/></svg>
         <svg class="ic ic--clock" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M10 6v4.2l2.8 1.8"/></svg>
         <svg class="ic ic--az" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 15 6 5l3 10M4 12h4M12 5h5l-5 10h5"/></svg>
       </button>
@@ -91,6 +92,6 @@
     </div>
   </dialog>
 
-  <script src="app.js?v=20261228-2" defer></script>
+  <script src="app.js?v=20261229-1" defer></script>
 </body>
 </html>

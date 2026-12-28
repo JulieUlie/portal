@@ -6,7 +6,7 @@ const names = (page: Page) => page.locator('.card__title button');
 const chip = (page: Page, name: string) => page.getByRole('group', { name: /Category|Categorie/ }).getByRole('button', { name });
 
 test('pinned first, then the most recently updated; sorting by name keeps the pin', async ({ page }) => {
-  await open(page);
+  await open(page, '/?sort=updated');
   await expect(names(page)).toHaveText(['Home', 'Zebra', 'Mango', 'Alpha']);
   await page.locator('#sort').click();
   await expect(names(page)).toHaveText(['Home', 'Alpha', 'Mango', 'Zebra']);

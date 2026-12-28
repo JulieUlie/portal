@@ -16,7 +16,7 @@
       brand: "Web apps", title: "Pick an app",
       lead: "Everything I build and host, in one place. Every app runs right in your browser, nothing to install.",
       controls: "Search and filter", searchLabel: "Search for an app", searchPh: "Search apps",
-      category: "Category", langLabel: "Language", all: "All", sortLabel: "Sort", sortUpdated: "Recently updated", sortName: "Name (A–Z)",
+      category: "Category", langLabel: "Language", all: "All", sortLabel: "Sort", sortRefined: "Most refined first", sortUpdated: "Recently updated", sortName: "Name (A–Z)",
       empty: "No apps found. Try another word or show", emptyAll: "Show all",
       footer: "Built and hosted on Cloudflare", close: "Close",
       pages: "Pages", prev: "Previous page", next: "Next page", pageN: (i) => `Page ${i}`,
@@ -29,7 +29,7 @@
       brand: "Web-apps", title: "Kies een app",
       lead: "Alles wat ik bouw en host, op één plek. Elke app werkt meteen in je browser, zonder installeren.",
       controls: "Zoeken en filteren", searchLabel: "Zoek een app", searchPh: "Zoek apps",
-      category: "Categorie", langLabel: "Taal", all: "Alle", sortLabel: "Sorteren", sortUpdated: "Laatst bijgewerkt", sortName: "Naam (A–Z)",
+      category: "Categorie", langLabel: "Taal", all: "Alle", sortLabel: "Sorteren", sortRefined: "Meest verfijnd eerst", sortUpdated: "Laatst bijgewerkt", sortName: "Naam (A–Z)",
       empty: "Geen apps gevonden. Probeer een ander woord of kies", emptyAll: "Toon alles",
       footer: "Gebouwd en gehost op Cloudflare", close: "Sluiten",
       pages: "Pagina's", prev: "Vorige pagina", next: "Volgende pagina", pageN: (i) => `Pagina ${i}`,
@@ -48,7 +48,7 @@
   let apps = [], categories = {};
   const params = new URLSearchParams(location.search);
   const state = {
-    q: "", cat: "all", sort: "updated", page: 0,
+    q: "", cat: "all", sort: "refined", page: 0,
     lang: [params.get("lang"), store.get()].find((l) => LANGS.includes(l)) || "en",
   };
   const T = () => UI[state.lang];
@@ -131,20 +131,23 @@
     return list[slideN % list.length];
   }
 
+  // A low card trims the banner's height. Most covers carry their name at the top, so the trim comes off the bottom;
+  // `focus: "bottom"` in apps.json turns that round for a cover with its name at the bottom.
+  const coverClass = (a) => (a.focus === "bottom" ? "cover cover--low" : "cover");
   function media(a, cls) {
     const wrap = el("div", { class: cls });
     const list = [a.image, ...(a.slides || [])].filter(Boolean);
     if (list.length > 1) {
       wrap.classList.add("slides");
-      list.forEach((src) => {
-        const img = el("img", { "data-src": src, alt: "", width: 1200, height: 630, class: "slide" });
+      list.forEach((src, i) => {
+        const img = el("img", { "data-src": src, alt: "", width: 1200, height: 630, class: i ? "slide" : "slide " + coverClass(a) });
         img.addEventListener("error", () => { img.remove(); paintSlide(wrap); }, { once: true });
         wrap.append(img);
       });
       wrap.append(el("div", { class: "slide-dots", "aria-hidden": "true" }, ...list.map(() => el("i"))));
       paintSlide(wrap);   // start on the slide every other card shows now
     } else if (a.image) {
-      const img = el("img", { src: a.image, alt: "", width: 1200, height: 630 });
+      const img = el("img", { src: a.image, alt: "", width: 1200, height: 630, class: coverClass(a) });
       img.addEventListener("error", () => img.replaceWith(el("div", { class: "card__ph", text: a.emoji || "▦" })), { once: true });
       wrap.append(img);
     } else wrap.append(el("div", { class: "card__ph", text: a.emoji || "▦" }));
@@ -164,9 +167,8 @@
   function card(a, i) {
     const titleBtn = el("button", { type: "button", "aria-haspopup": "dialog", text: a.name });
     titleBtn.addEventListener("click", () => openApp(a.slug));
-    // ring + glow are rotating gradient layers (GPU transform), not repainted gradients; all on one shared clock
+    // the ring is a rotating gradient layer (GPU transform), not repainted gradients; all on one shared clock
     const art = el("article", { class: "card", "data-slug": a.slug, style: `--delay:${sync()}` },
-      el("div", { class: "card__glow", "aria-hidden": "true" }, el("i")),
       el("div", { class: "card__ring", "aria-hidden": "true" }, el("i")),
       media(a, "card__media"),
       el("div", { class: "card__bar" },
@@ -200,6 +202,10 @@
     const byName = (x, y) => x.name.localeCompare(y.name, state.lang);
     // pinned apps (the portfolio, the centrepiece) always come first, whatever the sort
     const byPin = (x, y) => (y.pinned === true) - (x.pinned === true);
+    // most refined first: every version is a round of refinement; equal versions go by how much is tested
+    const version = (a) => parseInt((a.version || "").replace(/^v/i, ""), 10) || 0;
+    const tested = (a) => (String(allText(a.tests)[0] || "").match(/\d+/g) || []).reduce((t, n) => t + +n, 0);
+    if (state.sort === "refined") return [...list].sort((x, y) => byPin(x, y) || version(y) - version(x) || tested(y) - tested(x) || byName(x, y));
     if (state.sort === "name") return [...list].sort((x, y) => byPin(x, y) || byName(x, y));
     return [...list].sort((x, y) =>
       byPin(x, y) || (y.featured === true) - (x.featured === true) || (y.updated || "").localeCompare(x.updated || "") || byName(x, y));
@@ -220,6 +226,13 @@
       });
       return b;
     }));
+    // the chosen chip is never left half hidden at an edge (a shared link, or a tap on a chip that was cut off)
+    const on = cats.querySelector('[aria-pressed="true"]'), pad = 40;
+    if (on) {
+      const l = on.offsetLeft - cats.offsetLeft, r = l + on.offsetWidth;
+      if (l - pad < cats.scrollLeft) cats.scrollLeft = l - pad;
+      else if (r + pad > cats.scrollLeft + cats.clientWidth) cats.scrollLeft = r + pad - cats.clientWidth;
+    }
     chipEdges();
   }
 
@@ -485,7 +498,7 @@
     const p = new URLSearchParams();
     if (state.q) p.set("q", state.q);
     if (state.cat !== "all") p.set("cat", state.cat);
-    if (state.sort !== "updated") p.set("sort", state.sort);
+    if (state.sort !== "refined") p.set("sort", state.sort);
     if (state.lang !== "en") p.set("lang", state.lang);
     const s = p.toString();
     history.replaceState(null, "", (s ? "?" + s : location.pathname) + location.hash);
@@ -498,7 +511,7 @@
     const a = apps.find((x) => x.slug === slug);
     if (!a) return;
     const img = $("#dlg-img");
-    img.hidden = !a.image; if (a.image) img.src = shownImage(a);
+    img.hidden = !a.image; if (a.image) { img.src = shownImage(a); img.className = shownImage(a) === a.image ? coverClass(a) : ""; }
     $("#dlg-meta").textContent = metaLine(a).textContent;
     $("#dlg-title").textContent = a.name;
     $("#dlg-summary").textContent = tx(a.summary);
@@ -585,13 +598,14 @@
   });
 
   // ---------- Controls ----------
+  const SORTS = { refined: "sortRefined", updated: "sortUpdated", name: "sortName" };
   function paintSort() {
     sortBtn.dataset.sort = state.sort;
-    sortBtn.dataset.i18nLabel = state.sort === "name" ? "sortName" : "sortUpdated";
+    sortBtn.dataset.i18nLabel = SORTS[state.sort];
     sortBtn.setAttribute("aria-label", T()[sortBtn.dataset.i18nLabel]);
     sortBtn.title = T()[sortBtn.dataset.i18nLabel];
   }
-  sortBtn.addEventListener("click", () => { state.sort = state.sort === "name" ? "updated" : "name"; state.page = 0; paintSort(); motion = { type: "flip" }; render(); syncUrl(); });
+  sortBtn.addEventListener("click", () => { const keys = Object.keys(SORTS); state.sort = keys[(keys.indexOf(state.sort) + 1) % keys.length]; state.page = 0; paintSort(); motion = { type: "flip" }; render(); syncUrl(); });
   $("#reset").addEventListener("click", () => { state.q = ""; state.cat = "all"; state.page = 0; motion = { type: "flip" }; update(); });
   document.addEventListener("keydown", (e) => {
     const typing = /^(INPUT|SELECT|TEXTAREA)$/.test(document.activeElement?.tagName);
@@ -610,7 +624,7 @@
       apps = (data.apps || []).filter((a) => a && a.slug && a.name && a.url);
       state.q = params.get("q") || "";
       state.cat = params.get("cat") || "all";
-      state.sort = params.get("sort") === "name" ? "name" : "updated"; paintSort();
+      state.sort = Object.hasOwn(SORTS, params.get("sort") || "") ? params.get("sort") : "refined"; paintSort();
       if (state.cat !== "all" && !apps.some((a) => a.category === state.cat)) state.cat = "all";
       motion = { type: "boot" };
       update();

@@ -53,6 +53,7 @@ Every animation has a job: it shows where something came from or where it went.
 
 - **All at once:** every card animates at the same moment, with no stagger, so the whole overview is there straight away.
 - **Load:** all cards power on together like a CRT (a thin bright line that opens into the banner).
+- **Order:** the portfolio first, then the most refined apps: highest version, and equal versions by number of tests. The sort button goes round most refined, recently updated and A–Z.
 - **Sort and filter:** cards that stay on screen glide to their new place (FLIP), and new ones power on.
 - **Paging:** the current page leaves against the direction of travel and the next one slides in with it (buttons, arrow keys, swipe or mouse wheel).
 - **Details:** the pop-up grows out of the card you clicked. The banner travels into place first and the details unfold under it. Closing (button, backdrop, Esc or Back) shrinks it back into the card.
@@ -70,7 +71,7 @@ python -m http.server --directory site
 
 ## Tests
 
-62 Playwright tests: `npm install`, then `npm test`. GitHub Actions runs them on every push.
+68 Playwright tests: `npm install`, then `npm test`. GitHub Actions runs them on every push.
 
 - **Data:** every entry in `apps.json` is complete in both languages, with pictures that exist.
 - **Page:** sorting, filtering, shared links, details with Back and Escape, Dutch, paging, a list that does not load, and axe accessibility scans.

@@ -1,12 +1,12 @@
 # Web apps portal — CLAUDE.md
 
 Static portal listing all of Julie's web apps: https://apps.julietous.workers.dev
-Vanilla HTML/CSS/JS, no framework, no build step. Tests: `npm test` (62 Playwright tests: data, page, 13 screen formats, and the TV app in `../tv`; port 8142).
+Vanilla HTML/CSS/JS, no framework, no build step. Tests: `npm test` (68 Playwright tests: data, page, 13 screen formats, and the TV app in `../tv`; port 8142).
 
-**Current version: v4** (latest zip `Versions/portal/portal-v4.zip`; assets cache-busted `?v=20261228-2`). The version lives only in the zip name, not in the code; bump this line and the `portal` entry in `site/apps.json` (version, updated) on each new zip.
+**Current version: v5** (latest zip `Versions/portal/portal-v5-most-refined-first.zip`; assets cache-busted `?v=20261229-1`). The version lives only in the zip name, not in the code; bump this line and the `portal` entry in `site/apps.json` (version, updated) on each new zip.
 
 ## Files
-- `site/apps.json` — **the only file to edit for content.** `categories` + `apps[]`. The `_readme` field at the top documents every field (required: slug, name, url, summary, category; optional: color, image, slides, emoji, version, updated, tags, new, featured, tests, whatsNew, repo, pinned, details). Texts may be a string or `{ "en", "nl" }` (EN is fallback).
+- `site/apps.json` — **the only file to edit for content.** `categories` + `apps[]`. The `_readme` field at the top documents every field (required: slug, name, url, summary, category; optional: color, image, slides, emoji, version, updated, tags, new, featured, tests, whatsNew, repo, pinned, focus, details). Texts may be a string or `{ "en", "nl" }` (EN is fallback).
 - `site/app.js` — fetches `apps.json` (no-cache), renders cards, search, category filter, paging, details pop-up, EN/NL toggle. State lives in the URL (`?q=…&cat=…&lang=nl#slug`).
 - `site/index.html`, `site/style.css` — shell and styles.
 - `site/img/` — card banners (1200x630 JPEG) and share banner; cache-bust with `?v=YYYYMMDD` in apps.json.
@@ -26,7 +26,7 @@ From the project root (borrows Playwright from `apps/applytrack`, so no node_mod
 
 ## Conventions
 - On every app add or version bump elsewhere in `apps/`, update that app's entry here (version, updated, whatsNew, tests, image `?v=`) and redeploy.
-- `pinned` (portfolio) always stays first.
+- `pinned` (portfolio) always stays first. Default order = most refined first: highest version, then most tests (`sorted()` in app.js); the sort button cycles refined, recently updated, A–Z.
 - Keep both `en` and `nl` texts; UI default is English.
 - Layout: cards always tile the whole stage (partitions of rows, fewer cards on top); a cell near the banner shape crops it slightly (max 8% width / 13% height), one further off shows the whole banner plus an info panel (summary, tests, tags, what's new by panel size).
 - Design: calm, non-"AI" look; phone polish (16px/44px inputs, larger touch targets) must not regress.

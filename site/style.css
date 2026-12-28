@@ -160,8 +160,8 @@ img { display: block; max-width: 100%; }
 .chip[aria-pressed="true"] { border-color: var(--ink); background: var(--ink); color: #08080d; }
 .chip[aria-pressed="true"]:hover { border-color: var(--ink); color: #08080d; }
 .chip[aria-pressed="true"] .chip__n { color: #4a4a5c; }
-#sort .ic--az, #sort[data-sort="name"] .ic--clock { display: none; }
-#sort[data-sort="name"] .ic--az { display: block; }
+#sort .ic { display: none; }
+#sort[data-sort="refined"] .ic--rank, #sort[data-sort="updated"] .ic--clock, #sort[data-sort="name"] .ic--az { display: block; }
 
 /* ---------- Stage + grid ---------- */
 .stage { position: relative; flex: 1; min-height: 0; touch-action: pan-y; }
@@ -181,22 +181,22 @@ img { display: block; max-width: 100%; }
   transition: transform .6s cubic-bezier(.2, .8, .2, 1), scale .35s cubic-bezier(.2, .8, .2, 1);
 }
 .card.tilt { transition: transform .12s linear, scale .35s cubic-bezier(.2, .8, .2, 1); scale: 1.018; }
-.card__ring, .card__glow { position: absolute; border-radius: 16px; overflow: hidden; pointer-events: none; }
+.card__ring { position: absolute; border-radius: 16px; overflow: hidden; pointer-events: none; }
 .card__ring { inset: 0; z-index: 0; opacity: .7; transition: opacity .3s; }
 .card:hover .card__ring, .card:focus-within .card__ring { opacity: 1; }
-.card__glow { display: none; } /* only the outline is rainbow-animated, no glow behind the card */
-.card__ring i, .card__glow i {
+.card__ring i {
   position: absolute; left: 50%; top: 50%; width: 220%; aspect-ratio: 1;
   background: conic-gradient(var(--rainbow));
   transform: translate(-50%, -50%); will-change: transform;
 }
 .card__ring i { animation: rot var(--spin) linear infinite; animation-delay: var(--delay, 0s); }
-.card:hover .card__glow, .card:focus-within .card__glow { opacity: .45; inset: 0; }
-.card__glow i { animation: rot var(--spin) linear infinite; animation-delay: var(--delay, 0s); }
 
 .card__media { position: absolute; inset: 1.5px; z-index: 1; border-radius: 14.5px; overflow: hidden; background: var(--panel-2); }
 .card__media img { width: 100%; height: 100%; object-fit: cover; transition: filter .3s; filter: saturate(.95) brightness(.95); }
 .card:hover .card__media img { filter: saturate(1.1) brightness(1.05); }
+/* a low card trims the banner: keep the side with the app's name (coverClass in app.js) */
+.cover { object-position: 50% 15%; }
+.cover--low { object-position: 50% 100%; }
 /* banner slideshow: every card crossfades on one shared clock (app.js), the dots are plain, never animated */
 .card__media.slides img.slide { position: absolute; inset: 0; opacity: 0; transition: opacity .9s ease, filter .3s; }
 .card__media.slides img.slide.on { opacity: 1; }
@@ -238,6 +238,7 @@ img { display: block; max-width: 100%; }
 .slide-dots i { width: 6px; height: 6px; border-radius: 50%; background: rgba(255, 255, 255, .4); }
 .slide-dots i.on { background: var(--ink); }
 .slide-dots i[hidden] { display: none; }
+.small .slide-dots { display: none; } /* on a small card they would cover the app's name or picture */
 /* glare that follows the pointer over the banner */
 .card__media::before {
   content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none; opacity: 0; transition: opacity .35s;
@@ -316,8 +317,8 @@ img { display: block; max-width: 100%; }
 .dlg__new { margin: 0; display: flex; gap: 10px; align-items: baseline; color: var(--ink-2); font-size: .9375rem; line-height: 1.45; }
 .dlg__label { flex: none; padding: 1px 7px; border-radius: 6px; font: 600 .75rem/1.5 var(--font-mono); letter-spacing: .06em; text-transform: uppercase;
   color: #08080d; background: #6dff7a; }
-.dlg__tests { margin: 0; display: flex; align-items: center; gap: 8px; color: var(--ink-2); font: 500 .8125rem var(--font-mono); letter-spacing: .02em; }
-.dlg__tests .ic { width: 16px; height: 16px; color: #6dff7a; stroke-width: 2.2; }
+.dlg__tests { margin: 0; display: flex; align-items: flex-start; gap: 8px; color: var(--ink-2); font: 500 .8125rem var(--font-mono); letter-spacing: .02em; }
+.dlg__tests .ic { flex: none; margin-top: 2px; width: 16px; height: 16px; color: #6dff7a; stroke-width: 2.2; }
 .dlg__new[hidden], .dlg__tests[hidden], .dlg__actions [hidden] { display: none; }
 .ic--gh { fill: currentColor; stroke: none; }
 .dlg__actions { display: flex; align-items: center; gap: 10px; margin-top: 4px; }
