@@ -576,7 +576,7 @@
       "color": "#5b6b7f",
       "image": "img/maskountability.webp?v=20261226d",
       "slides": [
-        "img/maskountability-2.webp?v=20261216",
+        "img/maskountability-2.webp?v=20261229",
         "img/maskountability-3.webp?v=20261216"
       ],
       "category": "research",
@@ -590,15 +590,15 @@
           "nl": "bewijs"
         }
       ],
-      "version": "v6",
-      "updated": "2026-11-30",
+      "version": "v7",
+      "updated": "2026-12-29",
       "summary": {
         "en": "Company claims, tested against the evidence. Evidence and verdict for every claim.",
         "nl": "Bedrijfsclaims, getoetst aan het bewijs. Per claim het bewijs en het oordeel."
       },
       "details": {
-        "en": "New: a refused claim points to the exact field to fix, dark mode now covers checkboxes and menus, sturdier case pages, and a corrected answer about what is stored. 73 Playwright tests.",
-        "nl": "Nieuw: een geweigerde claim wijst het juiste veld aan, de donkere modus geldt nu ook voor vinkjes en menu's, stevigere dossierpagina's, en een gecorrigeerd antwoord over wat bewaard wordt. 73 Playwright-tests."
+        "en": "New: every page shows a claim as a quote on paper and the verdict as a stamp, and the home page opens with an example record. 73 Playwright tests.",
+        "nl": "Nieuw: elke pagina toont een claim als citaat op papier en het oordeel als stempel, en de startpagina opent met een voorbeelddossier. 73 Playwright-tests."
       },
       "tests": {
         "en": "73 Playwright tests",
@@ -606,8 +606,8 @@
       },
       "repo": "https://github.com/JulieUlie/maskountability",
       "whatsNew": {
-        "en": "Phone polish: 16px inputs (no iOS zoom), 44px tap targets and safe-area spacing.",
-        "nl": "Mobiele afwerking: 16px-invoervelden (geen iOS-zoom), tikvlakken van 44px en ruimte voor de notch."
+        "en": "A new look: the claim on paper, the verdict as a stamp, and an example record on the home page.",
+        "nl": "Een nieuwe look: de claim op papier, het oordeel als stempel, en een voorbeelddossier op de startpagina."
       }
     },
     {
