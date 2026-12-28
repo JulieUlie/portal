@@ -104,7 +104,8 @@
       "tests": {
         "en": "70 Playwright tests",
         "nl": "70 Playwright-tests"
-      }
+      },
+      "repo": "https://github.com/JulieUlie/conure-call-log"
     },
     {
       "slug": "medievalbonk",
