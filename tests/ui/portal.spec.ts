@@ -16,11 +16,11 @@ test('pinned first, then the most recently updated; sorting by name keeps the pi
 test('a category filters the cards, tells screen readers, and lives in the URL @mobile', async ({ page }) => {
   await open(page);
   await chip(page, 'Games').click();
-  await expect(names(page)).toHaveText(['Zebra', 'Mango']);
+  await expect(names(page)).toHaveText(['Mango', 'Zebra']);
   await expect(chip(page, 'Games')).toHaveAttribute('aria-pressed', 'true');
   await expect(page.getByRole('status')).toHaveText('2 of 4 apps');
   await page.reload();
-  await expect(names(page)).toHaveText(['Zebra', 'Mango']);
+  await expect(names(page)).toHaveText(['Mango', 'Zebra']);
 });
 
 test('a shared search link works in both languages, and no match offers to show all', async ({ page }) => {
