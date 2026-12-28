@@ -211,6 +211,9 @@ img { display: block; max-width: 100%; }
 .card--beside .card__info { display: flex; top: 1.5px; bottom: 1.5px; right: 1.5px; left: calc(var(--bw) - 1.5px); border-radius: 0 14.5px 14.5px 0; padding: 16px 22px; }
 .card__name { margin: 0; display: flex; align-items: center; gap: 10px; min-width: 0; font-size: 1.0625rem; font-weight: 600; }
 .card__name > span:first-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.card--slim .card__info { padding: 0 12px; }
+.card--slim .card__name { font-size: .8125rem; line-height: 1.2; }
+.card--slim .card__name > :not(:first-child), .card--slim .card__sum, .card--sliver .card__info > * { display: none; }
 .card__sum { margin: 0; color: var(--ink-2); font-size: .9375rem; line-height: 1.45; overflow: hidden;
   display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 4; line-clamp: 4; }
 .card__new, .card__tests, .card__tags { margin: 0; display: none; }

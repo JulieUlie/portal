@@ -64,6 +64,49 @@
       "repo": "https://github.com/JulieUlie/portfolio-website-2026"
     },
     {
+      "slug": "conure-call-log",
+      "name": "Conure call log",
+      "emoji": "🐦",
+      "url": "https://conure-call-log.julietous.workers.dev/",
+      "color": "#37654f",
+      "image": "img/conure-call-log.webp?v=20261228",
+      "slides": [
+        "img/conure-call-log-2.webp?v=20261228",
+        "img/conure-call-log-3.webp?v=20261228"
+      ],
+      "category": "tool",
+      "tags": [
+        {
+          "en": "parrot",
+          "nl": "papegaai"
+        },
+        {
+          "en": "sound recognition",
+          "nl": "geluidsherkenning"
+        },
+        {
+          "en": "microphone",
+          "nl": "microfoon"
+        },
+        "Cloudflare D1"
+      ],
+      "version": "v1",
+      "updated": "2026-12-28",
+      "new": true,
+      "summary": {
+        "en": "Record your parrot or tap what you heard. Pip, a talking bird, works out the likely sound and suggests what to try.",
+        "nl": "Neem je papegaai op of tik aan wat je hoorde. Pip, een pratende vogel, zoekt uit welk geluid het was en stelt voor wat je kunt proberen."
+      },
+      "details": {
+        "en": "Choose your bird first: green cheek conure, cockatiel or budgie. Each has its own six sounds, from screams and flock calls to beak grinding, and its own training data. Pip asks what you heard and what happened just before, then suggests what to try and remembers what worked. Pip can also listen through the microphone and compare a sound with labelled recordings. Recognition needs at least 8 labelled recordings each of two sounds, so it improves as more are added. Patterns shows the loudest hours and what came before the screams. Anyone can record and identify sounds; adding sounds to the shared training data needs a password. No account is needed and no audio is stored. The suggestions are general tips, not veterinary advice.",
+        "nl": "Kies eerst je vogel: groenwangparkiet, valkparkiet of grasparkiet. Elke vogel heeft zijn eigen zes geluiden, van krijsen en contactroepen tot snavelknarsen, en zijn eigen trainingsdata. Pip vraagt wat je hoorde en wat er net daarvoor gebeurde, stelt dan voor wat je kunt proberen en onthoudt wat werkte. Pip kan ook meeluisteren via de microfoon en een geluid vergelijken met gelabelde opnames. Herkenning vraagt minstens 8 gelabelde opnames van twee verschillende geluiden en wordt dus beter naarmate er meer bij komen. Patronen toont de luidste uren en wat er aan het krijsen voorafging. Iedereen kan geluiden opnemen en herkennen; geluiden toevoegen aan de gedeelde trainingsdata vraagt een wachtwoord. Je hebt geen account nodig en er wordt geen audio bewaard. De suggesties zijn algemene tips, geen diergeneeskundig advies."
+      },
+      "tests": {
+        "en": "70 Playwright tests",
+        "nl": "70 Playwright-tests"
+      }
+    },
+    {
       "slug": "medievalbonk",
       "name": "MedievalBonk",
       "emoji": "⚔️",

@@ -70,7 +70,7 @@ python -m http.server --directory site
 
 ## Tests
 
-50 Playwright tests: `npm install`, then `npm test`. GitHub Actions runs them on every push.
+62 Playwright tests: `npm install`, then `npm test`. GitHub Actions runs them on every push.
 
 - **Data:** every entry in `apps.json` is complete in both languages, with pictures that exist.
 - **Page:** sorting, filtering, shared links, details with Back and Escape, Dutch, paging, a list that does not load, and axe accessibility scans.

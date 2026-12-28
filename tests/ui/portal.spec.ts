@@ -109,3 +109,18 @@ for (const [name, path] of [['overview', '/'], ['details', '/#applytrack'], ['Du
     expect(violations.map(v => `${v.id}: ${v.nodes.map(n => n.target.join(' ') + ' ' + (n.any[0]?.message ?? '')).join(' | ')}`)).toEqual([]);
   });
 }
+
+// 14 apps left strips too low for the names under the small cards (28 Dec 2026)
+for (const [width, height] of [[1440, 800], [1366, 641], [1280, 720], [1536, 737], [1600, 860], [1920, 953], [1100, 800], [1024, 700], [2560, 1313], [1440, 789], [1300, 760]])
+  test(`no name under a card is cut off at ${width}×${height}`, async ({ page }) => {
+    await page.setViewportSize({ width, height });
+    await page.goto('/');
+    await expect(page.locator('.card').first()).toBeVisible();
+    const cut = await page.locator('.card__info').evaluateAll(list => list.filter(i => (i as HTMLElement).checkVisibility()).flatMap(i => {
+      const n = i.querySelector('.card__name') as HTMLElement | null;
+      if (!n?.checkVisibility()) return [];
+      const a = n.getBoundingClientRect(), b = i.getBoundingClientRect();
+      return a.top < b.top - 1 || a.bottom > b.bottom + 1 ? [n.textContent + ' ' + Math.round(b.height) + 'px'] : [];
+    }));
+    expect(cut).toEqual([]);
+  });

@@ -332,6 +332,9 @@
         item.style.setProperty("--bw", bw + "px");
         item.style.setProperty("--bh", Math.floor(cell.bh) + "px");
         item.firstChild.classList.add("card--" + cell.mode);
+        // a strip too low for the normal name: small name, or none when even that would be cut off
+        const strip = cell.ch - cell.bh;
+        if (cell.mode === "below" && strip < 46) item.firstChild.classList.add(strip < 16 ? "card--sliver" : "card--slim");
         if (bw < 250) item.classList.add("small");
         if (bw >= 520) item.classList.add("large");
         return item;
