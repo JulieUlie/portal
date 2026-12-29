@@ -114,10 +114,10 @@
       "emoji": "⚔️",
       "url": "https://medievalbonk.julietous.workers.dev/",
       "color": "#4d7f36",
-      "image": "img/medievalbonk.webp?v=20261227",
+      "image": "img/medievalbonk.webp?v=20261229",
       "slides": [
-        "img/medievalbonk-2.webp?v=20261227",
-        "img/medievalbonk-3.webp?v=20261227"
+        "img/medievalbonk-2.webp?v=20261229",
+        "img/medievalbonk-3.webp?v=20261229"
       ],
       "category": "game",
       "tags": [
@@ -132,20 +132,20 @@
         },
         "16+"
       ],
-      "version": "v7",
+      "version": "v8",
       "updated": "2026-12-29",
       "new": true,
       "whatsNew": {
-        "en": "Foes that always face you, clearer level-up cards, reworked outfits, new light in every place and safer saves",
-        "nl": "Vijanden die je altijd aankijken, duidelijkere kaarten bij een nieuw level, vernieuwde outfits, nieuw licht op elke plek en veiliger opslaan"
+        "en": "Four new classes, a stage to choose from twelve, outfits you earn, parties with a queue and boss loot for everyone",
+        "nl": "Vier nieuwe klassen, een podium om uit twaalf te kiezen, outfits die je verdient, samen spelen via een wachtrij en buit voor iedereen"
       },
       "summary": {
         "en": "My medieval horde-survival game on Roblox. Read what is new in every version, then jump in.",
         "nl": "Mijn middeleeuwse game op Roblox waarin je hordes overleeft. Lees wat er nieuw is in elke versie en speel mee."
       },
       "details": {
-        "en": "The page shows every update as a post with pictures, and links to the game on Roblox (ages 16 and up). Eight classes, seven worlds, dungeons, raids and 25 pets.",
-        "nl": "De pagina toont elke update als een bericht met beelden en linkt naar de game op Roblox (vanaf 16 jaar). Acht klassen, zeven werelden, kerkers, raids en 25 huisdieren."
+        "en": "The page shows every update as a post with pictures, and links to the game on Roblox (ages 16 and up). Twelve classes, seven worlds, dungeons, raids and 25 pets.",
+        "nl": "De pagina toont elke update als een bericht met beelden en linkt naar de game op Roblox (vanaf 16 jaar). Twaalf klassen, zeven werelden, kerkers, raids en 25 huisdieren."
       }
     },
     {
