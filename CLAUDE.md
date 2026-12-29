@@ -1,7 +1,7 @@
 # Web apps portal — CLAUDE.md
 
 Static portal listing all of Julie's web apps: https://apps.julietous.workers.dev
-Vanilla HTML/CSS/JS, no framework, no build step. Tests: `npm test` (68 Playwright tests: data, page, 13 screen formats, and the TV app in `../tv`; port 8142).
+Vanilla HTML/CSS/JS, no framework, no build step. Tests: `npm test` (71 Playwright tests: data, page, 13 screen formats, and the TV app in `../tv`; port 8142).
 
 **Current version: v5** (latest zip `Versions/portal/portal-v5-most-refined-first.zip`; assets cache-busted `?v=20261229-1`). The version lives only in the zip name, not in the code; bump this line and the `portal` entry in `site/apps.json` (version, updated) on each new zip.
 

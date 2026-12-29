@@ -398,3 +398,6 @@ img { display: block; max-width: 100%; }
   .lang[data-active="nl"]::before { translate: 44px 0; }
   .pager__dot { width: 32px; height: 44px; }
 }
+
+.noscript { max-width: 34em; margin: 20vh auto 0; padding: 0 16px; font-size: 1.0625rem; }
+.noscript a { color: inherit; }

@@ -124,3 +124,21 @@ for (const [width, height] of [[1440, 800], [1366, 641], [1280, 720], [1536, 737
     }));
     expect(cut).toEqual([]);
   });
+
+test('an unknown address gives the 404 page with a way back @mobile', async ({ page }) => {
+  const res = await page.goto('/no/such/page');
+  expect(res!.status()).toBe(404);
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Page not found');
+  expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([]);
+  await expect(page.getByRole('link', { name: 'See all apps' })).toHaveAttribute('href', '/');
+});
+
+test('canonical address, icons and landmarks are in place', async ({ page, request }) => {
+  await open(page);
+  await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', 'https://apps.julietous.workers.dev/');
+  for (const rel of ['icon', 'apple-touch-icon']) {
+    expect((await request.get((await page.locator(`link[rel="${rel}"]`).getAttribute('href'))!)).status(), rel).toBe(200);
+  }
+  await expect(page.locator('main h1')).toHaveCount(1);
+  expect((await new AxeBuilder({ page }).withTags(['best-practice']).analyze()).violations).toEqual([]);
+});

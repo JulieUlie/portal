@@ -45,8 +45,8 @@
       "version": "v17",
       "updated": "2026-12-16",
       "tests": {
-        "en": "174 Playwright tests",
-        "nl": "174 Playwright-tests"
+        "en": "177 Playwright tests",
+        "nl": "177 Playwright-tests"
       },
       "whatsNew": {
         "en": "A calmer, human-made look: flat petrol and a separate leaf green for passing tests, a JT monogram, and language and theme that follow your browser and OS",
@@ -71,8 +71,8 @@
       "color": "#37654f",
       "image": "img/conure-call-log.webp?v=20261228",
       "slides": [
-        "img/conure-call-log-2.webp?v=20261228",
-        "img/conure-call-log-3.webp?v=20261228"
+        "img/conure-call-log-2.webp?v=20261229b",
+        "img/conure-call-log-3.webp?v=20261229b"
       ],
       "category": "tool",
       "tags": [
@@ -102,8 +102,8 @@
         "nl": "Kies eerst je vogel: groenwangparkiet, valkparkiet of grasparkiet. Elke vogel heeft zijn eigen zes geluiden, van krijsen en contactroepen tot snavelknarsen, en zijn eigen trainingsdata. Pip vraagt wat je hoorde en wat er net daarvoor gebeurde, stelt dan voor wat je kunt proberen en onthoudt wat werkte. Pip kan ook meeluisteren via de microfoon en een geluid vergelijken met gelabelde opnames. Herkenning vraagt minstens 8 gelabelde opnames van twee verschillende geluiden en wordt dus beter naarmate er meer bij komen. Patronen toont de luidste uren en wat er aan het krijsen voorafging. Iedereen kan geluiden opnemen en herkennen; geluiden toevoegen aan de gedeelde trainingsdata vraagt een wachtwoord. Je hebt geen account nodig en er wordt geen audio bewaard. De suggesties zijn algemene tips, geen diergeneeskundig advies."
       },
       "tests": {
-        "en": "70 Playwright tests",
-        "nl": "70 Playwright-tests"
+        "en": "72 Playwright tests",
+        "nl": "72 Playwright-tests"
       },
       "repo": "https://github.com/JulieUlie/conure-call-log"
     },
@@ -173,8 +173,8 @@
         }
       ],
       "tests": {
-        "en": "42 Playwright tests",
-        "nl": "42 Playwright-tests"
+        "en": "51 Playwright tests",
+        "nl": "51 Playwright-tests"
       },
       "version": "v3",
       "updated": "2026-12-26",
@@ -201,8 +201,8 @@
       "color": "#d9485f",
       "image": "img/job-scanner.webp?v=20261226d",
       "slides": [
-        "img/job-scanner-2.webp?v=20261223",
-        "img/job-scanner-3.webp?v=20261223"
+        "img/job-scanner-2.webp?v=20261229b",
+        "img/job-scanner-3.webp?v=20261229b"
       ],
       "category": "tool",
       "tags": [
@@ -223,25 +223,25 @@
           "nl": "privacy"
         }
       ],
-      "version": "v2",
-      "updated": "2026-12-23",
+      "version": "v3",
+      "updated": "2026-12-29",
       "new": true,
       "summary": {
         "en": "Paste a job ad or freelance post and see the red flags: scams, unpaid test work, lowball budgets and missing pay. Runs in your browser, nothing is sent.",
         "nl": "Plak een vacature of freelance-opdracht en zie de alarmsignalen: oplichting, onbetaald testwerk, dumpprijzen en ontbrekende verloning. Draait in je browser, niets wordt verstuurd."
       },
       "details": {
-        "en": "16 rule checks in English and Dutch, a realistic score (an ordinary ad lands around 70 to 80, one red flag caps it at 42), what to ask the employer, and a reason for every check it skips. No AI: the ad never leaves your browser. Covered by 69 Playwright tests that lock the scoring in place and check 13 screen formats.",
-        "nl": "16 controles in het Engels en Nederlands, een realistische score (een gewone advertentie landt rond 70 à 80, één alarmsignaal begrenst ze op 42), wat je de werkgever moet vragen, en een reden voor elke controle die wordt overgeslagen. Geen AI: de advertentie verlaat je browser nooit. Gedekt door 69 Playwright-tests die de scoring vastleggen en 13 schermformaten controleren."
+        "en": "16 rule checks in English and Dutch, a realistic score (an ordinary ad lands around 70 to 80, one red flag caps it at 42), what to ask the employer, and a reason for every check it skips. No AI: the ad never leaves your browser. Covered by 86 Playwright tests that lock the scoring in place and check 13 screen formats.",
+        "nl": "16 controles in het Engels en Nederlands, een realistische score (een gewone advertentie landt rond 70 à 80, één alarmsignaal begrenst ze op 42), wat je de werkgever moet vragen, en een reden voor elke controle die wordt overgeslagen. Geen AI: de advertentie verlaat je browser nooit. Gedekt door 86 Playwright-tests die de scoring vastleggen en 13 schermformaten controleren."
       },
       "tests": {
-        "en": "69 Playwright tests",
-        "nl": "69 Playwright-tests"
+        "en": "86 Playwright tests",
+        "nl": "86 Playwright-tests"
       },
       "repo": "https://github.com/JulieUlie/job-scanner",
       "whatsNew": {
-        "en": "Checked for accessibility in light and dark, and pasted HTML can never run.",
-        "nl": "Gecontroleerd op toegankelijkheid in licht en donker, en geplakte HTML kan nooit worden uitgevoerd."
+        "en": "The first screen shows a scam ad with its red flags marked, so you see what a scan gives you.",
+        "nl": "Het eerste scherm toont een scamvacature met de alarmsignalen aangeduid, zodat je ziet wat een scan oplevert."
       }
     },
     {
@@ -252,8 +252,8 @@
       "color": "#1f4fd1",
       "image": "img/goingrate.webp?v=20261226d",
       "slides": [
-        "img/goingrate-2.webp?v=20261226c",
-        "img/goingrate-3.webp?v=20261226c"
+        "img/goingrate-2.webp?v=20261229b",
+        "img/goingrate-3.webp?v=20261229b"
       ],
       "category": "tool",
       "tags": [
@@ -272,8 +272,8 @@
         },
         "Postman"
       ],
-      "version": "v25",
-      "updated": "2026-12-26",
+      "version": "v26",
+      "updated": "2026-12-29",
       "new": true,
       "summary": {
         "en": "The going rate next to real Flemish property listings from 7 public sources, on a live map, and next to listings on Belgian property sites. Not investment advice.",
@@ -284,13 +284,13 @@
         "nl": "Going Rate zet de marktprijs naast echte Vlaamse vastgoedaanbiedingen: wat vergelijkbare woningen in de buurt recent opbrachten, uit de notariële verkoopprijzen van Statbel, aangepast voor oppervlakte, EPC-label, ouderdom en perceel, met risicovlaggen en de totale aankoopkost. De kaart combineert 7 publieke bronnen: Finimmoweb, Vastgoedtransacties, Regie der Gebouwen, AG Vespa, sogent, IGEAN en Woonhaven Antwerpen, elke ochtend ververst. Een browserextensie voor Chrome en Edge voegt een Going Rate-paneel toe aan Immoweb-aanbiedingen en een badge aan elk zoekresultaat, met een aan/uit-schakelaar in de werkbalk en een eigen volglijst die prijswijzigingen bijhoudt. Het paneel opent ook op Immoscoop, Biddit, Immo Notaris, Realo, ERA, Century 21 en Trevi, en na een klik op elke andere Belgische vastgoedsite. Op Spaanse aanbiedingen (Idealista, Fotocasa, Zimmo International, in elke taal van de site) toont ze de prijs per m², de volglijst en de prijstrend van de regio uit de woningprijsindex van INE, live geladen. Op Italiaanse aanbiedingen (Idealista.it, Immobiliare.it) doet ze hetzelfde met de woningprijstrend van ISTAT per landsdeel en voor Rome, Milaan en Turijn. Op vastgoedsites in 16 andere eurolanden toont ze de nationale prijs- en huurtrend, of de officiële lokale prijzen in Frankrijk en Portugal, en de belangrijkste verhuurregel. Sociale en betaalbare woningen worden nooit als koopje gescoord. De extensie dekt heel België; de kaart dekt Antwerpen, Limburg, Oost-Vlaanderen en Vlaams-Brabant. Geen beleggingsadvies."
       },
       "tests": {
-        "en": "283 Playwright · 192 Postman · 204 pytest tests",
-        "nl": "283 Playwright- · 192 Postman- · 204 pytest-tests"
+        "en": "300 Playwright · 192 Postman · 204 pytest tests",
+        "nl": "300 Playwright- · 192 Postman- · 204 pytest-tests"
       },
       "repo": "https://github.com/JulieUlie/goingrate",
       "whatsNew": {
-        "en": "The extension now scores homes in all of Belgium, with the purchase tax of each region. The panel opens on seven more Belgian sites, and a new button scores a listing on any other Belgian property site.",
-        "nl": "De extensie scoort nu woningen in heel België, met de registratierechten van elk gewest. Het paneel opent op zeven extra Belgische sites, en met een nieuwe knop scoor je een zoekertje op elke andere Belgische vastgoedsite."
+        "en": "The home page shows a real example of the panel, and the menu fits on one row on a phone, in all six languages.",
+        "nl": "De startpagina toont een echt voorbeeld van het paneel, en het menu past op je telefoon op één rij, in alle zes de talen."
       }
     },
     {
@@ -301,8 +301,8 @@
       "color": "#7aa2ff",
       "image": "img/riddlestorm.webp?v=20261226d",
       "slides": [
-        "img/riddlestorm-2.webp?v=20261223",
-        "img/riddlestorm-3.webp?v=20261223"
+        "img/riddlestorm-2.webp?v=20261229b",
+        "img/riddlestorm-3.webp?v=20261229b"
       ],
       "category": "research",
       "tags": [
@@ -331,12 +331,12 @@
         "nl": "Een storm van raadsels en gezegdes uit 63 culturen. Ontdek welke woorden het zwaarst wegen, los je een weg naar het oog of schrijf zelf een raadsel."
       },
       "details": {
-        "en": "124 riddles and 221 sayings, from Sumerian tablets and the Exeter Book to Swahili, Māori and Korean proverbs, swirl around the screen. Lightning strikes heavy words and lights up every text that uses them. Five lenses show weight, fronts, bridges, tensions and origins; filters and sliders change the ranking of 80 words. The observatory links any two words with a text as proof for each step and compares regions. The trial is a game of 15 riddles in five rings with a daily storm, and in the forge you write the riddle nobody has written yet. Covered by 93 Playwright tests.",
-        "nl": "124 raadsels en 221 gezegdes, van Sumerische kleitabletten en het Exeter Book tot Swahili, Maori en Koreaanse spreekwoorden, wervelen over het scherm. Bliksem slaat in op zware woorden en verlicht elke tekst die ze gebruikt. Vijf lenzen tonen gewicht, fronten, bruggen, spanningen en herkomst; filters en schuifregelaars veranderen de rangschikking van 80 woorden. Het observatorium verbindt twee woorden met een tekst als bewijs voor elke stap en vergelijkt regio's. De proef is een spel van 15 raadsels in vijf ringen met een dagelijkse storm, en in de smidse schrijf je het raadsel dat nog niemand schreef. Gedekt door 93 Playwright-tests."
+        "en": "124 riddles and 221 sayings, from Sumerian tablets and the Exeter Book to Swahili, Māori and Korean proverbs, swirl around the screen. Lightning strikes heavy words and lights up every text that uses them. Five lenses show weight, fronts, bridges, tensions and origins; filters and sliders change the ranking of 80 words. The observatory links any two words with a text as proof for each step and compares regions. The trial is a game of 15 riddles in five rings with a daily storm, and in the forge you write the riddle nobody has written yet. Covered by 100 Playwright tests.",
+        "nl": "124 raadsels en 221 gezegdes, van Sumerische kleitabletten en het Exeter Book tot Swahili, Maori en Koreaanse spreekwoorden, wervelen over het scherm. Bliksem slaat in op zware woorden en verlicht elke tekst die ze gebruikt. Vijf lenzen tonen gewicht, fronten, bruggen, spanningen en herkomst; filters en schuifregelaars veranderen de rangschikking van 80 woorden. Het observatorium verbindt twee woorden met een tekst als bewijs voor elke stap en vergelijkt regio's. De proef is een spel van 15 raadsels in vijf ringen met een dagelijkse storm, en in de smidse schrijf je het raadsel dat nog niemand schreef. Gedekt door 100 Playwright-tests."
       },
       "tests": {
-        "en": "93 Playwright tests",
-        "nl": "93 Playwright-tests"
+        "en": "100 Playwright tests",
+        "nl": "100 Playwright-tests"
       },
       "repo": "https://github.com/JulieUlie/riddlestorm",
       "whatsNew": {
@@ -352,8 +352,8 @@
       "color": "#0c5afe",
       "image": "img/applytrack.webp?v=20261226d",
       "slides": [
-        "img/applytrack-2.webp?v=20261216",
-        "img/applytrack-3.webp?v=20261216"
+        "img/applytrack-2.webp?v=20261229b",
+        "img/applytrack-3.webp?v=20261229b"
       ],
       "category": "tool",
       "tags": [
@@ -365,25 +365,25 @@
         "Postman",
         "REST API"
       ],
-      "version": "v3",
-      "updated": "2026-11-30",
+      "version": "v4",
+      "updated": "2026-12-29",
       "new": true,
       "summary": {
         "en": "Playwright and REST API testing: my showcase of the skills QA automation roles ask for.",
         "nl": "Playwright en REST API-testen: mijn showcase van de vaardigheden die QA-automatiseringsrollen vragen."
       },
       "details": {
-        "en": "A small job application tracker with its own REST API, built to show Playwright and API testing next to my five years of Ranorex and C#. 209 Playwright tests in TypeScript (API, contract, UI in Chromium, Firefox, WebKit and mobile, mocking, accessibility) and a Postman collection run with Newman. The board explains itself: an Under the hood panel shows the REST call behind every click and the test that covers it. New in v2: a readable board on 1024px screens, no more stale search results, local dates in the date picker and a clearer error banner.",
-        "nl": "Een kleine sollicitatietracker met een eigen REST API, gebouwd om Playwright en API-testen te tonen naast mijn vijf jaar Ranorex en C#. 209 Playwright-tests in TypeScript (API, contract, UI in Chromium, Firefox, WebKit en mobiel, mocking, toegankelijkheid) en een Postman-collectie die met Newman draait. Het bord legt zichzelf uit: een Under the hood-paneel toont de REST-call achter elke klik en de test die hem dekt. Nieuw in v2: een leesbaar bord op 1024px-schermen, geen verouderde zoekresultaten meer, lokale datums in de datumkiezer en een duidelijkere foutmelding."
+        "en": "A small job application tracker with its own REST API, built to show Playwright and API testing next to my five years of Ranorex and C#. 236 Playwright tests in TypeScript (API, contract, UI in Chromium, Firefox, WebKit and mobile, mocking, accessibility) and a Postman collection run with Newman. The board explains itself: an Under the hood panel shows the REST call behind every click and the test that covers it. New in v2: a readable board on 1024px screens, no more stale search results, local dates in the date picker and a clearer error banner.",
+        "nl": "Een kleine sollicitatietracker met een eigen REST API, gebouwd om Playwright en API-testen te tonen naast mijn vijf jaar Ranorex en C#. 236 Playwright-tests in TypeScript (API, contract, UI in Chromium, Firefox, WebKit en mobiel, mocking, toegankelijkheid) en een Postman-collectie die met Newman draait. Het bord legt zichzelf uit: een Under the hood-paneel toont de REST-call achter elke klik en de test die hem dekt. Nieuw in v2: een leesbaar bord op 1024px-schermen, geen verouderde zoekresultaten meer, lokale datums in de datumkiezer en een duidelijkere foutmelding."
       },
       "tests": {
-        "en": "209 Playwright · 69 Postman tests",
-        "nl": "209 Playwright- · 69 Postman-tests"
+        "en": "236 Playwright · 69 Postman tests",
+        "nl": "236 Playwright- · 69 Postman-tests"
       },
       "repo": "https://github.com/JulieUlie/applytrack",
       "whatsNew": {
-        "en": "Phone polish: 16px inputs (no iOS zoom), 44px tap targets and safe-area spacing.",
-        "nl": "Mobiele afwerking: 16px-invoervelden (geen iOS-zoom), tikvlakken van 44px en ruimte voor de notch."
+        "en": "A flat look in the colours of its banner, a board that no longer cuts off names, and the whole overview on a phone.",
+        "nl": "Een vlakke look in de kleuren van de banner, een bord dat geen namen meer afkapt, en het hele overzicht op je telefoon."
       }
     },
     {
@@ -394,8 +394,8 @@
       "color": "#7b5cd6",
       "image": "img/webcave.webp?v=20261226d",
       "slides": [
-        "img/webcave-2.webp?v=20261224b",
-        "img/webcave-3.webp?v=20261224b"
+        "img/webcave-2.webp?v=20261229b",
+        "img/webcave-3.webp?v=20261229b"
       ],
       "category": "game",
       "tags": [
@@ -412,24 +412,24 @@
           "nl": "gratis"
         }
       ],
-      "version": "v17",
-      "updated": "2026-12-26",
+      "version": "v18",
+      "updated": "2026-12-29",
       "summary": {
         "en": "A shared dark cave where your pets hop, float and grow.",
         "nl": "Een gedeelde donkere grot waar je huisdieren rondhuppelen, zweven en groeien."
       },
       "details": {
-        "en": "Free to play, together with others in the same cave: 22 rarities plus 4 seasonal ones, an all-time Rarest pets board and 33 achievements. Drag one pet onto another to merge them, with a finger or a mouse. Pets stay with their own owner, and the cave zooms out as more players join. Covered by 91 Playwright tests, with merging checked on 19 screens.",
-        "nl": "Gratis te spelen, samen met anderen in dezelfde grot: 22 zeldzaamheden plus 4 seizoensgebonden, een bord met de zeldzaamste huisdieren aller tijden en 33 prestaties. Sleep het ene huisdier op het andere om ze samen te voegen, met je vinger of de muis. Huisdieren blijven bij hun eigen baasje, en de grot zoomt uit als er meer spelers bijkomen. Gedekt door 91 Playwright-tests, met samenvoegen getest op 19 schermen."
+        "en": "Free to play, together with others in the same cave: 22 rarities plus 4 seasonal ones, an all-time Rarest pets board and 33 achievements. Drag one pet onto another to merge them, with a finger or a mouse. Pets stay with their own owner, and the cave zooms out as more players join. Covered by 102 Playwright tests, with merging checked on 19 screens.",
+        "nl": "Gratis te spelen, samen met anderen in dezelfde grot: 22 zeldzaamheden plus 4 seizoensgebonden, een bord met de zeldzaamste huisdieren aller tijden en 33 prestaties. Sleep het ene huisdier op het andere om ze samen te voegen, met je vinger of de muis. Huisdieren blijven bij hun eigen baasje, en de grot zoomt uit als er meer spelers bijkomen. Gedekt door 102 Playwright-tests, met samenvoegen getest op 19 schermen."
       },
       "featured": true,
       "tests": {
-        "en": "91 Playwright tests",
-        "nl": "91 Playwright-tests"
+        "en": "102 Playwright tests",
+        "nl": "102 Playwright-tests"
       },
       "whatsNew": {
-        "en": "Turn your pets, Blades and eggs all the way round, and watch eggs burst out of their shell.",
-        "nl": "Draai je huisdieren, Blades en eieren helemaal rond, en zie eieren uit hun schaal barsten."
+        "en": "A brighter first screen, with the login on top and text you can read, also on a phone.",
+        "nl": "Een helderder eerste scherm, met het inloggen bovenaan en goed leesbare tekst, ook op je telefoon."
       }
     },
     {
@@ -441,8 +441,8 @@
       "color": "#3fa34d",
       "image": "img/uptime-city.webp?v=20261226d",
       "slides": [
-        "img/uptime-city-2.jpg?v=20261226",
-        "img/uptime-city-3.jpg?v=20261226"
+        "img/uptime-city-2.jpg?v=20261229b",
+        "img/uptime-city-3.jpg?v=20261229b"
       ],
       "category": "game",
       "tags": [
@@ -470,12 +470,12 @@
         "nl": "Een gezellige stadsbouwer op bordspelbasis, gezet in Antwerpen, Brussel, Gent, Nahr al-Tamr en het Amish-dal Friedensdaal."
       },
       "details": {
-        "en": "New in v21: an uptime score for your city, a status page that shows what is down and takes you there, 30 days of history for six services, a bonus for good days and 16 city goals with rewards. Since v20: birds, a hot-air balloon, stars and fireflies, a quiet city sound with a mute button (M) and smoother zooming. Since v19: 54 everyday places, from burger bars to a football pitch. 119 Playwright tests.",
-        "nl": "Nieuw in v21: een uptimescore voor je stad, een statuspagina die toont wat er plat ligt en je ernaartoe brengt, 30 dagen geschiedenis voor zes diensten, een bonus voor goede dagen en 16 stadsdoelen met beloning. Sinds v20: vogels, een luchtballon, sterren en vuurvliegjes, een zacht stadsgeluid met een dempknop (M) en vlotter zoomen. Sinds v19: 54 alledaagse plekken, van burgertenten tot een voetbalveld. 119 Playwright-tests."
+        "en": "New in v21: an uptime score for your city, a status page that shows what is down and takes you there, 30 days of history for six services, a bonus for good days and 16 city goals with rewards. Since v20: birds, a hot-air balloon, stars and fireflies, a quiet city sound with a mute button (M) and smoother zooming. Since v19: 54 everyday places, from burger bars to a football pitch. 129 Playwright tests.",
+        "nl": "Nieuw in v21: een uptimescore voor je stad, een statuspagina die toont wat er plat ligt en je ernaartoe brengt, 30 dagen geschiedenis voor zes diensten, een bonus voor goede dagen en 16 stadsdoelen met beloning. Sinds v20: vogels, een luchtballon, sterren en vuurvliegjes, een zacht stadsgeluid met een dempknop (M) en vlotter zoomen. Sinds v19: 54 alledaagse plekken, van burgertenten tot een voetbalveld. 129 Playwright-tests."
       },
       "tests": {
-        "en": "119 Playwright tests",
-        "nl": "119 Playwright-tests"
+        "en": "129 Playwright tests",
+        "nl": "129 Playwright-tests"
       },
       "repo": "https://github.com/JulieUlie/uptime-city",
       "whatsNew": {
@@ -491,8 +491,8 @@
       "color": "#e0a526",
       "image": "img/schatkaart.webp?v=20261226d",
       "slides": [
-        "img/schatkaart-2.webp?v=20261216",
-        "img/schatkaart-3.webp?v=20261216"
+        "img/schatkaart-2.webp?v=20261229b",
+        "img/schatkaart-3.webp?v=20261229b"
       ],
       "category": "tool",
       "tags": [
@@ -513,12 +513,12 @@
         "nl": "Scan Pokémonkaarten met je camera, zie meteen wat ze waard zijn en houd je verzameling bij."
       },
       "details": {
-        "en": "New: honest totals when a card only has a price in the other currency, no sideways scrolling on phones, scan buttons that stay visible after a find, and clearer messages when prices can't refresh. 100 Playwright tests.",
-        "nl": "Nieuw: eerlijke totalen als een kaart enkel een prijs in de andere munt heeft, niet meer zijwaarts scrollen op telefoons, scanknoppen die zichtbaar blijven na een vondst, en duidelijkere meldingen als prijzen niet vernieuwd kunnen worden. 100 Playwright-tests."
+        "en": "New: honest totals when a card only has a price in the other currency, no sideways scrolling on phones, scan buttons that stay visible after a find, and clearer messages when prices can't refresh. 111 Playwright tests.",
+        "nl": "Nieuw: eerlijke totalen als een kaart enkel een prijs in de andere munt heeft, niet meer zijwaarts scrollen op telefoons, scanknoppen die zichtbaar blijven na een vondst, en duidelijkere meldingen als prijzen niet vernieuwd kunnen worden. 111 Playwright-tests."
       },
       "tests": {
-        "en": "100 Playwright tests",
-        "nl": "100 Playwright-tests"
+        "en": "111 Playwright tests",
+        "nl": "111 Playwright-tests"
       },
       "repo": "https://github.com/JulieUlie/schatkaart",
       "whatsNew": {
@@ -534,8 +534,8 @@
       "color": "#2a9d8f",
       "image": "img/presence-audit.webp?v=20261226d",
       "slides": [
-        "img/presence-audit-2.webp?v=20261216",
-        "img/presence-audit-3.webp?v=20261216"
+        "img/presence-audit-2.webp?v=20261229b",
+        "img/presence-audit-3.webp?v=20261229b"
       ],
       "category": "tool",
       "tags": [
@@ -552,23 +552,23 @@
           "nl": "rapport"
         }
       ],
-      "version": "v7",
-      "updated": "2026-11-30",
+      "version": "v8",
+      "updated": "2026-12-29",
       "summary": {
         "en": "Find yourself online, mark which profiles are yours and get a report on how visible you are to recruiters.",
         "nl": "Vind jezelf online, duid je profielen aan en krijg een rapport over je zichtbaarheid voor recruiters."
       },
       "details": {
-        "en": "New: a report you can use fully with the keyboard (real tabs, focus that follows the report), plain-language errors when the server is busy, and the privacy note on phones too. 45 Playwright tests and 41 Postman checks.",
-        "nl": "Nieuw: een rapport dat volledig met het toetsenbord werkt (echte tabbladen, focus die het rapport volgt), begrijpelijke foutmeldingen als de server druk is, en de privacymelding nu ook op telefoons. 45 Playwright-tests en 41 Postman-controles."
+        "en": "New: a report you can use fully with the keyboard (real tabs, focus that follows the report), plain-language errors when the server is busy, and the privacy note on phones too. 59 Playwright tests and 41 Postman checks.",
+        "nl": "Nieuw: een rapport dat volledig met het toetsenbord werkt (echte tabbladen, focus die het rapport volgt), begrijpelijke foutmeldingen als de server druk is, en de privacymelding nu ook op telefoons. 59 Playwright-tests en 41 Postman-controles."
       },
       "tests": {
-        "en": "45 Playwright · 41 Postman tests",
-        "nl": "45 Playwright- · 41 Postman-tests"
+        "en": "59 Playwright · 41 Postman tests",
+        "nl": "59 Playwright- · 41 Postman-tests"
       },
       "whatsNew": {
-        "en": "Phone polish: 16px inputs (no iOS zoom), 44px tap targets and safe-area spacing.",
-        "nl": "Mobiele afwerking: 16px-invoervelden (geen iOS-zoom), tikvlakken van 44px en ruimte voor de notch."
+        "en": "A calm, flat look with a white search field, and a clear green tick on every profile that is yours.",
+        "nl": "Een rustige, vlakke look met een wit zoekveld, en een duidelijk groen vinkje op elk profiel dat van jou is."
       }
     },
     {
@@ -579,8 +579,8 @@
       "color": "#5b6b7f",
       "image": "img/maskountability.webp?v=20261226d",
       "slides": [
-        "img/maskountability-2.webp?v=20261229",
-        "img/maskountability-3.webp?v=20261216"
+        "img/maskountability-2.webp?v=20261229b",
+        "img/maskountability-3.webp?v=20261229b"
       ],
       "category": "research",
       "tags": [
@@ -600,12 +600,12 @@
         "nl": "Bedrijfsclaims, getoetst aan het bewijs. Per claim het bewijs en het oordeel."
       },
       "details": {
-        "en": "New: every page shows a claim as a quote on paper and the verdict as a stamp, and the home page opens with an example record. 73 Playwright tests.",
-        "nl": "Nieuw: elke pagina toont een claim als citaat op papier en het oordeel als stempel, en de startpagina opent met een voorbeelddossier. 73 Playwright-tests."
+        "en": "New: every page shows a claim as a quote on paper and the verdict as a stamp, and the home page opens with an example record. 93 Playwright tests.",
+        "nl": "Nieuw: elke pagina toont een claim als citaat op papier en het oordeel als stempel, en de startpagina opent met een voorbeelddossier. 93 Playwright-tests."
       },
       "tests": {
-        "en": "73 Playwright tests",
-        "nl": "73 Playwright-tests"
+        "en": "93 Playwright tests",
+        "nl": "93 Playwright-tests"
       },
       "repo": "https://github.com/JulieUlie/maskountability",
       "whatsNew": {
@@ -621,8 +621,8 @@
       "color": "#d2642a",
       "image": "img/liefvosje.webp?v=20261226d",
       "slides": [
-        "img/liefvosje-2.webp?v=20261225",
-        "img/liefvosje-3.webp?v=20261225"
+        "img/liefvosje-2.webp?v=20261229b",
+        "img/liefvosje-3.webp?v=20261229b"
       ],
       "category": "art",
       "tags": [
@@ -639,12 +639,12 @@
         "nl": "Eén vos, drie keer in de sneeuw: springend, wandelend en slapend. Druk op Alive en hij komt los uit het kunstwerk."
       },
       "details": {
-        "en": "New in v10: a thick winter coat that falls in locks, broader ears, amber eyes with real eyelids, furry paws and a softer sleeping face. The loose fox turns smoothly in 3D, moves in layers from nose to tail, has sixteen things to do at random, comes alive in a shower of glitter and makes 32 sounds, with a mute button. It hunts where you click and catches its prey about as often as a real fox. 36 Playwright tests.",
-        "nl": "Nieuw in v10: een dikke wintervacht die in lokken valt, bredere oren, amberkleurige ogen met echte oogleden, harige poten en een zachter slapend gezicht. De losse vos draait vloeiend in 3D, beweegt in lagen van neus tot staart, doet willekeurig zestien verschillende dingen, komt tot leven in een regen van glitter en maakt 32 geluidjes, met een dempknop. Hij jaagt waar je klikt en vangt zijn prooi ongeveer even vaak als een echte vos. 36 Playwright-tests."
+        "en": "New in v10: a thick winter coat that falls in locks, broader ears, amber eyes with real eyelids, furry paws and a softer sleeping face. The loose fox turns smoothly in 3D, moves in layers from nose to tail, has sixteen things to do at random, comes alive in a shower of glitter and makes 32 sounds, with a mute button. It hunts where you click and catches its prey about as often as a real fox. 39 Playwright tests.",
+        "nl": "Nieuw in v10: een dikke wintervacht die in lokken valt, bredere oren, amberkleurige ogen met echte oogleden, harige poten en een zachter slapend gezicht. De losse vos draait vloeiend in 3D, beweegt in lagen van neus tot staart, doet willekeurig zestien verschillende dingen, komt tot leven in een regen van glitter en maakt 32 geluidjes, met een dempknop. Hij jaagt waar je klikt en vangt zijn prooi ongeveer even vaak als een echte vos. 39 Playwright-tests."
       },
       "tests": {
-        "en": "36 Playwright tests",
-        "nl": "36 Playwright-tests"
+        "en": "39 Playwright tests",
+        "nl": "39 Playwright-tests"
       },
       "repo": "https://github.com/JulieUlie/liefvosje",
       "whatsNew": {

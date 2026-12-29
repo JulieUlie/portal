@@ -19,6 +19,10 @@ Search input 16px and 44px tall (no iOS zoom), and on touch screens bigger icon 
 
 Opening the page downloads about 1.7 MB instead of 4.2 MB: card banners are WebP, and each slide of a card is fetched a few seconds before its turn instead of all at once. Browsers keep `/img/*` for 30 days (`site/_headers`), so bump `?v=` in `apps.json` when an image changes.
 
+## One checklist for the apps (29 Dec 2026)
+
+The sites in this portal now meet the same checklist: zero axe findings on desktop and phone, best practices included, an own 404 page, a canonical address, a home screen icon and basic security headers. The MedievalBonk page is still to follow. For the portal that meant `404.html`, `favicon.svg`, `apple-touch-icon.png`, a line for visitors without JavaScript and the title inside the main landmark.
+
 ## Structure
 
 ```
@@ -71,7 +75,7 @@ python -m http.server --directory site
 
 ## Tests
 
-68 Playwright tests: `npm install`, then `npm test`. GitHub Actions runs them on every push.
+71 Playwright tests: `npm install`, then `npm test`. GitHub Actions runs them on every push.
 
 - **Data:** every entry in `apps.json` is complete in both languages, with pictures that exist.
 - **Page:** sorting, filtering, shared links, details with Back and Escape, Dutch, paging, a list that does not load, and axe accessibility scans.

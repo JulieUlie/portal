@@ -19,7 +19,9 @@
   <meta property="og:image:alt" content="Web apps by Julie Toussaint: fourteen apps in one place">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://apps.julietous.workers.dev/img/og-20261228.jpg">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='%23ff3d6e'/><stop offset='.35' stop-color='%23ffd23d'/><stop offset='.65' stop-color='%2333f0a0'/><stop offset='1' stop-color='%237a5cff'/></linearGradient></defs><rect width='32' height='32' rx='9' fill='%2306060b'/><g fill='url(%23g)'><rect x='7' y='7' width='8' height='8' rx='2'/><rect x='17' y='7' width='8' height='8' rx='2'/><rect x='7' y='17' width='8' height='8' rx='2'/><rect x='17' y='17' width='8' height='8' rx='2'/></g></svg>">
+  <link rel="canonical" href="https://apps.julietous.workers.dev/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
@@ -28,9 +30,8 @@
 <body>
   <div class="bg" aria-hidden="true"><i></i><i></i><i></i></div>
 
-  <h1 class="sr" data-i18n="title">Pick an app</h1>
-
   <main class="wrap main">
+    <h1 class="sr" data-i18n="title">Pick an app</h1>
     <div class="controls">
       <div id="cats" class="cats" role="group" data-i18n-label="category" aria-label="Category"></div>
       <button type="button" class="iconbtn" id="sort" data-sort="refined" data-i18n-label="sortRefined" aria-label="Most refined first">
@@ -47,6 +48,7 @@
     <p id="status" class="sr" role="status" aria-live="polite"></p>
 
     <section class="stage" id="stage">
+      <noscript><p class="noscript">This page needs JavaScript to show the apps. They are also listed on <a href="https://github.com/JulieUlie">GitHub</a>.</p></noscript>
       <div id="grid" class="grid" role="list"></div>
       <div id="empty" class="empty" hidden>
         <svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"/><path d="m13 13 4 4M6.5 8.5h4"/></svg>
