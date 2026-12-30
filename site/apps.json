@@ -252,8 +252,8 @@
       "color": "#1f4fd1",
       "image": "img/goingrate.webp?v=20261226d",
       "slides": [
-        "img/goingrate-2.webp?v=20261229b",
-        "img/goingrate-3.webp?v=20261229b"
+        "img/goingrate-2.webp?v=20261230a",
+        "img/goingrate-3.webp?v=20261230a"
       ],
       "category": "tool",
       "tags": [
@@ -272,8 +272,8 @@
         },
         "Postman"
       ],
-      "version": "v26",
-      "updated": "2026-12-29",
+      "version": "v27",
+      "updated": "2026-12-30",
       "new": true,
       "summary": {
         "en": "The going rate next to real Flemish property listings from 7 public sources, on a live map, and next to listings on Belgian property sites. Not investment advice.",
@@ -284,13 +284,13 @@
         "nl": "Going Rate zet de marktprijs naast echte Vlaamse vastgoedaanbiedingen: wat vergelijkbare woningen in de buurt recent opbrachten, uit de notariële verkoopprijzen van Statbel, aangepast voor oppervlakte, EPC-label, ouderdom en perceel, met risicovlaggen en de totale aankoopkost. De kaart combineert 7 publieke bronnen: Finimmoweb, Vastgoedtransacties, Regie der Gebouwen, AG Vespa, sogent, IGEAN en Woonhaven Antwerpen, elke ochtend ververst. Een browserextensie voor Chrome en Edge voegt een Going Rate-paneel toe aan Immoweb-aanbiedingen en een badge aan elk zoekresultaat, met een aan/uit-schakelaar in de werkbalk en een eigen volglijst die prijswijzigingen bijhoudt. Het paneel opent ook op Immoscoop, Biddit, Immo Notaris, Realo, ERA, Century 21 en Trevi, en na een klik op elke andere Belgische vastgoedsite. Op Spaanse aanbiedingen (Idealista, Fotocasa, Zimmo International, in elke taal van de site) toont ze de prijs per m², de volglijst en de prijstrend van de regio uit de woningprijsindex van INE, live geladen. Op Italiaanse aanbiedingen (Idealista.it, Immobiliare.it) doet ze hetzelfde met de woningprijstrend van ISTAT per landsdeel en voor Rome, Milaan en Turijn. Op vastgoedsites in 16 andere eurolanden toont ze de nationale prijs- en huurtrend, of de officiële lokale prijzen in Frankrijk en Portugal, en de belangrijkste verhuurregel. Sociale en betaalbare woningen worden nooit als koopje gescoord. De extensie dekt heel België; de kaart dekt Antwerpen, Limburg, Oost-Vlaanderen en Vlaams-Brabant. Geen beleggingsadvies."
       },
       "tests": {
-        "en": "300 Playwright · 192 Postman · 204 pytest tests",
-        "nl": "300 Playwright- · 192 Postman- · 204 pytest-tests"
+        "en": "304 Playwright · 192 Postman · 204 pytest tests",
+        "nl": "304 Playwright- · 192 Postman- · 204 pytest-tests"
       },
       "repo": "https://github.com/JulieUlie/goingrate",
       "whatsNew": {
-        "en": "The home page shows a real example of the panel, and the menu fits on one row on a phone, in all six languages.",
-        "nl": "De startpagina toont een echt voorbeeld van het paneel, en het menu past op je telefoon op één rij, in alle zes de talen."
+        "en": "A privacy policy in six languages says exactly what the browser extension sends, and when.",
+        "nl": "Een privacybeleid in zes talen zegt precies wat de browserextensie verstuurt, en wanneer."
       }
     },
     {
