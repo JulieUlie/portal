@@ -5,6 +5,34 @@ Vanilla HTML/CSS/JS, no framework, no build step. Tests: `npm test` (71 Playwrig
 
 **Current version: v5** (latest zip `Versions/portal/portal-v5-most-refined-first.zip`; assets cache-busted `?v=20261229-1`). The version lives only in the zip name, not in the code; bump this line and the `portal` entry in `site/apps.json` (version, updated) on each new zip.
 
+## Purpose of each app
+
+Draft of 30 Dec 2026, inferred from the docs; not yet confirmed by the owner or tested with users. The customer, needs and limits of each app are in the `CLAUDE.md` of its own repo; MedievalBonk's are below.
+
+| App | Kind | Goal |
+|---|---|---|
+| Portfolio | Show skills to employers | convince a recruiter or hiring manager that Julie fits a test automation or C#/PL/SQL role, and get them to make contact. |
+| ApplyTrack | Show skills to employers | prove Playwright and REST API testing skills to people hiring for QA automation. The test suite is the product; the tracker is the thing under test. |
+| Going Rate | Solve a real problem | help a home buyer judge, on the listing itself, whether the price is fair, what risks it hides and what buying costs in total. |
+| Job scanner | Solve a real problem | help someone decide in a minute whether a job ad or freelance post deserves an application. |
+| Presence audit | Solve a real problem | show a job seeker what a recruiter finds about them online, and what to improve. |
+| Schatkaart | Solve a real problem | tell someone what a Pokémon card is worth while they are holding it. |
+| Conure call log | Solve a real problem | help a parrot owner understand why their bird is calling and what to try. |
+| Maskountability | Inform the public | let anyone check whether a company's public claim holds up, with the evidence shown. |
+| Riddlestorm | Inform the public | show which images and words cultures share, through riddles and sayings you can explore. |
+| Webcave | Delight | a free, shared place to raise, merge and show off rare pets together. |
+| Uptime City | Delight | a calm city builder in recognisable places, with uptime as its own twist. |
+| Pruneybird | Delight | a few cosy minutes with a parrot you raise, without pressure. |
+| MedievalBonk | Delight | bring players to the Roblox game and show returning players what is new. |
+| Liefvosje | Delight | a small moment of wonder: a fox that is yours, and then comes alive. |
+
+### MedievalBonk page
+
+- **Goal of the page:** bring players to the Roblox game and show returning players what is new.
+- **Customer:** Roblox players aged 16 and up who like co-op horde survival.
+- **Needs:** see what the game is; see what changed; one clear way to play.
+- **Not for:** explaining the whole game; the in-game tutorial does that.
+
 ## Files
 - `site/apps.json` — **the only file to edit for content.** `categories` + `apps[]`. The `_readme` field at the top documents every field (required: slug, name, url, summary, category; optional: color, image, slides, emoji, version, updated, tags, new, featured, tests, whatsNew, repo, pinned, focus, details). Texts may be a string or `{ "en", "nl" }` (EN is fallback).
 - `site/app.js` — fetches `apps.json` (no-cache), renders cards, search, category filter, paging, details pop-up, EN/NL toggle. State lives in the URL (`?q=…&cat=…&lang=nl#slug`).
