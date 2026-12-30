@@ -1,7 +1,7 @@
 import { test, expect, type Page } from '@playwright/test';
 import { DATA, open } from '../support';
 
-const names = (page: Page) => page.locator('.card__title button');
+const names = (page: Page) => page.locator('.card__title a');
 const [alpha, zebra, mango, home] = DATA.apps as any[];
 const RANKED = { ...DATA, apps: [
   { ...alpha, version: 'v3', tests: '10 tests' },

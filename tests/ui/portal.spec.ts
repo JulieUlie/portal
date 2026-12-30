@@ -2,7 +2,7 @@ import { test, expect, type Page } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
 import { DATA, open } from '../support';
 
-const names = (page: Page) => page.locator('.card__title button');
+const names = (page: Page) => page.locator('.card__title a');
 const chip = (page: Page, name: string) => page.getByRole('group', { name: /Category|Categorie/ }).getByRole('button', { name });
 
 test('pinned first, then the most recently updated; sorting by name keeps the pin', async ({ page }) => {
@@ -39,6 +39,7 @@ test('an unknown category in the link falls back to all apps', async ({ page }) 
 
 test('the details show everything about an app, and Back and Escape close them @mobile', async ({ page }) => {
   await open(page);
+  await expect(names(page).filter({ hasText: 'Alpha' })).toHaveAttribute('href', 'https://example.com/alpha'); // a link search engines can follow
   await names(page).filter({ hasText: 'Alpha' }).click();
   const dlg = page.getByRole('dialog', { name: 'Alpha' });
   await expect(dlg).toBeVisible();

@@ -3,7 +3,7 @@
 Static portal listing all of Julie's web apps: https://apps.julietous.workers.dev
 Vanilla HTML/CSS/JS, no framework, no build step. Tests: `npm test` (71 Playwright tests: data, page, 13 screen formats, and the TV app in `../tv`; port 8142).
 
-**Current version: v5** (latest zip `Versions/portal/portal-v5-most-refined-first.zip`; assets cache-busted `?v=20261229-1`). The version lives only in the zip name, not in the code; bump this line and the `portal` entry in `site/apps.json` (version, updated) on each new zip.
+**Current version: v5** (latest zip `Versions/portal/portal-v5-most-refined-first.zip`; assets cache-busted `?v=20261230-1`). The version lives only in the zip name, not in the code; bump this line and the `portal` entry in `site/apps.json` (version, updated) on each new zip.
 
 ## Purpose of each app
 
@@ -38,6 +38,8 @@ Draft of 30 Dec 2026, inferred from the docs and not yet tested with users. The 
 - `site/app.js` — fetches `apps.json` (no-cache), renders cards, search, category filter, paging, details pop-up, EN/NL toggle. State lives in the URL (`?q=…&cat=…&lang=nl#slug`).
 - `site/index.html`, `site/style.css` — shell and styles.
 - `site/img/` — card banners (1200x630 JPEG) and share banner; cache-bust with `?v=YYYYMMDD` in apps.json.
+- `scripts/static-list.mjs` — writes the plain app list in `site/index.html` (no JavaScript, search engines). Run it after every edit of `apps.json`; a data test fails otherwise.
+- `scripts/check-findable.mjs` — checks on the live sites that every app can be found by search engines (robots.txt, sitemap, canonical, own title and description, links, private inbox stays out).
 - `scripts/og.html` + `scripts/og.mjs` — renders the share banner. Its pictures come from `scripts/og-art/` (one per app, cut from the cover banners by `node banners/cover/overview-art.mjs` in the root): as visual as possible, the name is the only added text.
 - `wrangler.jsonc` — Cloudflare Worker `apps`, serves `./site` as static assets.
 - `README.md` (also pushed to GitHub), `postman-workspace-readme.md`.

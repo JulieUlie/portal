@@ -165,8 +165,13 @@
   const sync = () => `-${((performance.now() / 1000) % SPIN).toFixed(3)}s`;
   const ARROW = '<svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M6 14 14 6M7.5 6H14v6.5"/></svg>';
   function card(a, i) {
-    const titleBtn = el("button", { type: "button", "aria-haspopup": "dialog", text: a.name });
-    titleBtn.addEventListener("click", () => openApp(a.slug));
+    // a real link, so search engines can follow it and Ctrl+click opens the app; a plain click opens the details
+    const titleBtn = el("a", { href: a.url, role: "button", "aria-haspopup": "dialog", text: a.name });
+    titleBtn.addEventListener("click", (e) => {
+      if (e.ctrlKey || e.metaKey || e.shiftKey) return;
+      e.preventDefault(); openApp(a.slug);
+    });
+    titleBtn.addEventListener("keydown", (e) => { if (e.key === " ") { e.preventDefault(); openApp(a.slug); } });
     // the ring is a rotating gradient layer (GPU transform), not repainted gradients; all on one shared clock
     const art = el("article", { class: "card", "data-slug": a.slug, style: `--delay:${sync()}` },
       el("div", { class: "card__ring", "aria-hidden": "true" }, el("i")),
@@ -185,7 +190,7 @@
         a.tags?.length && el("p", { class: "card__tags" }, ...a.tags.slice(0, 5).map((t) => el("span", { text: tx(t) }))))
     );
     // the whole card (banner included) opens the details; the title button stays for keyboard users
-    art.addEventListener("click", (e) => { if (!e.target.closest("button")) openApp(a.slug); });
+    art.addEventListener("click", (e) => { if (!e.target.closest(".card__title a")) openApp(a.slug); });
     return el("div", { role: "listitem" }, art);
   }
 

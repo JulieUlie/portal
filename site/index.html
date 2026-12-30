@@ -25,7 +25,23 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=20261229-1">
+  <link rel="stylesheet" href="style.css?v=20261230-1">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "name": "Web apps by Julie Toussaint",
+        "url": "https://apps.julietous.workers.dev/",
+        "inLanguage": [
+          "en",
+          "nl"
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
   <div class="bg" aria-hidden="true"><i></i><i></i><i></i></div>
@@ -48,7 +64,27 @@
     <p id="status" class="sr" role="status" aria-live="polite"></p>
 
     <section class="stage" id="stage">
-      <noscript><p class="noscript">This page needs JavaScript to show the apps. They are also listed on <a href="https://github.com/JulieUlie">GitHub</a>.</p></noscript>
+      <noscript>
+        <div class="noscript"><p>With JavaScript on, this page shows the apps as cards. Here they are as a list.</p>
+        <ul>
+          <!-- apps:start, written by scripts/static-list.mjs -->
+          <li><a href="https://jt.julietous.workers.dev/">Julie Toussaint</a>: My portfolio: full-stack test automation (QA) and full-stack development in C# and PL/SQL.</li>
+          <li><a href="https://conure-call-log.julietous.workers.dev/">Conure call log</a>: Record your parrot or tap what you heard. Pip, a talking bird, works out the likely sound and suggests what to try.</li>
+          <li><a href="https://medievalbonk.julietous.workers.dev/">MedievalBonk</a>: My medieval horde-survival game on Roblox. Read what is new in every version, then jump in.</li>
+          <li><a href="https://pruneybird.julietous.workers.dev/">Pruneybird</a>: Hatch a baby conure, name her, and preen along to her rhythm while she grows up.</li>
+          <li><a href="https://job-scanner.julietous.workers.dev/">Job scanner</a>: Paste a job ad or freelance post and see the red flags: scams, unpaid test work, lowball budgets and missing pay. Runs in your browser, nothing is sent.</li>
+          <li><a href="https://goingrate.julietous.workers.dev/">Going Rate</a>: The going rate next to real Flemish property listings from 7 public sources, on a live map, and next to listings on Belgian property sites. Not investment advice.</li>
+          <li><a href="https://riddlestorm.julietous.workers.dev/">Riddlestorm</a>: A storm of riddles and sayings from 63 cultures. See which words matter most, solve your way to the eye, or write your own riddle.</li>
+          <li><a href="https://applytrack.julietous.workers.dev/">ApplyTrack</a>: Playwright and REST API testing: my showcase of the skills QA automation roles ask for.</li>
+          <li><a href="https://webcave.julietous.workers.dev/">Webcave</a>: A shared dark cave where your pets hop, float and grow.</li>
+          <li><a href="https://uptimecity.julietous.workers.dev/">Uptime City</a>: A cosy board-game-style city builder, set in Antwerp, Brussels, Ghent, Nahr al-Tamr and the Amish valley of Friedensdaal.</li>
+          <li><a href="https://schatkaart.julietous.workers.dev/">Schatkaart</a>: Scan Pokémon cards with your camera, see what they're worth right away and track your collection.</li>
+          <li><a href="https://presence-audit.julietous.workers.dev/">Presence audit</a>: Find yourself online, mark which profiles are yours and get a report on how visible you are to recruiters.</li>
+          <li><a href="https://maskountability.julietous.workers.dev/">Maskountability</a>: Company claims, tested against the evidence. Evidence and verdict for every claim.</li>
+          <li><a href="https://liefvosje.julietous.workers.dev/">Liefvosje</a>: One fox, three times in the snow: pouncing, walking and asleep. Press Alive and it comes loose from the art.</li>
+          <!-- apps:end -->
+        </ul></div>
+      </noscript>
       <div id="grid" class="grid" role="list"></div>
       <div id="empty" class="empty" hidden>
         <svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"/><path d="m13 13 4 4M6.5 8.5h4"/></svg>
@@ -94,6 +130,6 @@
     </div>
   </dialog>
 
-  <script src="app.js?v=20261229-1" defer></script>
+  <script src="app.js?v=20261230-1" defer></script>
 </body>
 </html>

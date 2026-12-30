@@ -3,6 +3,7 @@ import { test, expect } from '@playwright/test';
 import { existsSync, readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { join } from 'node:path';
+import { withList } from '../../scripts/static-list.mjs';
 
 const site = fileURLToPath(new URL('../../site/', import.meta.url));
 const { apps, categories } = JSON.parse(readFileSync(join(site, 'apps.json'), 'utf8'));
@@ -34,8 +35,10 @@ for (const a of apps) {
   });
 }
 
-test('the share banner in index.html exists', () => {
+test('the share banner in index.html exists, and the plain list of apps is up to date', () => {
   const html = readFileSync(join(site, 'index.html'), 'utf8');
+  expect(withList(html, apps), 'run: node scripts/static-list.mjs').toBe(html);
+  for (const a of apps) expect(html).toContain(`<a href="${a.url}">`);
   const banners = [...html.matchAll(/https:\/\/apps\.julietous\.workers\.dev\/(img\/[^"]+)/g)].map(m => m[1]);
   expect(banners.length).toBeGreaterThanOrEqual(3);
   expect(new Set(banners).size, 'all three tags name the same banner').toBe(1);
