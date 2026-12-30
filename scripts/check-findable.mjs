@@ -6,7 +6,7 @@ const { apps } = JSON.parse(readFileSync(new URL("../site/apps.json", import.met
 const PORTAL = "https://apps.julietous.workers.dev/";
 const get = async (u) => {
   const r = await fetch(u, { redirect: "manual", signal: AbortSignal.timeout(20000), headers: { "cache-control": "no-cache" } });
-  return { status: r.status, robots: r.headers.get("x-robots-tag") || "", type: r.headers.get("content-type") || "", text: await r.text() };
+  return { status: r.status, robots: r.headers.get("x-robots-tag") || "", type: r.headers.get("content-type") || "", text: (await r.text()).replace(/<style[\s\S]*?<\/style>/g, "") }; // tags inside a style block do not count
 };
 const titles = new Map(), descriptions = new Map();
 
