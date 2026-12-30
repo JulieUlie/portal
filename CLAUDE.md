@@ -7,7 +7,7 @@ Vanilla HTML/CSS/JS, no framework, no build step. Tests: `npm test` (71 Playwrig
 
 ## Purpose of each app
 
-Draft of 30 Dec 2026, inferred from the docs; not yet confirmed by the owner or tested with users. The customer, needs and limits of each app are in the `CLAUDE.md` of its own repo; MedievalBonk's are below.
+Draft of 30 Dec 2026, inferred from the docs and not yet tested with users. The owner confirmed the main customer of Going Rate (Belgian home buyers), Job scanner (users of the public scanner) and Conure call log (all owners, not only the maker); the other apps are not confirmed yet. The customer, needs and limits of each app are in the `CLAUDE.md` of its own repo; MedievalBonk's are below.
 
 | App | Kind | Goal |
 |---|---|---|
