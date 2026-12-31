@@ -92,7 +92,7 @@ for (const width of [320, 360, 375, 393, 430])
     await page.setViewportSize({ width, height: 700 });
     await open(page, '/', null);
     for (const font of ['', 'Verdana, "DejaVu Sans", sans-serif']) for (const { slug } of apps) {
-      await page.evaluate(([f, s]) => { (document.querySelector('#dlg-open') as HTMLElement).style.fontFamily = f; location.hash = s; }, [font, slug]);
+      await page.evaluate(([f, s]) => { const b = document.querySelector('#dlg-open') as HTMLElement; b.style.fontFamily = f; b.style.letterSpacing = f && '.08em'; location.hash = s; }, [font, slug]);
       await expect(page.locator('#dlg-open')).toBeVisible();
       await expect(page.locator('#dlg-open')).toHaveAttribute('href', apps.find((a: any) => a.slug === slug).url);
       expect(await page.locator('#dlg-open').evaluate((b) => b.scrollWidth <= b.clientWidth + 1 && b.scrollHeight <= b.clientHeight + 1), `${slug} ${font}`).toBe(true);

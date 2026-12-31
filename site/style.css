@@ -368,10 +368,10 @@ img { display: block; max-width: 100%; }
 }
 /* a long name, or a wider fallback font, wraps inside the Open button instead of being cut off */
 @media (max-width: 400px) {
-  .btn { line-height: 1.15; white-space: normal; text-align: center; }
+  .btn { height: auto; min-height: 46px; padding-block: 4px; line-height: 1.15; white-space: normal; text-align: center; }
 }
 @media (max-width: 374px) {
-  .btn { padding: 0 6px; font-size: .875rem; overflow-wrap: anywhere; }
+  .btn { padding: 4px 6px; font-size: .875rem; overflow-wrap: anywhere; }
   .btn .ic { display: none; }
 }
 
