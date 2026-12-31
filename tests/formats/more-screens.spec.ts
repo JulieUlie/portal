@@ -84,3 +84,17 @@ test('on a phone the one language button switches back and forth and keeps the f
   await page.keyboard.press('Enter');
   await expect(page.locator('html')).toHaveAttribute('lang', 'en');
 });
+
+// a long name, or a phone without the web font, must not push the Open button's text out (31 Dec 2026)
+for (const width of [320, 360, 375, 393, 430])
+  test(`every app's name fits its Open button at ${width} wide, in a wider font too`, async ({ page, request }) => {
+    const { apps } = await (await request.get('/apps.json')).json();
+    await page.setViewportSize({ width, height: 700 });
+    await open(page, '/', null);
+    for (const font of ['', 'Verdana, "DejaVu Sans", sans-serif']) for (const { slug } of apps) {
+      await page.evaluate(([f, s]) => { (document.querySelector('#dlg-open') as HTMLElement).style.fontFamily = f; location.hash = s; }, [font, slug]);
+      await expect(page.locator('#dlg-open')).toBeVisible();
+      await expect(page.locator('#dlg-open')).toHaveAttribute('href', apps.find((a: any) => a.slug === slug).url);
+      expect(await page.locator('#dlg-open').evaluate((b) => b.scrollWidth <= b.clientWidth + 1 && b.scrollHeight <= b.clientHeight + 1), `${slug} ${font}`).toBe(true);
+    }
+  });

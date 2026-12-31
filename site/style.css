@@ -366,9 +366,12 @@ img { display: block; max-width: 100%; }
   .dlg__new { flex-direction: column; gap: 6px; }
   .btn { padding: 0 10px; white-space: nowrap; font-size: .9375rem; }
 }
-@media (max-width: 374px) { .btn .ic { display: none; } }
-@media (max-width: 359px) {
-  .btn { padding: 0 8px; font-size: .875rem; line-height: 1.15; white-space: normal; text-align: center; }
+/* a long name, or a wider fallback font, wraps inside the Open button instead of being cut off */
+@media (max-width: 400px) {
+  .btn { line-height: 1.15; white-space: normal; text-align: center; }
+}
+@media (max-width: 374px) {
+  .btn { padding: 0 6px; font-size: .875rem; overflow-wrap: anywhere; }
   .btn .ic { display: none; }
 }
 
