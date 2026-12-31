@@ -31,7 +31,7 @@
       "color": "#2a6f7c",
       "image": "img/portfolio.webp?v=20261226d",
       "slides": [
-        "img/portfolio-2.webp?v=20261216",
+        "img/portfolio-2.webp?v=20261231",
         "img/portfolio-3.webp?v=20261216"
       ],
       "category": "portfolio",
@@ -71,7 +71,7 @@
       "color": "#37654f",
       "image": "img/conure-call-log.webp?v=20261228",
       "slides": [
-        "img/conure-call-log-2.webp?v=20261229b",
+        "img/conure-call-log-2.webp?v=20261231",
         "img/conure-call-log-3.webp?v=20261229b"
       ],
       "category": "tool",
@@ -156,6 +156,7 @@
       "url": "https://pruneybird.julietous.workers.dev/",
       "color": "#3f8f3a",
       "image": "img/pruneybird.webp?v=20261226d",
+      "slides": ["img/pruneybird-2.webp?v=20261231", "img/pruneybird-3.webp?v=20261231"],
       "category": "game",
       "tags": [
         {
@@ -201,7 +202,7 @@
       "color": "#d9485f",
       "image": "img/job-scanner.webp?v=20261226d",
       "slides": [
-        "img/job-scanner-2.webp?v=20261229b",
+        "img/job-scanner-2.webp?v=20261231",
         "img/job-scanner-3.webp?v=20261229b"
       ],
       "category": "tool",
@@ -252,7 +253,7 @@
       "color": "#1f4fd1",
       "image": "img/goingrate.webp?v=20261226d",
       "slides": [
-        "img/goingrate-2.webp?v=20261230b",
+        "img/goingrate-2.webp?v=20261231",
         "img/goingrate-3.webp?v=20261230b"
       ],
       "category": "tool",
@@ -301,7 +302,7 @@
       "color": "#7aa2ff",
       "image": "img/riddlestorm.webp?v=20261226d",
       "slides": [
-        "img/riddlestorm-2.webp?v=20261229b",
+        "img/riddlestorm-2.webp?v=20261231",
         "img/riddlestorm-3.webp?v=20261229b"
       ],
       "category": "research",
@@ -352,7 +353,7 @@
       "color": "#0c5afe",
       "image": "img/applytrack.webp?v=20261226d",
       "slides": [
-        "img/applytrack-2.webp?v=20261229b",
+        "img/applytrack-2.webp?v=20261231",
         "img/applytrack-3.webp?v=20261229b"
       ],
       "category": "tool",
@@ -394,7 +395,7 @@
       "color": "#7b5cd6",
       "image": "img/webcave.webp?v=20261226d",
       "slides": [
-        "img/webcave-2.webp?v=20261229b",
+        "img/webcave-2.webp?v=20261231",
         "img/webcave-3.webp?v=20261229b"
       ],
       "category": "game",
@@ -441,7 +442,7 @@
       "color": "#3fa34d",
       "image": "img/uptime-city.webp?v=20261226d",
       "slides": [
-        "img/uptime-city-2.jpg?v=20261229b",
+        "img/uptime-city-2.webp?v=20261231",
         "img/uptime-city-3.jpg?v=20261229b"
       ],
       "category": "game",
@@ -491,7 +492,7 @@
       "color": "#e0a526",
       "image": "img/schatkaart.webp?v=20261226d",
       "slides": [
-        "img/schatkaart-2.webp?v=20261229b",
+        "img/schatkaart-2.webp?v=20261231",
         "img/schatkaart-3.webp?v=20261229b"
       ],
       "category": "tool",
@@ -534,7 +535,7 @@
       "color": "#2a9d8f",
       "image": "img/presence-audit.webp?v=20261226d",
       "slides": [
-        "img/presence-audit-2.webp?v=20261229b",
+        "img/presence-audit-2.webp?v=20261231",
         "img/presence-audit-3.webp?v=20261229b"
       ],
       "category": "tool",
@@ -579,7 +580,7 @@
       "color": "#5b6b7f",
       "image": "img/maskountability.webp?v=20261226d",
       "slides": [
-        "img/maskountability-2.webp?v=20261229b",
+        "img/maskountability-2.webp?v=20261231",
         "img/maskountability-3.webp?v=20261229b"
       ],
       "category": "research",
@@ -621,7 +622,7 @@
       "color": "#d2642a",
       "image": "img/liefvosje.webp?v=20261226d",
       "slides": [
-        "img/liefvosje-2.webp?v=20261229b",
+        "img/liefvosje-2.webp?v=20261231",
         "img/liefvosje-3.webp?v=20261229b"
       ],
       "category": "art",
