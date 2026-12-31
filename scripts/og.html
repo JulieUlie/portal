@@ -1,49 +1,33 @@
 <!doctype html>
-<!-- Portal share banner (1200x630). Render: see scripts/README in this folder or the comment in og.mjs. -->
+<!-- Portal share picture (1200x630): one whole picture per app, the name underneath. Render: see the comment in og.mjs. -->
 <html lang="en"><head><meta charset="utf-8">
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
-  :root { --rainbow: #ff3d6e, #ff8a3d, #ffd23d, #6dff7a, #33f0d0, #3db4ff, #7a5cff, #e04dff, #ff3d6e; }
   * { box-sizing: border-box; margin: 0; }
-  body {
-    width: 1200px; height: 630px; overflow: hidden; position: relative; color: #f2f1f4;
-    font-family: "IBM Plex Sans", sans-serif;
-    background:
-      radial-gradient(55% 70% at 0% 0%, rgba(255, 61, 110, .30), transparent 70%),
-      radial-gradient(45% 60% at 100% 100%, rgba(51, 240, 208, .16), transparent 70%),
-      radial-gradient(40% 50% at 60% 100%, rgba(122, 92, 255, .14), transparent 70%),
-      #07070c;
-  }
-  /* faint tech grid, like the portal */
-  body::before { content: ""; position: absolute; inset: 0; opacity: .05;
-    background-image: linear-gradient(#fff 1px, transparent 1px), linear-gradient(90deg, #fff 1px, transparent 1px);
-    background-size: 40px 40px; }
-
-  h1 { position: absolute; left: 36px; top: 22px; font-size: 76px; line-height: 1; letter-spacing: -.035em; font-weight: 700; }
-  p { align-self: center; padding-left: 14px; font-size: 32px; line-height: 1.2; font-weight: 500; color: #d3d0db; }
-  .grid { position: absolute; left: 36px; top: 118px; display: grid; grid-template-columns: repeat(5, 216px); grid-auto-rows: 153px; gap: 12px; }
-  .card { position: relative; border-radius: 14px; padding: 2.5px; background: conic-gradient(from calc(var(--i) * 40deg), var(--rainbow)); } /* rainbow outline only, no glow */
-  .card img { display: block; width: 100%; height: 100%; object-fit: cover; border-radius: 12px; }
-  /* the pictures (banners/cover/overview-art.mjs) show the app itself; the name is the only text */
-  .card b { position: absolute; left: 9px; bottom: 9px; font-size: 20px; line-height: 1.2; font-weight: 600; color: #fff; background: rgba(7, 7, 12, .88); padding: 3px 10px 4px; border-radius: 7px; }
+  body { width: 1200px; height: 630px; overflow: hidden; position: relative; background: #101117; color: #f2f1f4; font-family: "IBM Plex Sans", sans-serif; }
+  h1 { position: absolute; left: 36px; top: 16px; font-size: 60px; line-height: 1; letter-spacing: -.035em; font-weight: 700; }
+  .grid { position: absolute; left: 36px; top: 94px; display: grid; grid-template-columns: repeat(5, 216px); gap: 12px; }
+  img { display: block; width: 216px; height: 132px; border-radius: 14px; }
+  b { display: block; margin-top: 7px; height: 26px; font-size: 23px; line-height: 1; font-weight: 600; text-align: center; }
+  p { align-self: center; padding: 0 0 30px 12px; font-size: 27px; line-height: 1.25; font-weight: 500; color: #c9c6d1; }
 </style></head>
 <body>
   <h1>Web apps</h1>
   <div class="grid">
-    <div class="card" style="--i:0"><img src="og-art/portfolio.jpg" alt=""><b>Portfolio</b></div>
-    <div class="card" style="--i:12"><img src="og-art/medievalbonk.jpg" alt=""><b>MedievalBonk</b></div>
-    <div class="card" style="--i:1"><img src="og-art/pruneybird.jpg" alt=""><b>Pruneybird</b></div>
-    <div class="card" style="--i:2"><img src="og-art/uptime-city.jpg" alt=""><b>Uptime City</b></div>
-    <div class="card" style="--i:3"><img src="og-art/webcave.jpg" alt=""><b>Webcave</b></div>
-    <div class="card" style="--i:4"><img src="og-art/goingrate.jpg" alt=""><b>Going Rate</b></div>
-    <div class="card" style="--i:5"><img src="og-art/liefvosje.jpg" alt=""><b>Liefvosje</b></div>
-    <div class="card" style="--i:6"><img src="og-art/schatkaart.jpg" alt=""><b>Schatkaart</b></div>
-    <div class="card" style="--i:7"><img src="og-art/riddlestorm.jpg" alt=""><b>Riddlestorm</b></div>
-    <div class="card" style="--i:8"><img src="og-art/job-scanner.jpg" alt=""><b>Job scanner</b></div>
-    <div class="card" style="--i:9"><img src="og-art/presence-audit.jpg" alt=""><b>Presence audit</b></div>
-    <div class="card" style="--i:10"><img src="og-art/applytrack.jpg" alt=""><b>ApplyTrack</b></div>
-    <div class="card" style="--i:11"><img src="og-art/maskountability.jpg" alt=""><b>Maskountability</b></div>
-    <div class="card" style="--i:13"><img src="og-art/conure-call-log.jpg" alt=""><b>Conure call log</b></div>
-    <p>Fourteen apps by Julie Toussaint</p>
+    <div><img src="og-art/portfolio.jpg" alt=""><b>Portfolio</b></div>
+    <div><img src="og-art/goingrate.jpg" alt=""><b>Going Rate</b></div>
+    <div><img src="og-art/medievalbonk.jpg" alt=""><b>MedievalBonk</b></div>
+    <div><img src="og-art/liefvosje.jpg" alt=""><b>Liefvosje</b></div>
+    <div><img src="og-art/schatkaart.jpg" alt=""><b>Schatkaart</b></div>
+    <div><img src="og-art/uptime-city.jpg" alt=""><b>Uptime City</b></div>
+    <div><img src="og-art/job-scanner.jpg" alt=""><b>Job scanner</b></div>
+    <div><img src="og-art/riddlestorm.jpg" alt=""><b>Riddlestorm</b></div>
+    <div><img src="og-art/webcave.jpg" alt=""><b>Webcave</b></div>
+    <div><img src="og-art/applytrack.jpg" alt=""><b>ApplyTrack</b></div>
+    <div><img src="og-art/conure-call-log.jpg" alt=""><b>Conure call log</b></div>
+    <div><img src="og-art/presence-audit.jpg" alt=""><b>Presence audit</b></div>
+    <div><img src="og-art/pruneybird.jpg" alt=""><b>Pruneybird</b></div>
+    <div><img src="og-art/maskountability.jpg" alt=""><b>Maskountability</b></div>
+    <p>Fourteen apps<br>by Julie<br>Toussaint</p>
   </div>
 </body></html>

@@ -40,7 +40,7 @@ Draft of 30 Dec 2026, inferred from the docs and not yet tested with users. The 
 - `site/img/` — card banners (1200x630 JPEG) and share banner; cache-bust with `?v=YYYYMMDD` in apps.json.
 - `scripts/static-list.mjs` — writes the plain app list in `site/index.html` (no JavaScript, search engines). Run it after every edit of `apps.json`; a data test fails otherwise.
 - `scripts/check-findable.mjs` — checks on the live sites that every app can be found by search engines (robots.txt, sitemap, canonical, own title and description, links, private inbox stays out).
-- `scripts/og.html` + `scripts/og.mjs` — renders the share banner. Its pictures come from `scripts/og-art/` (one per app, cut from the cover banners by `node banners/cover/overview-art.mjs` in the root): as visual as possible, the name is the only added text.
+- `scripts/og.html` + `scripts/og.mjs` — renders the share banner. Its pictures come from `scripts/og-art/` (one whole picture per app, made by `node banners/cover/overview-art.mjs` in the root from `overview-apps.html`), with the name underneath. Friendly outcomes only (no scam ad, no "Not supported").
 - `wrangler.jsonc` — Cloudflare Worker `apps`, serves `./site` as static assets.
 - `README.md` (also pushed to GitHub), `postman-workspace-readme.md`.
 

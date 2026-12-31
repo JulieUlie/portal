@@ -33,7 +33,7 @@ site/style.css     Styles
 scripts/og.mjs     Renders the share banner
 scripts/static-list.mjs  Writes the plain list of apps in index.html (no JavaScript, search engines); run after editing apps.json
 scripts/check-findable.mjs  Checks on the live sites that search engines can find every app
-scripts/og-art/    One picture per app for the share banner: the app itself, with the name as the only added text
+scripts/og-art/    One whole picture per app for the share banner; the name goes underneath
 ```
 
 ## Why it is built this way
