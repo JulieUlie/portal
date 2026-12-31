@@ -31,7 +31,11 @@ for (const a of apps) {
     }
     if (a.color) expect(a.color).toMatch(/^#[0-9a-f]{6}$/i);
     if (a.repo) expect(a.repo).toMatch(/^https:\/\/github\.com\/JulieUlie\//);
-    for (const src of [a.image, ...(a.slides ?? [])].filter(Boolean)) expect(existsSync(file(src)), src).toBe(true);
+    for (const src of [a.image, ...(a.slides ?? [])].filter(Boolean)) {
+      expect(existsSync(file(src)), src).toBe(true);
+      // the small version for phones: node scripts/small-images.mjs
+      expect(existsSync(file(src.replace('img/', 'img/s/'))), `small version of ${src}`).toBe(true);
+    }
   });
 }
 

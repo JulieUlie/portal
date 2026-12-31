@@ -2,6 +2,9 @@
    Always dark. Only the cards carry rainbow: a rotating conic rainbow outline. Every other control is static and neutral.
    The page always fits one screen: the grid takes the space left over and pages instead of scrolling. */
 
+/* set on every mouse move: not inherited, so only the card itself is restyled and not all that is in it */
+@property --rx { syntax: "<angle>"; inherits: false; initial-value: 0deg; }
+@property --ry { syntax: "<angle>"; inherits: false; initial-value: 0deg; }
 @property --a { syntax: "<angle>"; inherits: false; initial-value: 0deg; }
 
 :root {
@@ -18,7 +21,6 @@
   --spin: 7s;
   --font-sans: "IBM Plex Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
   --font-mono: "IBM Plex Mono", ui-monospace, Consolas, monospace;
-  --maxw: 2400px;
   --gap: 16px;
   color-scheme: dark;
 }
@@ -64,19 +66,25 @@ img { display: block; max-width: 100%; }
 }
 /* cursor spotlight: a brighter copy of the grid, only visible in a circle around the pointer (--px/--py set in app.js) */
 .bg::after {
-  content: ""; position: absolute; inset: 0;
+  content: ""; position: absolute; left: -260px; top: -260px; width: 520px; height: 520px;
+  /* only this square follows the pointer; its lines shift back, so they stay on the page's grid */
+  transform: translate(var(--px, -999px), var(--py, -999px));
+  background-position: calc(260px - var(--px, 0px)) calc(260px - var(--py, 0px));
   background-image:
     linear-gradient(rgba(150, 185, 255, .34) 1px, transparent 1px),
     linear-gradient(90deg, rgba(150, 185, 255, .34) 1px, transparent 1px);
   background-size: 44px 44px;
-  mask-image: radial-gradient(260px circle at var(--px, -999px) var(--py, -999px), #000, transparent 72%);
+  mask-image: radial-gradient(260px circle, #000, transparent 72%);
 }
-.bg i { position: absolute; width: 46vmax; height: 46vmax; border-radius: 50%; filter: blur(90px); opacity: .15; animation: drift 22s ease-in-out infinite; }
-.bg i:nth-child(1) { left: -12vmax; top: -18vmax; background: #ff3d6e; }
-.bg i:nth-child(2) { right: -14vmax; top: 10vh; background: #3db4ff; animation-delay: -8s; }
-.bg i:nth-child(3) { left: 25vw; bottom: -28vmax; background: #6dff7a; animation-delay: -15s; opacity: .1; }
+/* soft gradients instead of a live blur, which a phone or a 4K screen would have to redo for every frame */
+.bg i { position: absolute; width: 62vmax; height: 62vmax; margin: -8vmax; opacity: .15; will-change: transform;
+  background: radial-gradient(closest-side, var(--c) 35%, color-mix(in srgb, var(--c) 82%, transparent) 50%, color-mix(in srgb, var(--c) 50%, transparent) 68%, color-mix(in srgb, var(--c) 15%, transparent) 85%, transparent); animation: drift 22s ease-in-out infinite; }
+.bg i:nth-child(1) { left: -12vmax; top: -18vmax; --c: #ff3d6e; }
+.bg i:nth-child(2) { right: -14vmax; top: 10vh; --c: #3db4ff; animation-delay: -8s; }
+.bg i:nth-child(3) { left: 25vw; bottom: -28vmax; --c: #6dff7a; animation-delay: -15s; opacity: .1; }
 
-.wrap { width: 100%; max-width: var(--maxw); margin-inline: auto; padding-inline: max(14px, min(2vw, 28px)); }
+/* the whole width, also on an ultrawide screen; on a phone held sideways the cards stay clear of the notch */
+.wrap { --side: max(14px, min(2vw, 28px)); width: 100%; padding-left: max(var(--side), env(safe-area-inset-left)); padding-right: max(var(--side), env(safe-area-inset-right)); }
 
 /* ---------- Animated rainbow ring, reusable ---------- */
 .ring {
@@ -192,7 +200,7 @@ img { display: block; max-width: 100%; }
 .card__ring i { animation: rot var(--spin) linear infinite; animation-delay: var(--delay, 0s); }
 
 .card__media { position: absolute; inset: 1.5px; z-index: 1; border-radius: 14.5px; overflow: hidden; background: var(--panel-2); }
-.card__media img { width: 100%; height: 100%; object-fit: cover; transition: filter .3s; filter: saturate(.95) brightness(.95); }
+.card__media img { width: 100%; height: 100%; object-fit: cover; transition: filter .3s; }
 .card:hover .card__media img { filter: saturate(1.1) brightness(1.05); }
 /* a low card trims the banner: keep the side with the app's name (coverClass in app.js) */
 .cover { object-position: 50% 15%; }
@@ -311,7 +319,7 @@ img { display: block; max-width: 100%; }
 .dlg__in { display: flex; flex-direction: column; max-height: calc(100dvh - 34px); border-radius: 19px; overflow: hidden; }
 .dlg__media { flex: 0 1 auto; min-height: 0; aspect-ratio: 1200 / 630; max-height: 44dvh; background: var(--panel-2); overflow: hidden; }
 .dlg__media img { width: 100%; height: 100%; object-fit: cover; }
-.dlg__body { flex: 0 1 auto; min-height: 0; overflow-y: auto; overscroll-behavior: contain; display: grid; gap: 12px; padding: 18px 22px 22px; }
+.dlg__body { flex: 0 1 auto; min-height: 0; overflow-y: auto; overscroll-behavior: contain; display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; padding: 18px 22px 0; }
 .dlg h2 { font-size: clamp(1.5rem, 1.1rem + 1.6vw, 2rem); }
 .dlg__summary { margin: 0; color: var(--ink-2); }
 .dlg__new { margin: 0; display: flex; gap: 10px; align-items: baseline; color: var(--ink-2); font-size: .9375rem; line-height: 1.45; }
@@ -321,7 +329,8 @@ img { display: block; max-width: 100%; }
 .dlg__tests .ic { flex: none; margin-top: 2px; width: 16px; height: 16px; color: #6dff7a; stroke-width: 2.2; }
 .dlg__new[hidden], .dlg__tests[hidden], .dlg__actions [hidden] { display: none; }
 .ic--gh { fill: currentColor; stroke: none; }
-.dlg__actions { display: flex; align-items: center; gap: 10px; margin-top: 4px; }
+/* the buttons stay in view at the bottom of the dialog, however little height there is; the text scrolls behind them */
+.dlg__actions { display: flex; align-items: center; gap: 10px; position: sticky; bottom: 0; z-index: 1; margin: 0 -22px; padding: 10px 22px 22px; background: var(--panel); }
 /* Open button: the app's own colour (from apps.json), glowing, with a light sweep on hover */
 .btn {
   --app: #3db4ff;
@@ -351,9 +360,37 @@ img { display: block; max-width: 100%; }
   .cats { gap: 6px; }
   .chip { padding: 0 11px; gap: 6px; }
   .dlg { width: calc(100% - 20px); }
-  .dlg__body { gap: 10px; padding: 16px 16px 18px; }
+  .dlg__body { gap: 10px; padding: 16px 16px 0; }
+  .dlg__actions { margin: 0 -16px; padding: 8px 16px 18px; gap: 8px; }
+  .btn { min-width: 0; }
   .dlg__new { flex-direction: column; gap: 6px; }
-  .btn { padding: 0 14px; white-space: nowrap; font-size: .9375rem; }
+  .btn { padding: 0 10px; white-space: nowrap; font-size: .9375rem; }
+}
+@media (max-width: 374px) { .btn .ic { display: none; } }
+@media (max-width: 359px) {
+  .btn { padding: 0 8px; font-size: .875rem; line-height: 1.15; white-space: normal; text-align: center; }
+  .btn .ic { display: none; }
+}
+
+/* phone width: one language button (the other language), so more categories are in view */
+@media (max-width: 480px) {
+  .lang button[aria-pressed="true"], .lang::before { display: none; }
+  .lang button { color: var(--ink); }
+}
+/* a phone held sideways, or a page zoomed in: less air around the cards, less text above the dialog's buttons */
+@media (max-height: 420px) {
+  .main { gap: 8px; padding-top: max(8px, env(safe-area-inset-top)); padding-bottom: max(8px, env(safe-area-inset-bottom)); }
+  .dlg { max-height: calc(100dvh - 12px); }
+  .dlg__in { max-height: calc(100dvh - 14px); }
+  .dlg__body { gap: 8px; padding-top: 12px; }
+  .dlg__actions { padding-top: 6px; padding-bottom: 10px; }
+}
+/* a very large screen: the dialog grows along */
+@media (min-width: 2200px) and (min-height: 1100px) {
+  .dlg { width: 960px; }
+  .dlg__summary { font-size: 1.25rem; }
+  .dlg__new { font-size: 1.125rem; }
+  .dlg__tests, .dlg .meta { font-size: 1rem; }
 }
 
 /* ---------- Motion ----------
@@ -383,6 +420,9 @@ img { display: block; max-width: 100%; }
 .dlg.opening .dlg__body > :nth-child(6) { animation-delay: .41s; }
 .dlg.opening .dlg__body > :nth-child(7) { animation-delay: .46s; }
 @keyframes rise { from { translate: 0 12px; opacity: 0; } }
+
+/* behind an open dialog everything stands still: its blurred backdrop is then drawn once instead of every frame */
+.still :is(.bg i, .card__ring i, .dot-new::after) { animation-play-state: paused; }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }

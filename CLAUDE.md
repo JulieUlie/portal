@@ -1,9 +1,9 @@
 # Web apps portal — CLAUDE.md
 
 Static portal listing all of Julie's web apps: https://apps.julietous.workers.dev
-Vanilla HTML/CSS/JS, no framework, no build step. Tests: `npm test` (71 Playwright tests: data, page, 13 screen formats, and the TV app in `../tv`; port 8142).
+Vanilla HTML/CSS/JS, no framework, no build step. Tests: `npm test` (91 Playwright tests: data, page, 30 screen formats, and the TV app in `../tv`; port 8142).
 
-**Current version: v5** (latest zip `Versions/portal/portal-v5-most-refined-first.zip`; assets cache-busted `?v=20261230-1`). The version lives only in the zip name, not in the code; bump this line and the `portal` entry in `site/apps.json` (version, updated) on each new zip.
+**Current version: v5** (latest zip `Versions/portal/portal-v5-most-refined-first.zip`; assets cache-busted `?v=20261231-1`). The version lives only in the zip name, not in the code; bump this line and the `portal` entry in `site/apps.json` (version, updated) on each new zip.
 
 ## Purpose of each app
 
@@ -61,3 +61,6 @@ From the project root (borrows Playwright from `apps/applytrack`, so no node_mod
 - Layout: cards always tile the whole stage (partitions of rows, fewer cards on top); a cell near the banner shape crops it slightly (max 8% width / 13% height), one further off shows the whole banner plus an info panel (summary, tests, tags, what's new by panel size).
 - Design: calm, non-"AI" look; phone polish (16px/44px inputs, larger touch targets) must not regress.
 - Card banners are WebP (quality 84) made from the JPG/PNG next to them; browsers keep `/img/*` for 30 days (`site/_headers`), so always bump `?v=` when an image changes. Slides load a few seconds before their turn (`loadSlide` in app.js).
+- Small pictures: cards up to 640 device pixels wide load `site/img/s/` (srcset in `loadSlide`). Run `node scripts/small-images.mjs` after every new or changed banner; a data test fails when one is missing.
+- Resizing keeps the cards (`render(true)`) and only changes their sizes; `tests/formats/more-screens.spec.ts` guards folding phones, sideways phones, zoomed pages, ultrawide and 4K. The dialog's buttons are sticky, so Open and Close are always in view.
+- Smoothness: no live `filter: blur()` on moving layers, and everything stands still behind an open dialog (`body.still`).

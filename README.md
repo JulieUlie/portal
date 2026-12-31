@@ -34,6 +34,7 @@ scripts/og.mjs     Renders the share banner
 scripts/static-list.mjs  Writes the plain list of apps in index.html (no JavaScript, search engines); run after editing apps.json
 scripts/check-findable.mjs  Checks on the live sites that search engines can find every app
 scripts/og-art/    One whole picture per app for the share banner; the name goes underneath
+scripts/small-images.mjs   Makes the small card pictures for phones (site/img/s/); run it after every new banner
 ```
 
 ## Why it is built this way
@@ -77,7 +78,7 @@ python -m http.server --directory site
 
 ## Tests
 
-71 Playwright tests: `npm install`, then `npm test`. GitHub Actions runs them on every push.
+91 Playwright tests: `npm install`, then `npm test`. GitHub Actions runs them on every push.
 
 - **Data:** every entry in `apps.json` is complete in both languages, with pictures that exist.
 - **Page:** sorting, filtering, shared links, details with Back and Escape, Dutch, paging, a list that does not load, and axe accessibility scans.

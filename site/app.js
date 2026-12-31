@@ -90,6 +90,8 @@
     if (state.lang === b.dataset.lang) return;
     state.lang = b.dataset.lang; store.set(state.lang);
     applyLang(); paintSort(); update();
+    // on a phone the button just used makes way for the other one: keep the keyboard focus there
+    if (!b.checkVisibility()) document.querySelector('[data-lang][aria-pressed="false"]').focus({ preventScroll: true });
     const slug = location.hash.slice(1);
     if (dlg.open && slug) openApp(slug, false);
   }));
@@ -102,7 +104,13 @@
   // How long each slide stays: the first banner (meet the app) longest, the third (built and tested) shortest.
   const SLIDE_MS = [8000, 6000, 4000];
   let slideN = 0, slidePaused = false;
+  // a small card (or a phone) gets the 640 px version from img/s/ (scripts/small-images.mjs); the browser picks by card size and pixel density
+  const smallOf = (src) => (/^img\/[^/]+\.webp(\?|$)/.test(src) ? src.replace("img/", "img/s/") : "");
   function loadSlide(img) {
+    if (img.dataset.src && smallOf(img.dataset.src)) {
+      img.sizes = (img.closest('[role="listitem"]')?.style.getPropertyValue("--bw")) || "300px";
+      img.srcset = `${smallOf(img.dataset.src)} 640w, ${img.dataset.src} 1200w`;
+    }
     if (img.dataset.src) { img.src = img.dataset.src; delete img.dataset.src; }
   }
   function paintSlide(m) {
@@ -145,7 +153,6 @@
         wrap.append(img);
       });
       wrap.append(el("div", { class: "slide-dots", "aria-hidden": "true" }, ...list.map(() => el("i"))));
-      paintSlide(wrap);   // start on the slide every other card shows now
     } else if (a.image) {
       const img = el("img", { src: a.image, alt: "", width: 1200, height: 630, class: coverClass(a) });
       img.addEventListener("error", () => img.replaceWith(el("div", { class: "card__ph", text: a.emoji || "▦" })), { once: true });
@@ -256,7 +263,9 @@
   // split them, the one that covers the most of the screen wins. If the apps cannot all fit with cards of
   // at least MIN_W wide, the rest goes to further pages.
   const stage = $("#stage"), pager = $("#pager"), dots = $("#dots"), prev = $("#prev"), next = $("#next");
-  const main = $(".main"), BAR = 38 + 16;   // bottom bar + gap, only shown when there are pages
+  const main = $(".main"), coarse = matchMedia("(pointer: coarse)");
+  // bottom bar (taller on touch) + the gap above it, only shown when there are pages
+  const barSpace = () => (coarse.matches ? 44 : 38) + (parseFloat(getComputedStyle(main).rowGap) || 16);
   const GAP = 16, RATIO = 1200 / 630;
   let layout = { per: 1 };
 
@@ -265,7 +274,8 @@
   // its height, which stays inside the banners' margins); a cell that is further off shows the banner whole and
   // fills the rest with an info panel (below it, or beside it). Of all splits into rows (fewer cards on top), the
   // one that shows the most banner wins.
-  const CROP_W = 0.08, CROP_H = 0.13;
+  // An info panel beside the banner narrower than SIDE_MIN has no room for the name, so such a split counts as a poor fit.
+  const CROP_W = 0.08, CROP_H = 0.13, SIDE_MIN = 150;
   // max = most cards in a row, rows = most rows: without those limits 60 apps have about a million splits
   function partitions(n, min = 1, max = n, rows = n) {
     if (!n) return [[]];
@@ -297,21 +307,24 @@
       const plan = { rows, cells, shown, minW: Math.min(...cells.map((x) => x.bw)) };
       if (!any || shown > any.shown + 1) any = plan;
       // cards smaller than minW only when no split can avoid it (perPage then moves apps to a next page)
-      if (plan.minW >= minW && (!best || shown > best.shown + 1)) best = plan;
+      plan.ok = plan.minW >= minW && !cells.some((x) => x.mode === "beside" && x.cw - x.bw < SIDE_MIN);
+      if (plan.ok && (!best || shown > best.shown + 1)) best = plan;
     }
     return best || any;
   }
 
   function stageSize(paged) {
-    const hFull = stage.clientHeight + (main.classList.contains("main--paged") ? BAR : 0);
-    return { w: stage.clientWidth, h: paged ? hFull - BAR : hFull };
+    const hFull = stage.clientHeight + (main.classList.contains("main--paged") ? barSpace() : 0);
+    return { w: stage.clientWidth, h: paged ? hFull - barSpace() : hFull };
   }
 
-  const minCard = () => (stage.clientWidth < 560 ? 140 : 200);
+  const minCard = () => (stage.clientWidth < 560 ? 130 : 200);
+  // on a very wide screen the smallest cards grow along where that is possible (it never adds pages)
+  const roomyCard = () => Math.max(minCard(), Math.min(420, stage.clientWidth * 0.09));
   function perPage(n) {
     const MIN_W = minCard();
     let { w, h } = stageSize(false);
-    const fits = (k) => (arrange(k, w, h, MIN_W)?.minW ?? 0) >= MIN_W;
+    const fits = (k) => !!arrange(k, w, h, MIN_W)?.ok;
     if (fits(n)) return { per: n, paged: false };
     ({ w, h } = stageSize(true));
     let per = n - 1;
@@ -319,9 +332,12 @@
     return { per: Math.max(1, per), paged: true };
   }
 
-  new ResizeObserver(() => { if (apps.length) render(); }).observe(stage);
+  // several resize steps within one frame (dragging a window, turning a phone) cost one layout
+  let resizing = 0;
+  new ResizeObserver(() => { if (apps.length && !resizing) resizing = requestAnimationFrame(() => { resizing = 0; render(true); }); }).observe(stage);
 
-  function render() {
+  // resized = only the space changed: the cards that are there move and resize, with their banners, instead of being rebuilt
+  function render(resized = false) {
     const list = sorted(apps.filter(matches));
     if (!stage.clientWidth) return;
     const keepFirst = state.page * layout.per;            // keep the first visible app on screen after a resize
@@ -334,17 +350,27 @@
     const start = state.page * per;
     const shown = list.slice(start, start + per);
     const { w, h } = stageSize(paged);
-    const plan = shown.length ? (arrange(shown.length, w, h, minCard()) || arrange(shown.length, w, h)) : { rows: [], cells: [] };
+    const plan = shown.length ? [roomyCard(), minCard(), 0].map((m) => arrange(shown.length, w, h, m)).find((p, i) => p && (p.ok || i === 2)) : { rows: [], cells: [] };
     // a re-render while the load sequence is still running (resize, font swap) keeps the sequence going
     if (!motion && performance.now() - bootStart < BOOT_MS) motion = { type: "boot", resume: true };
     const motion0 = motion;
     const m = reduce.matches ? null : motion; motion = null;
     const before = m?.type === "flip" ? rects() : null;
+    const old = resized && !m ? new Map([...grid.querySelectorAll('[role="listitem"]')].map((n) => [n.firstChild.dataset.slug, n])) : new Map();
+    // same rows as before: only the sizes change, nothing moves in the page
+    const sameRows = old.size > 0 && [...grid.children].map((r) => r.children.length).join() === plan.rows.join()
+      && [...old.keys()].join() === shown.map((a) => a.slug).join();
     let k = 0;
-    grid.replaceChildren(...plan.rows.map((c, r) => {
+    const rows = plan.rows.map((c, r) => {
       const cell = plan.cells[r], width = Math.floor(cell.cw), bw = Math.floor(cell.bw);
-      return el("div", { class: "row", role: "presentation" }, shown.slice(k, (k += c)).map((a, i) => {
-        const item = card(a, start + k - c + i);
+      const items = shown.slice(k, (k += c)).map((a, i) => {
+        const kept = old.get(a.slug), item = kept || card(a, start + k - c + i);
+        if (kept) {
+          item.classList.remove("small", "large");
+          item.firstChild.classList.remove("card--fill", "card--below", "card--beside", "card--slim", "card--sliver");
+          item.querySelectorAll("img[srcset]").forEach((im) => { im.sizes = bw + "px"; });   // grown a lot: the browser fetches the large banner
+          if (!sameRows) item.firstChild.style.setProperty("--delay", sync());   // a moved card starts its border again
+        }
         item.style.setProperty("--cw", width + "px");
         item.style.setProperty("--ch", Math.floor(cell.ch) + "px");
         item.style.setProperty("--bw", bw + "px");
@@ -355,18 +381,46 @@
         if (cell.mode === "below" && strip < 46) item.firstChild.classList.add(strip < 16 ? "card--sliver" : "card--slim");
         if (bw < 250) item.classList.add("small");
         if (bw >= 520) item.classList.add("large");
+        paintSlide(item.querySelector(".card__media"));   // start on the slide every other card shows now, at the size of this card
         return item;
-      }));
-    }));
+      });
+      return sameRows ? null : el("div", { class: "row", role: "presentation" }, items);
+    });
+    if (!sameRows) {
+      const focus = document.activeElement?.closest?.("#grid .card")?.dataset.slug;
+      grid.replaceChildren(...rows);
+      if (focus && old.size) grid.querySelector(`.card[data-slug="${CSS.escape(focus)}"] .card__title a`)?.focus({ preventScroll: true });
+    }
     empty.hidden = list.length > 0;
     count.textContent = list.length === apps.length ? String(apps.length).padStart(2, "0") : `${String(list.length).padStart(2, "0")} / ${String(apps.length).padStart(2, "0")}`;
     renderPager(pages);
+    warmPages(list, start, per);
     // tell screen readers what changed after a filter, sort or page change (not on load or resize)
     if (motion0 && motion0.type !== "boot") {
       const n = list.length === apps.length ? T().countAll(apps.length) : T().countSome(list.length, apps.length);
       $("#status").textContent = pages > 1 ? `${n} · ${T().pageN(state.page + 1)} / ${pages}` : n;
     }
     if (m) play(m, before);
+  }
+
+  // the banners of the next and previous page are fetched and decoded in a quiet moment, so paging never shows empty cards
+  const warm = new Map();
+  let warming = 0;
+  function warmPages(list, start, per) {
+    clearTimeout(warming);
+    if (navigator.connection?.saveData) return;
+    warming = setTimeout(() => {
+      const size = grid.querySelector('[role="listitem"]')?.style.getPropertyValue("--bw") || "300px";
+      [...list.slice(start + per, start + 2 * per), ...list.slice(Math.max(0, start - per), start)].forEach((a) => {
+        const src = shownImage(a);
+        if (!src || warm.has(src)) return;
+        const im = new Image();
+        warm.set(src, im);
+        if (smallOf(src)) { im.sizes = size; im.srcset = `${smallOf(src)} 640w, ${src} 1200w`; }
+        im.src = src;
+        im.decode().catch(() => {});
+      });
+    }, 900);
   }
 
   // ---------- Motion ----------
@@ -410,10 +464,18 @@
   }
 
   // 3D tilt + glare toward the pointer (mouse/trackpad only)
-  let tilted = null;
+  let tilted = null, tiltFrame = 0, tiltAt = null;
   grid.addEventListener("pointermove", (e) => {
     if (!finePointer.matches || reduce.matches) return;
+    tiltAt = e;
+    if (!tiltFrame) tiltFrame = requestAnimationFrame(tilt);   // a fast mouse reports many moves per frame
+  });
+  function tilt() {
+    tiltFrame = 0;
+    const e = tiltAt;
+    if (!e) return;
     const c = e.target.closest(".card");
+    if (c && !c.isConnected) return;
     if (tilted && tilted !== c) untilt();
     if (!c) return;
     const r = c.parentElement.getBoundingClientRect();   // untransformed box
@@ -422,10 +484,12 @@
     c.classList.add("tilt"); tilted = c;
     c.style.setProperty("--ry", ((x - 0.5) * 9).toFixed(2) + "deg");
     c.style.setProperty("--rx", ((0.5 - y) * 7).toFixed(2) + "deg");
-    c.style.setProperty("--mx", (x * 100).toFixed(1) + "%");
-    c.style.setProperty("--my", (y * 100).toFixed(1) + "%");
-  });
+    const m = c.querySelector(".card__media");
+    m.style.setProperty("--mx", (x * 100).toFixed(1) + "%");
+    m.style.setProperty("--my", (y * 100).toFixed(1) + "%");
+  }
   function untilt() {
+    tiltAt = null;
     if (!tilted) return;
     tilted.classList.remove("tilt");
     tilted.style.removeProperty("--rx"); tilted.style.removeProperty("--ry");
@@ -516,6 +580,9 @@
     const a = apps.find((x) => x.slug === slug);
     if (!a) return;
     const img = $("#dlg-img");
+    // until the large banner is in, the dialog shows the version the card already has
+    const seen = grid.querySelector(`.card[data-slug="${CSS.escape(slug)}"] img.on`)?.currentSrc;
+    $(".dlg__media").style.background = seen ? `center / cover url("${seen}")` : "";
     img.hidden = !a.image; if (a.image) { img.src = shownImage(a); img.className = shownImage(a) === a.image ? coverClass(a) : ""; }
     $("#dlg-meta").textContent = metaLine(a).textContent;
     $("#dlg-title").textContent = a.name;
@@ -567,7 +634,7 @@
   function showDlg() {
     stopDlgAnims();
     dlg.classList.remove("closing");
-    if (!dlg.open) { dlg.style.setProperty("--delay", sync()); dlg.showModal(); }
+    if (!dlg.open) { dlg.style.setProperty("--delay", sync()); dlg.showModal(); document.body.classList.add("still"); }
     if (reduce.matches) return;
     dlg.classList.add("opening");
     const p = dlgPlan(), ease = "cubic-bezier(.2,.8,.2,1)";
@@ -592,7 +659,7 @@
   }
   dlg.addEventListener("cancel", (e) => { e.preventDefault(); closeDlg(); });   // Esc animates too
   dlg.addEventListener("close", () => {
-    dlg.classList.remove("closing", "opening");
+    dlg.classList.remove("closing", "opening"); document.body.classList.remove("still");
     if (location.hash) history.pushState(null, "", location.pathname + location.search);
   });
   dlg.addEventListener("click", (e) => { if (e.target === dlg) closeDlg(); }); // click on the backdrop
@@ -622,7 +689,7 @@
 
   // ---------- Load ----------
   applyLang();
-  fetch("apps.json", { cache: "no-cache" })
+  (window.appsJson || fetch("apps.json", { cache: "no-cache" }))   // started in the head of index.html
     .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then((data) => {
       categories = data.categories || {};
