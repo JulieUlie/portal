@@ -1,3 +1,4 @@
+import { readFileSync } from 'node:fs';
 import { test, expect, type Page } from '@playwright/test';
 import { DATA, open } from '../support';
 
@@ -15,6 +16,10 @@ test('the portfolio leads, then the most refined: highest version, then most tes
   await expect(names(page)).toHaveText(['Home', 'Zebra', 'Mango', 'Alpha']);
 });
 
+test('effort stands in for the version number', async ({ page }) => {
+  await open(page, '/', { ...RANKED, apps: RANKED.apps.map((a: any) => (a.name === 'Alpha' ? { ...a, effort: 20 } : a)) });
+  await expect(names(page)).toHaveText(['Home', 'Alpha', 'Zebra', 'Mango']);
+});
 test('the sort button goes round: refined, recently updated, name; the link remembers it', async ({ page }) => {
   await open(page, '/', RANKED);
   const sort = page.locator('#sort');
@@ -28,10 +33,11 @@ test('the sort button goes round: refined, recently updated, name; the link reme
   await expect(sort).toHaveAccessibleName('Most refined first');
 });
 
-test('the real list opens with the portfolio, then versions from high to low', async ({ page }) => {
+test('the real list opens with the portfolio, then effort or version from high to low', async ({ page }) => {
   await open(page, '/', null);
   await expect(names(page).first()).toHaveText('Julie Toussaint');
-  const v = (await page.locator('.card__bar .tag').allTextContents()).slice(1).map(t => parseInt(t.slice(1), 10));
+  const real = JSON.parse(readFileSync(new URL('../../site/apps.json', import.meta.url), 'utf8')).apps as any[];
+  const v = (await names(page).allTextContents()).slice(1).map(n => { const a = real.find(x => x.name === n); return a.effort || parseInt(a.version.slice(1), 10); });
   expect(v.length).toBeGreaterThan(5);
   expect(v).toEqual([...v].sort((a, b) => b - a));
 });

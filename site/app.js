@@ -215,7 +215,8 @@
     // pinned apps (the portfolio, the centrepiece) always come first, whatever the sort
     const byPin = (x, y) => (y.pinned === true) - (x.pinned === true);
     // most refined first: every version is a round of refinement; equal versions go by how much is tested
-    const version = (a) => parseInt((a.version || "").replace(/^v/i, ""), 10) || 0;
+    // effort stands in for the version number when one version holds the work of many
+    const version = (a) => a.effort || parseInt((a.version || "").replace(/^v/i, ""), 10) || 0;
     const tested = (a) => (String(allText(a.tests)[0] || "").match(/\d+/g) || []).reduce((t, n) => t + +n, 0);
     if (state.sort === "refined") return [...list].sort((x, y) => byPin(x, y) || version(y) - version(x) || tested(y) - tested(x) || byName(x, y));
     if (state.sort === "name") return [...list].sort((x, y) => byPin(x, y) || byName(x, y));

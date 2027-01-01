@@ -1,5 +1,5 @@
 {
-  "_readme": "One object per app. New app = add one object (+ optionally an image in img/). Required: slug, name, url, summary, category. Optional: color (#rrggbb, the app's own colour for its Open button), image, slides (extra banners shown after image in a slideshow on the card, e.g. [\"img/<slug>-2.jpg?v=YYYYMMDD\"], 1200x630), emoji, version, updated (YYYY-MM-DD), tags, new, featured, focus (\"bottom\" when the first banner has its name at the bottom, so a low card trims the top), tests (shown in the details, e.g. \"43 Playwright tests\"), whatsNew (one line: what the current version added), repo (public GitHub URL, shown as a button), pinned (always first, in every sort and filter; the portfolio is the centrepiece), details. Any text (summary, details, tags, category labels) can be a plain string or { \"en\": \"...\", \"nl\": \"...\" }; English is the fallback.",
+  "_readme": "One object per app. New app = add one object (+ optionally an image in img/). Required: slug, name, url, summary, category. Optional: color (#rrggbb, the app's own colour for its Open button), image, slides (extra banners shown after image in a slideshow on the card, e.g. [\"img/<slug>-2.jpg?v=YYYYMMDD\"], 1200x630), emoji, version, updated (YYYY-MM-DD), tags, new, featured, effort (a number that replaces the version number in the \"most refined\" order, for an app whose first version was already a lot of work), focus (\"bottom\" when the first banner has its name at the bottom, so a low card trims the top), tests (shown in the details, e.g. \"43 Playwright tests\"), whatsNew (one line: what the current version added), repo (public GitHub URL, shown as a button), pinned (always first, in every sort and filter; the portfolio is the centrepiece), details. Any text (summary, details, tags, category labels) can be a plain string or { \"en\": \"...\", \"nl\": \"...\" }; English is the fallback.",
   "categories": {
     "portfolio": {
       "en": "About me",
@@ -88,6 +88,7 @@
         "WebGL"
       ],
       "version": "v1",
+      "effort": 12,
       "updated": "2027-01-01",
       "new": true,
       "summary": {
