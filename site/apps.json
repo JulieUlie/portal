@@ -69,10 +69,10 @@
       "emoji": "🗺️",
       "url": "https://los-antwerpos.julietous.workers.dev/",
       "color": "#2c8a80",
-      "image": "img/los-antwerpos.webp?v=20270101",
+      "image": "img/los-antwerpos.webp?v=20270101b",
       "slides": [
-        "img/los-antwerpos-2.webp?v=20270101",
-        "img/los-antwerpos-3.webp?v=20270101"
+        "img/los-antwerpos-2.webp?v=20270101b",
+        "img/los-antwerpos-3.webp?v=20270101b"
       ],
       "category": "tool",
       "tags": [
@@ -87,7 +87,7 @@
         "MapLibre",
         "WebGL"
       ],
-      "version": "v1",
+      "version": "v2",
       "effort": 12,
       "updated": "2027-01-01",
       "new": true,
@@ -96,17 +96,17 @@
         "nl": "Antwerpen, Mechelen, Brussel en Gent als kaart van een openwereldgame, vol echte plekken."
       },
       "details": {
-        "en": "More than 11,000 places from open data: restaurants by kitchen, museums, skateparks, hospitals and more, with opening hours where known. Houses stand at their measured height and turn gold when there is a place inside. Sjarel the pigeon lands on the highest point of the building you pick. One button shows metro, tram and bus. Dutch, English and French, light and dark. 49 Playwright tests.",
-        "nl": "Meer dan 11.000 plekken uit open data: restaurants per keuken, musea, skateparken, ziekenhuizen en meer, met openingsuren waar die bekend zijn. Huizen hebben hun gemeten hoogte en kleuren goud als er een plek in zit. Duif Sjarel landt op het hoogste punt van het gebouw dat je kiest. Eén knop toont metro, tram en bus. Nederlands, Engels en Frans, licht en donker. 49 Playwright-tests."
+        "en": "Nearly 20,000 places from open data: restaurants by kitchen, museums, skateparks, hospitals and more, with opening hours where known. Houses stand at their measured height and turn gold when there is a place inside. Sjarel the pigeon lands on the highest point of the building you pick. Cars follow the live road sensors, cyclists and walkers the open counts, and the sun sets when it really does. One button shows metro, tram and bus. Dutch, English and French, light and dark. 77 Playwright tests.",
+        "nl": "Bijna 20.000 plekken uit open data: restaurants per keuken, musea, skateparken, ziekenhuizen en meer, met openingsuren waar die bekend zijn. Huizen hebben hun gemeten hoogte en kleuren goud als er een plek in zit. Duif Sjarel landt op het hoogste punt van het gebouw dat je kiest. Auto's volgen de live wegsensoren, fietsers en wandelaars de open tellingen, en de zon gaat onder wanneer dat echt zo is. Eén knop toont metro, tram en bus. Nederlands, Engels en Frans, licht en donker. 77 Playwright-tests."
       },
       "tests": {
-        "en": "49 Playwright tests",
-        "nl": "49 Playwright-tests"
+        "en": "77 Playwright tests",
+        "nl": "77 Playwright-tests"
       },
       "repo": "https://github.com/JulieUlie/los-antwerpos",
       "whatsNew": {
-        "en": "First version.",
-        "nl": "Eerste versie."
+        "en": "Nearly 20,000 places, coloured quarters, live traffic, walkers who differ per neighbourhood, real sunset, walking with W A S D and a legend of drawings.",
+        "nl": "Bijna 20.000 plekken, gekleurde wijken, live verkeer, bewoners die per wijk verschillen, een echte zonsondergang, wandelen met WASD en een legende van tekeningen."
       }
     },
     {
