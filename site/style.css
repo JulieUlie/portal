@@ -445,3 +445,5 @@ img { display: block; max-width: 100%; }
 .noscript { max-width: 44em; height: 100%; margin: 0 auto; padding: 0 16px; overflow-y: auto; font-size: 1.0625rem; }
 .noscript li { margin-bottom: 10px; }
 .noscript a { color: inherit; }
+/* many pages on a very small window: smaller dots, so the next button stays in view */
+@media (max-width: 340px) and (max-height: 300px) { .pager { gap: 4px; } .pager__dots { gap: 0; } .pager__dot, .pager__dot[aria-current="page"]::before { width: 14px; } }

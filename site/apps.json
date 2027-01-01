@@ -64,6 +64,51 @@
       "repo": "https://github.com/JulieUlie/portfolio-website-2026"
     },
     {
+      "slug": "los-antwerpos",
+      "name": "Los Antwerpos",
+      "emoji": "🗺️",
+      "url": "https://los-antwerpos.julietous.workers.dev/",
+      "color": "#2c8a80",
+      "image": "img/los-antwerpos.webp?v=20270101",
+      "slides": [
+        "img/los-antwerpos-2.webp?v=20270101",
+        "img/los-antwerpos-3.webp?v=20270101"
+      ],
+      "category": "tool",
+      "tags": [
+        {
+          "en": "3D map",
+          "nl": "3D-kaart"
+        },
+        {
+          "en": "open data",
+          "nl": "open data"
+        },
+        "MapLibre",
+        "WebGL"
+      ],
+      "version": "v1",
+      "updated": "2027-01-01",
+      "new": true,
+      "summary": {
+        "en": "Antwerp, Mechelen, Brussels and Ghent as an open-world game map, full of real places.",
+        "nl": "Antwerpen, Mechelen, Brussel en Gent als kaart van een openwereldgame, vol echte plekken."
+      },
+      "details": {
+        "en": "More than 11,000 places from open data: restaurants by kitchen, museums, skateparks, hospitals and more, with opening hours where known. Houses stand at their measured height and turn gold when there is a place inside. Sjarel the pigeon lands on the highest point of the building you pick. One button shows metro, tram and bus. Dutch, English and French, light and dark. 49 Playwright tests.",
+        "nl": "Meer dan 11.000 plekken uit open data: restaurants per keuken, musea, skateparken, ziekenhuizen en meer, met openingsuren waar die bekend zijn. Huizen hebben hun gemeten hoogte en kleuren goud als er een plek in zit. Duif Sjarel landt op het hoogste punt van het gebouw dat je kiest. Eén knop toont metro, tram en bus. Nederlands, Engels en Frans, licht en donker. 49 Playwright-tests."
+      },
+      "tests": {
+        "en": "49 Playwright tests",
+        "nl": "49 Playwright-tests"
+      },
+      "repo": "https://github.com/JulieUlie/los-antwerpos",
+      "whatsNew": {
+        "en": "First version.",
+        "nl": "Eerste versie."
+      }
+    },
+    {
       "slug": "conure-call-log",
       "name": "Conure call log",
       "emoji": "🐦",
@@ -156,7 +201,10 @@
       "url": "https://pruneybird.julietous.workers.dev/",
       "color": "#3f8f3a",
       "image": "img/pruneybird.webp?v=20261226d",
-      "slides": ["img/pruneybird-2.webp?v=20261231", "img/pruneybird-3.webp?v=20261231"],
+      "slides": [
+        "img/pruneybird-2.webp?v=20261231",
+        "img/pruneybird-3.webp?v=20261231"
+      ],
       "category": "game",
       "tags": [
         {
